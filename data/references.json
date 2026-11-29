@@ -246,7 +246,7 @@
     "authors": "Shao et al.",
     "year": 2025,
     "journal": "Nature",
-    "citations": 132,
+    "citations": 133,
     "meta_analysis": false,
     "verification": {
       "status": "confirmed",
@@ -259,7 +259,7 @@
     "site_title": "Psilocybin's lasting action requires pyramidal cell types and 5-HT2A receptors",
     "site_year": 2025,
     "citations_at_compile": 69,
-    "citations_checked": "2026-11-27",
+    "citations_checked": "2026-11-29",
     "updates": [
       {
         "type": "correction",
@@ -1292,8 +1292,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 18540,
-    "citations_checked": "2026-11-28"
+    "citations": 18544,
+    "citations_checked": "2026-11-29"
   },
   {
     "group": "found",
@@ -1650,7 +1650,7 @@
     "authors": "Zanos et al.",
     "year": 2016,
     "journal": "Nature",
-    "citations": 1532,
+    "citations": 1533,
     "tag": null,
     "meta_analysis": false,
     "note": "Mice: a ketamine metabolite has antidepressant-like effects without NMDA block; a competing mechanism",
@@ -1663,7 +1663,7 @@
     "site_year": 2016,
     "citations_at_compile": 1523,
     "doi": "10.1038/nature17998",
-    "citations_checked": "2026-11-26",
+    "citations_checked": "2026-11-29",
     "updates": [],
     "crossref_year": 2016
   },
@@ -1926,7 +1926,7 @@
     "authors": "Di Forti et al.",
     "year": 2019,
     "journal": "The Lancet Psychiatry",
-    "citations": 805,
+    "citations": 806,
     "tag": null,
     "meta_analysis": false,
     "note": "Multi-country case-control: daily high-potency cannabis and psychotic disorder (association)",
@@ -1939,7 +1939,7 @@
     "site_year": 2019,
     "citations_at_compile": 798,
     "doi": "10.1016/S2215-0366(19)30048-3",
-    "citations_checked": "2026-11-27",
+    "citations_checked": "2026-11-29",
     "updates": [],
     "crossref_year": 2019
   },
@@ -2358,8 +2358,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 1830,
-    "citations_checked": "2026-11-28"
+    "citations": 1831,
+    "citations_checked": "2026-11-29"
   },
   {
     "group": "found",
@@ -3000,8 +3000,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 12773,
-    "citations_checked": "2026-11-28"
+    "citations": 12774,
+    "citations_checked": "2026-11-29"
   },
   {
     "group": "learn",
@@ -3021,8 +3021,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 4432,
-    "citations_checked": "2026-11-28"
+    "citations": 4434,
+    "citations_checked": "2026-11-29"
   },
   {
     "group": "learn",
@@ -3105,8 +3105,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 4383,
-    "citations_checked": "2026-11-28"
+    "citations": 4384,
+    "citations_checked": "2026-11-29"
   },
   {
     "group": "learn",
@@ -3449,8 +3449,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 1548,
-    "citations_checked": "2026-11-28"
+    "citations": 1549,
+    "citations_checked": "2026-11-29"
   },
   {
     "group": "learn",
@@ -4982,8 +4982,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 1373,
-    "citations_checked": "2026-11-28"
+    "citations": 1374,
+    "citations_checked": "2026-11-29"
   },
   {
     "group": "learn",
@@ -5234,8 +5234,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 477,
-    "citations_checked": "2026-11-28"
+    "citations": 478,
+    "citations_checked": "2026-11-29"
   },
   {
     "group": "learn",
