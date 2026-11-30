@@ -126,20 +126,61 @@
 
 <div class="wrap">
 <div class="bar">
-  <span class="brand">Neuro<b>scope</b></span>
+  <a class="brand" href="index.html" aria-label="Neuroscope home">Neuro<b>scope</b></a>
   <nav class="tabs" aria-label="Site">
-    <a class="tab" href="app.html">Explore</a>
-    <a class="tab" href="app.html#analyze">Analyze</a>
-    <a class="tab" href="spike.html">Spike</a>
-    <a class="tab" href="synapse.html" aria-current="true">Spines</a>
-    <a class="tab" href="pharma.html">Pharmacology</a>
-    <a class="tab" href="index.html">Evidence</a>
-    <a class="tab" href="comparative.html">Comparative</a>
-    <a class="tab" href="timecells.html">Time</a>
-    <a class="tab" href="learn.html">Learn</a>
-    <a class="tab" href="references.html">Sources</a>
+    <details class="menu" name="site-menu"><summary class="tab">Explore the brain</summary>
+      <div class="drop">
+        <a href="app.html"><b>Brain to receptor</b><span>Zoom from the whole brain down to one receptor, and measure a neuron.</span></a>
+        <a href="scans.html"><b>MRI brain scan</b><span>Slice through a real MRI brain in any direction.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab on">How neurons work</summary>
+      <div class="drop">
+        <a href="spike.html"><b>Action potential</b><span>Fire a neuron with the 1952 Hodgkin–Huxley equations.</span></a>
+        <a href="synapse.html" aria-current="page"><b>Dendritic spines</b><span>A 3D model of spines and how their shape changes.</span></a>
+        <a href="pharma.html"><b>Drugs at the synapse</b><span>How six drug classes act, with real receptor structures.</span></a>
+        <a href="timecells.html"><b>Time cells</b><span>A model of how the brain could keep track of time.</span></a>
+        <a href="conditioning.html"><b>Conditioning</b><span>Train, extinguish and test a learning model.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab">Real recordings</summary>
+      <div class="drop">
+        <a href="recordings.html"><b>EEG and ECG</b><span>Real brain and heart recordings you can read.</span></a>
+        <a href="sleep.html"><b>A night of sleep</b><span>One real night, stage by stage, and what sleep does for memory.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab">How we know</summary>
+      <div class="drop">
+        <a href="methods.html"><b>Lab methods</b><span>How brain tissue is sliced, stained and imaged.</span></a>
+        <a href="evidence.html"><b>Neuroplasticity evidence</b><span>What studies of brain rewiring measured, including null results.</span></a>
+        <a href="comparative.html"><b>Dogs and people</b><span>The same drugs and receptors in two species.</span></a>
+        <a href="references.html"><b>Sources</b><span>Every source the site cites, checked daily.</span></a>
+      </div></details>
+    <a class="tab" href="news.html">News</a>
     <a class="tab" href="about.html">About</a>
   </nav>
+  <details class="mnav"><summary>Menu</summary>
+    <nav class="sheet" aria-label="Site, all pages">
+      <p>Explore the brain</p>
+      <a href="app.html">Brain to receptor</a>
+      <a href="scans.html">MRI brain scan</a>
+      <p>How neurons work</p>
+      <a href="spike.html">Action potential</a>
+      <a href="synapse.html" aria-current="page">Dendritic spines</a>
+      <a href="pharma.html">Drugs at the synapse</a>
+      <a href="timecells.html">Time cells</a>
+      <a href="conditioning.html">Conditioning</a>
+      <p>Real recordings</p>
+      <a href="recordings.html">EEG and ECG</a>
+      <a href="sleep.html">A night of sleep</a>
+      <p>How we know</p>
+      <a href="methods.html">Lab methods</a>
+      <a href="evidence.html">Neuroplasticity evidence</a>
+      <a href="comparative.html">Dogs and people</a>
+      <a href="references.html">Sources</a>
+      <p>More</p>
+      <a href="learn.html">All topics</a>
+      <a href="news.html">News</a>
+      <a href="about.html">About</a>
+    </nav>
+  </details>
 </div>
 <script src="assets/nav.js" defer></script>
 
@@ -180,38 +221,71 @@
 <div class="prose" style="padding-bottom:0">
   <h2 class="serif">How a spine's neck and head affect its synapse</h2>
   <p>A dendritic spine is a small protrusion on a dendrite, one of the branches of a neuron that receive
-    signals from other neurons. A spine is a chemical compartment with a narrow neck. The neck
-    resists the flow of electrical current and molecules, so it keeps whatever happens in the head
-    separate from the rest of the cell. This lets one synapse change its own strength without
-    changing its neighbors. A wider neck weakens this isolation. A larger head makes the synapse
-    stronger, because in rat hippocampus, the bigger the head, the more working AMPA receptors it
-    tends to carry. AMPA receptors are the receptors that produce most of the fast electrical
-    response to glutamate, the chemical messenger at these synapses.</p>
+    signals from other neurons. Spines are the main site of excitatory input on most principal neurons, such as pyramidal cells.<sup><a href=#r-1>1</a></sup> A spine is a chemical compartment with a narrow neck. The neck
+    slows the movement of molecules between the head and the dendrite, so chemical signals in the head stay partly
+    separate from the rest of the cell for a fraction of a second.<sup><a href=#r-2>2</a></sup> How much the neck also resists electrical current is still debated.<sup><a href=#r-3>3</a></sup> A model built on measured rat spines found that only about 1% of necks were thin and long enough to cut the charge reaching the dendrite by more than 10%. If the synapse was assumed to pass about five times more current, that share rose to about a third.<sup><a href=#r-4>4</a></sup> Later estimates of neck resistance, a measure of how hard it is for current to pass, run from a few megohms to about 500 megohms in rat hippocampal neurons.<sup><a href=#r-2>2</a>,<a href=#r-3>3</a></sup> Chemical isolation is thought to help one synapse change its own strength without
+    changing its neighbors.<sup><a href=#r-4>4</a>,<a href=#r-5>5</a></sup> A wider neck weakens this isolation.<sup><a href=#r-6>6</a>,<a href=#r-7>7</a></sup> A larger head usually goes with a stronger synapse:
+    in rat hippocampus, the bigger the head, the more working AMPA receptors it
+    tends to carry.<sup><a href=#r-8>8</a></sup> That is a pattern across spines, not proof that head size alone sets strength. AMPA receptors are one of the main receptor types that produce the fast electrical
+    response to glutamate, the chemical messenger at these synapses.<sup><a href=#r-9>9</a></sup></p>
 
   <div class="facts">
-    <div class="fact"><b>0.5 to 2 &micro;m</b><span>Total spine length, base to top of head</span></div>
-    <div class="fact"><b>0.1 to 0.3 &micro;m</b><span>Diameter of the neck, the narrow part that isolates the head</span></div>
-    <div class="fact"><b>1 to 3 per &micro;m</b><span>Density on the apical (top) dendrite of a pyramidal neuron, the main excitatory cell type in the cortex and hippocampus</span></div>
+    <div class="fact"><b>0.5 to 2 &micro;m</b><span>Typical total spine length, base to top of head. A rounded range, not one study's result</span></div>
+    <div class="fact"><b>0.1 to 0.3 &micro;m</b><span>Typical diameter of the neck, the narrow part that partly isolates the head. A rounded range; measured necks run from about 0.1 to 0.5 &micro;m</span></div>
+    <div class="fact"><b>0.5 to 5 per &micro;m</b><span>Spines per micron of dendrite on pyramidal neurons, the main excitatory cell type in the cortex and hippocampus. The count depends on brain region and method</span></div>
     <div class="fact"><b>8,000 to 15,000</b><span>Average spines per pyramidal cell in rat visual cortex, by cell type</span></div>
   </div>
-  <p class="cite">Dimensions from serial reconstruction of rat CA1 dendrites, Harris and Stevens,
-    <em>J. Neurosci.</em> 1989. Spines per cell in rat visual cortex, Larkman, <em>J. Comp. Neurol.</em> 1991.
+  <p class="cite">The length and neck figures are rounded, typical values. In serial reconstructions of rat CA1 spines, necks averaged 0.45 &micro;m long and 0.15 &micro;m wide, Harris and Stevens,
+    <em>J. Neurosci.</em> 1989, as quoted by Arellano et al., <em>Front. Neurosci.</em> 2007.<sup><a href=#r-4>4</a>,<a href=#r-10>10</a></sup> In mouse visual cortex, necks ranged from 0.1 to 2.2 &micro;m long and 0.09 to 0.51 &micro;m wide.<sup><a href=#r-10>10</a></sup> Density was about 0.5 per &micro;m in mouse frontal cortex under a light microscope<sup><a href=#r-11>11</a></sup> and about 3.5 per &micro;m on side branches of rat CA1 dendrites under an electron microscope.<sup><a href=#r-12>12</a></sup> Spines per cell in rat visual cortex, Larkman, <em>J. Comp. Neurol.</em> 1991.<sup><a href=#r-13>13</a></sup>
     AMPA receptors tracking head size, and small spines enlarging after stimulation, in rat hippocampal
-    slices, Matsuzaki et al., <em>Nat. Neurosci.</em> 2001 and <em>Nature</em> 2004. Thin spines as
-    learning spines, Bourne and Harris, <em>Curr. Opin. Neurobiol.</em> 2007.</p>
+    slices, Matsuzaki et al., <em>Nat. Neurosci.</em> 2001 and <em>Nature</em> 2004.<sup><a href=#r-8>8</a>,<a href=#r-5>5</a></sup> The idea of thin spines as
+    learning spines is a proposal, not a settled fact, Bourne and Harris, <em>Curr. Opin. Neurobiol.</em> 2007.<sup><a href=#r-1>1</a></sup></p>
 
   <h2 class="serif">Spine shape and how long a spine lasts</h2>
   <p>Sorting spines by shape can look like labeling for its own sake, but watching the same spines
-    over days shows why it matters. Thin spines appear and vanish within hours. Mushroom spines
-    persist for months and carry large postsynaptic densities, the dense patches of protein on
-    the receiving side of the synapse that anchor its receptors. A spine's shape shows how long its synapse has survived
-    and how much that synapse currently matters. That is why a drug that shifts the population
-    toward mushroom spines is interesting and a drug that only adds filopodia is not. Filopodia are
-    long, thin protrusions with no head and no synapse yet.</p>
-  <p class="cite">Stability by class, Holtmaat and Svoboda, <em>Nat. Rev. Neurosci.</em> 2009.
+    over days shows why it matters. In living mouse cortex, some thin spines came and went within a few days. Most thick spines
+    lasted for months.<sup><a href=#r-14>14</a>,<a href=#r-15>15</a></sup> Bigger heads also carry larger postsynaptic densities,<sup><a href=#r-4>4</a>,<a href=#r-10>10</a></sup> the dense patches of protein on
+    the receiving side of the synapse that anchor its receptors. So a spine's shape is a rough clue to how long its synapse is likely to last
+    and how strong it is. It is not a direct readout of either. The four classes are also a convention: measured spines vary along a continuum with no sharp line between types.<sup><a href=#r-10>10</a>,<a href=#r-6>6</a></sup> A drug study can measure spine size and how long new spines last,
+    not only how many spines there are.<sup><a href=#r-11>11</a></sup> Filopodia are
+    long, thin protrusions with no head. They carry few working AMPA receptors,<sup><a href=#r-8>8</a></sup> though in the hippocampus of newborn rats many already have synaptic contacts.<sup><a href=#r-16>16</a></sup></p>
+  <p class="cite">Stability of thin and thick spines in mouse cortex, Holtmaat et al., <em>Neuron</em> 2005;<sup><a href=#r-14>14</a></sup> reviewed by Holtmaat and Svoboda, <em>Nat. Rev. Neurosci.</em> 2009.<sup><a href=#r-15>15</a></sup>
     Psilocybin raising mouse spine size and density about 10% within 24 hours, persisting a month,
-    Shao et al., <em>Neuron</em> 2021.</p>
+    Shao et al., <em>Neuron</em> 2021.<sup><a href=#r-11>11</a></sup> That study measured spine head width and density in frontal cortex, not the four shape classes.</p>
 </div>
+  <section class="limits-sec pad" aria-labelledby="cant-h">
+  <h2 class="serif" id="cant-h">What this can&rsquo;t show</h2>
+  <div class="limits">
+    <div class="limit"><b>Four classes, one continuum</b><span>Mushroom, thin, stubby and filopodium are labels of convenience. When spines in mouse visual cortex were measured in 3D, their sizes and shapes varied smoothly with no clear gaps between types.<sup><a href=#r-10>10</a></sup> Live super-resolution imaging in mouse hippocampal slices also found shapes that do not fit the usual categories.<sup><a href=#r-6>6</a></sup> The share of each class in the model is a drawing choice, not a count from one dendrite.</span></div>
+    <div class="limit"><b>Not a traced dendrite</b><span>The shaft and spines are generated at random by the page each time it loads, using rounded size ranges and a fixed 1.6 spines per micron. They are not a reconstruction of a real cell. Real counts differ widely by region and method, from about 0.5 spines per micron in mouse frontal cortex<sup><a href=#r-11>11</a></sup> to about 3.5 per micron in rat hippocampus under the electron microscope.<sup><a href=#r-12>12</a></sup></span></div>
+    <div class="limit"><b>Size and strength: a correlation</b><span>Bigger heads tend to have larger postsynaptic densities and more AMPA receptors.<sup><a href=#r-4>4</a>,<a href=#r-8>8</a></sup> That is a pattern across many spines. It does not let you read the strength of one synapse from its shape, and the model has no electrical or chemical signalling in it.</span></div>
+    <div class="limit"><b>The slider is not a time course</b><span>The plasticity slider blends every thin spine, and to a lesser degree every filopodium, toward a larger head at once. In rat hippocampal slices, enlargement was confined to the single stimulated spine and lasted only in small spines.<sup><a href=#r-5>5</a></sup> The model also never removes or adds a spine. In living mouse cortex about half of spines lasted a month or more and the rest were present for days or less.<sup><a href=#r-17>17</a></sup></span></div>
+    <div class="limit"><b>Spines and memory</b><span>The link between spines and memory long rested on correlation. One mouse study used light to shrink recently strengthened spines in motor cortex and disrupted a newly learned motor skill, which is causal evidence for that task.<sup><a href=#r-18>18</a></sup> It does not show that a mushroom spine stores a particular memory, and the model cannot show memory at all.</span></div>
+    <div class="limit"><b>Mostly rodent data</b><span>Nearly every number here comes from rat or mouse hippocampus and cortex. In one comparison, spines in human temporal cortex were larger, longer and more densely packed than those in mouse cortex.<sup><a href=#r-19>19</a></sup> Do not assume the proportions drawn here hold for human neurons or for other brain regions.</span></div>
+  </div>
+  <h2 class="serif" id="claims-h">Sources for the claims on this page</h2>
+  <ol class="claim-refs">
+    <li id="r-1">Bourne J, Harris KM (2007). Do thin spines learn to be mushroom spines that remember?. <em>Current Opinion in Neurobiology</em> 17:381-386. <a href="https://doi.org/10.1016/j.conb.2007.04.009">doi.org/10.1016/j.conb.2007.04.009</a></li>
+    <li id="r-2">Svoboda K, Tank DW, Denk W (1996). Direct measurement of coupling between dendritic spines and shafts. <em>Science</em> 272:716-719. <a href="https://doi.org/10.1126/science.272.5262.716">doi.org/10.1126/science.272.5262.716</a></li>
+    <li id="r-3">Harnett MT, Makara JK, Spruston N, Kath WL, Magee JC (2012). Synaptic amplification by dendritic spines enhances input cooperativity. <em>Nature</em> 491:599-602. <a href="https://doi.org/10.1038/nature11554">doi.org/10.1038/nature11554</a></li>
+    <li id="r-4">Harris KM, Stevens JK (1989). Dendritic spines of CA 1 pyramidal cells in the rat hippocampus: serial electron microscopy with reference to their biophysical characteristics. <em>The Journal of Neuroscience</em> 9:2982-2997. <a href="https://doi.org/10.1523/jneurosci.09-08-02982.1989">doi.org/10.1523/jneurosci.09-08-02982.1989</a></li>
+    <li id="r-5">Matsuzaki M, Honkura N, Ellis-Davies GCR, Kasai H (2004). Structural basis of long-term potentiation in single dendritic spines. <em>Nature</em> 429:761-766. <a href="https://doi.org/10.1038/nature02617">doi.org/10.1038/nature02617</a></li>
+    <li id="r-6">Tønnesen J, Katona G, Rózsa B, Nägerl UV (2014). Spine neck plasticity regulates compartmentalization of synapses. <em>Nature Neuroscience</em> 17:678-685. <a href="https://doi.org/10.1038/nn.3682">doi.org/10.1038/nn.3682</a></li>
+    <li id="r-7">Noguchi J, Matsuzaki M, Ellis-Davies GCR, Kasai H (2005). Spine-neck geometry determines NMDA receptor-dependent Ca2+ signaling in dendrites. <em>Neuron</em> 46:609-622. <a href="https://doi.org/10.1016/j.neuron.2005.03.015">doi.org/10.1016/j.neuron.2005.03.015</a></li>
+    <li id="r-8">Matsuzaki M, Ellis-Davies GCR, Nemoto T, Miyashita Y, Iino M, Kasai H (2001). Dendritic spine geometry is critical for AMPA receptor expression in hippocampal CA1 pyramidal neurons. <em>Nature Neuroscience</em> 4:1086-1092. <a href="https://doi.org/10.1038/nn736">doi.org/10.1038/nn736</a></li>
+    <li id="r-9">Traynelis SF, Wollmuth LP, McBain CJ, Menniti FS, Vance KM, Ogden KK, Hansen KB, Yuan H, Myers SJ, Dingledine R (2010). Glutamate receptor ion channels: structure, regulation, and function. <em>Pharmacological Reviews</em> 62:405-496. <a href="https://doi.org/10.1124/pr.109.002451">doi.org/10.1124/pr.109.002451</a></li>
+    <li id="r-10">Arellano JI, Benavides-Piccione R, DeFelipe J, Yuste R (2007). Ultrastructure of dendritic spines: correlation between synaptic and spine morphologies. <em>Frontiers in Neuroscience</em> 1:131-143. <a href="https://doi.org/10.3389/neuro.01.1.1.010.2007">doi.org/10.3389/neuro.01.1.1.010.2007</a></li>
+    <li id="r-11">Shao L-X, Liao C, Gregg I, Davoudian PA, Savalia NK, Delagarza K, Kwan AC (2021). Psilocybin induces rapid and persistent growth of dendritic spines in frontal cortex in vivo. <em>Neuron</em> 109:2535-2544.e4. <a href="https://doi.org/10.1016/j.neuron.2021.06.008">doi.org/10.1016/j.neuron.2021.06.008</a></li>
+    <li id="r-12">Bourne JN, Harris KM (2011). Coordination of size and number of excitatory and inhibitory synapses results in a balanced structural plasticity along mature hippocampal CA1 dendrites during LTP. <em>Hippocampus</em> 21:354-373. <a href="https://doi.org/10.1002/hipo.20768">doi.org/10.1002/hipo.20768</a></li>
+    <li id="r-13">Larkman AU (1991). Dendritic morphology of pyramidal neurones of the visual cortex of the rat: III. Spine distributions. <em>Journal of Comparative Neurology</em> 306:332-343. <a href="https://doi.org/10.1002/cne.903060209">doi.org/10.1002/cne.903060209</a></li>
+    <li id="r-14">Holtmaat AJGD, Trachtenberg JT, Wilbrecht L, Shepherd GM, Zhang X, Knott GW, Svoboda K (2005). Transient and persistent dendritic spines in the neocortex in vivo. <em>Neuron</em> 45:279-291. <a href="https://doi.org/10.1016/j.neuron.2005.01.003">doi.org/10.1016/j.neuron.2005.01.003</a></li>
+    <li id="r-15">Holtmaat A, Svoboda K (2009). Experience-dependent structural synaptic plasticity in the mammalian brain. <em>Nature Reviews Neuroscience</em> 10:647-658. <a href="https://doi.org/10.1038/nrn2699">doi.org/10.1038/nrn2699</a></li>
+    <li id="r-16">Fiala JC, Feinberg M, Popov V, Harris KM (1998). Synaptogenesis via dendritic filopodia in developing hippocampal area CA1. <em>The Journal of Neuroscience</em> 18:8900-8911. <a href="https://doi.org/10.1523/jneurosci.18-21-08900.1998">doi.org/10.1523/jneurosci.18-21-08900.1998</a></li>
+    <li id="r-17">Trachtenberg JT, Chen BE, Knott GW, Feng G, Sanes JR, Welker E, Svoboda K (2002). Long-term in vivo imaging of experience-dependent synaptic plasticity in adult cortex. <em>Nature</em> 420:788-794. <a href="https://doi.org/10.1038/nature01273">doi.org/10.1038/nature01273</a></li>
+    <li id="r-18">Hayashi-Takagi A, Yagishita S, Nakamura M, Shirai F, Wu YI, Loshbaugh AL, Kuhlman B, Hahn KM, Kasai H (2015). Labelling and optical erasure of synaptic memory traces in the motor cortex. <em>Nature</em> 525:333-338. <a href="https://doi.org/10.1038/nature15257">doi.org/10.1038/nature15257</a></li>
+    <li id="r-19">Benavides-Piccione R, Ballesteros-Yáñez I, DeFelipe J, Yuste R (2002). Cortical area and species differences in dendritic spine morphology. <em>Journal of Neurocytology</em> 31:337-346. <a href="https://doi.org/10.1023/a:1024134312173">doi.org/10.1023/a:1024134312173</a></li>
+  </ol>
+  </section>
 </main>
 
 <div class="prose" style="padding-top:0">
@@ -252,17 +326,17 @@
                  head:[0.26,0.46], neck:[0.5,1.0], neckW:[0.09,0.14],
                  psd:false,
                  note:"Small head on a long narrow neck. Appears and disappears "
-                    + "within hours. Proposed as the learning spine, because it changes "
+                    + "within days. Proposed as the learning spine, because it changes "
                     + "readily with activity and can grow when its synapse is strengthened." },
     stubby:    { label:"Stubby", color:0xc0573a, share:0.14,
                  head:[0.35,0.55], neck:[0.0,0.12], neckW:[0.22,0.32],
                  psd:true,
                  note:"No real neck, so no chemical isolation. Common early in "
-                    + "development and after injury." },
+                    + "development; less common in adults." },
     filopodium:{ label:"Filopodium", color:0xc0414b, share:0.06,
                  head:[0.09,0.14], neck:[1.6,3.0], neckW:[0.07,0.10],
                  psd:false,
-                 note:"Long and headless. Not a synapse yet. It moves around "
+                 note:"Long and headless. Often not a synapse yet. It moves around "
                     + "and can form a synapse if it touches an axon." }
   };
   var ORDER = ["mushroom","thin","stubby","filopodium"];

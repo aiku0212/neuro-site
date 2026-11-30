@@ -32,12 +32,12 @@ VALID = {("review", "approve"), ("review", "dismiss"), ("check", "done"), ("aler
 
 # Pages that draw on each watch group, so an approval says where to look.
 GROUP_PAGES = {
-    "bdnf": ["index.html"],
-    "psy": ["index.html", "pharma.html"],
-    "cp": ["index.html"],
-    "bird": ["index.html", "comparative.html"],
-    "int": ["index.html"],
-    "gen": ["index.html"],
+    "bdnf": ["evidence.html"],
+    "psy": ["evidence.html", "pharma.html"],
+    "cp": ["evidence.html"],
+    "bird": ["evidence.html", "comparative.html"],
+    "int": ["evidence.html"],
+    "gen": ["evidence.html"],
 }
 
 
@@ -80,7 +80,7 @@ def to_reading_entry(item, today):
     return {"pmid": item["pmid"], "doi": item["doi"], "group": item["group"], "title": item["title"],
             "authors": item["authors"], "journal": item["journal"], "year": item["year"],
             "preprint": is_preprint(doi=item["doi"], journal=item["journal"]),
-            "approved": today, "pages": GROUP_PAGES.get(item["group"], ["index.html"]),
+            "approved": today, "pages": GROUP_PAGES.get(item["group"], ["evidence.html"]),
             "page_check": "open"}
 
 

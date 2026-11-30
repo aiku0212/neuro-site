@@ -5530,5 +5530,992 @@
     },
     "citations": 27,
     "citations_checked": "2026-11-28"
+  },
+  {
+    "group": "learn",
+    "title": "Active transport of cations in giant axons from Sepia and Loligo",
+    "authors": "Hodgkin and Keynes",
+    "year": 1955,
+    "journal": "The Journal of Physiology",
+    "doi": "10.1113/jphysiol.1955.sp005290",
+    "meta_analysis": false,
+    "site_title": "Active transport of cations in giant axons from Sepia and Loligo",
+    "site_year": 1955,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the spike claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 535,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "The effects of injecting 'energy-rich' phosphate compounds on the active transport of ions in the giant axons of Loligo",
+    "authors": "Caldwell et al.",
+    "year": 1960,
+    "journal": "The Journal of Physiology",
+    "doi": "10.1113/jphysiol.1960.sp006509",
+    "meta_analysis": false,
+    "site_title": "The effects of injecting 'energy-rich' phosphate compounds on the active transport of ions in the giant axons of Loligo",
+    "site_year": 1960,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the spike claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 233,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "The impulses produced by sensory nerve-endings: Part II. The response of a single end-organ",
+    "authors": "Adrian and Zotterman",
+    "year": 1926,
+    "journal": "The Journal of Physiology",
+    "doi": "10.1113/jphysiol.1926.sp002281",
+    "meta_analysis": false,
+    "site_title": "The impulses produced by sensory nerve-endings: Part II. The response of a single end-organ",
+    "site_year": 1926,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the spike claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 413,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "The action potential in mammalian central neurons",
+    "authors": "Bean",
+    "year": 2007,
+    "journal": "Nature Reviews Neuroscience",
+    "doi": "10.1038/nrn2148",
+    "meta_analysis": false,
+    "site_title": "The action potential in mammalian central neurons",
+    "site_year": 2007,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the spike claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 1712,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Energy-efficient action potentials in hippocampal mossy fibers",
+    "authors": "Alle et al.",
+    "year": 2009,
+    "journal": "Science",
+    "doi": "10.1126/science.1174331",
+    "meta_analysis": false,
+    "site_title": "Energy-efficient action potentials in hippocampal mossy fibers",
+    "site_year": 2009,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the spike claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 396,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Channel noise in neurons",
+    "authors": "White et al.",
+    "year": 2000,
+    "journal": "Trends in Neurosciences",
+    "doi": "10.1016/s0166-2236(99)01521-0",
+    "meta_analysis": false,
+    "site_title": "Channel noise in neurons",
+    "site_year": 2000,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the spike claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 586,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Inactivation of the sodium channel. II. Gating current experiments",
+    "authors": "Armstrong and Bezanilla",
+    "year": 1977,
+    "journal": "The Journal of General Physiology",
+    "doi": "10.1085/jgp.70.5.567",
+    "meta_analysis": false,
+    "site_title": "Inactivation of the sodium channel. II. Gating current experiments",
+    "site_year": 1977,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the spike claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 738,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Tetrodotoxin blockage of sodium conductance increase in lobster giant axons",
+    "authors": "Narahashi et al.",
+    "year": 1964,
+    "journal": "The Journal of General Physiology",
+    "doi": "10.1085/jgp.47.5.965",
+    "meta_analysis": false,
+    "site_title": "Tetrodotoxin blockage of sodium conductance increase in lobster giant axons",
+    "site_year": 1964,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the spike claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 805,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Anomalous rectification in the squid giant axon injected with tetraethylammonium chloride",
+    "authors": "Armstrong and Binstock",
+    "year": 1965,
+    "journal": "The Journal of General Physiology",
+    "doi": "10.1085/jgp.48.5.859",
+    "meta_analysis": false,
+    "site_title": "Anomalous rectification in the squid giant axon injected with tetraethylammonium chloride",
+    "site_year": 1965,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the spike claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 270,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "The selective inhibition of delayed potassium currents in nerve by tetraethylammonium ion",
+    "authors": "Hille",
+    "year": 1967,
+    "journal": "The Journal of General Physiology",
+    "doi": "10.1085/jgp.50.5.1287",
+    "meta_analysis": false,
+    "site_title": "The selective inhibition of delayed potassium currents in nerve by tetraethylammonium ion",
+    "site_year": 1967,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the spike claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 343,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Direct measurement of coupling between dendritic spines and shafts",
+    "authors": "Svoboda et al.",
+    "year": 1996,
+    "journal": "Science",
+    "doi": "10.1126/science.272.5262.716",
+    "meta_analysis": false,
+    "site_title": "Direct measurement of coupling between dendritic spines and shafts",
+    "site_year": 1996,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the synapse claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 448,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Synaptic amplification by dendritic spines enhances input cooperativity",
+    "authors": "Harnett et al.",
+    "year": 2012,
+    "journal": "Nature",
+    "doi": "10.1038/nature11554",
+    "meta_analysis": false,
+    "site_title": "Synaptic amplification by dendritic spines enhances input cooperativity",
+    "site_year": 2012,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the synapse claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 290,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Spine neck plasticity regulates compartmentalization of synapses",
+    "authors": "Tønnesen et al.",
+    "year": 2014,
+    "journal": "Nature Neuroscience",
+    "doi": "10.1038/nn.3682",
+    "meta_analysis": false,
+    "site_title": "Spine neck plasticity regulates compartmentalization of synapses",
+    "site_year": 2014,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the synapse claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 475,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Spine-neck geometry determines NMDA receptor-dependent Ca2+ signaling in dendrites",
+    "authors": "Noguchi et al.",
+    "year": 2005,
+    "journal": "Neuron",
+    "doi": "10.1016/j.neuron.2005.03.015",
+    "meta_analysis": false,
+    "site_title": "Spine-neck geometry determines NMDA receptor-dependent Ca2+ signaling in dendrites",
+    "site_year": 2005,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the synapse claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 405,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Ultrastructure of dendritic spines: correlation between synaptic and spine morphologies",
+    "authors": "Arellano et al.",
+    "year": 2007,
+    "journal": "Frontiers in Neuroscience",
+    "doi": "10.3389/neuro.01.1.1.010.2007",
+    "meta_analysis": false,
+    "site_title": "Ultrastructure of dendritic spines: correlation between synaptic and spine morphologies",
+    "site_year": 2007,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the synapse claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 536,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Coordination of size and number of excitatory and inhibitory synapses results in a balanced structural plasticity along mature hippocampal CA1 dendrites during LTP",
+    "authors": "Bourne and Harris",
+    "year": 2011,
+    "journal": "Hippocampus",
+    "doi": "10.1002/hipo.20768",
+    "meta_analysis": false,
+    "site_title": "Coordination of size and number of excitatory and inhibitory synapses results in a balanced structural plasticity along mature hippocampal CA1 dendrites during LTP",
+    "site_year": 2011,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the synapse claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 311,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Transient and persistent dendritic spines in the neocortex in vivo",
+    "authors": "Holtmaat et al.",
+    "year": 2005,
+    "journal": "Neuron",
+    "doi": "10.1016/j.neuron.2005.01.003",
+    "meta_analysis": false,
+    "site_title": "Transient and persistent dendritic spines in the neocortex in vivo",
+    "site_year": 2005,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the synapse claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 1062,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Synaptogenesis via dendritic filopodia in developing hippocampal area CA1",
+    "authors": "Fiala et al.",
+    "year": 1998,
+    "journal": "The Journal of Neuroscience",
+    "doi": "10.1523/jneurosci.18-21-08900.1998",
+    "meta_analysis": false,
+    "site_title": "Synaptogenesis via dendritic filopodia in developing hippocampal area CA1",
+    "site_year": 1998,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the synapse claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 666,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Long-term in vivo imaging of experience-dependent synaptic plasticity in adult cortex",
+    "authors": "Trachtenberg et al.",
+    "year": 2002,
+    "journal": "Nature",
+    "doi": "10.1038/nature01273",
+    "meta_analysis": false,
+    "site_title": "Long-term in vivo imaging of experience-dependent synaptic plasticity in adult cortex",
+    "site_year": 2002,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the synapse claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 1719,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Labelling and optical erasure of synaptic memory traces in the motor cortex",
+    "authors": "Hayashi-Takagi et al.",
+    "year": 2015,
+    "journal": "Nature",
+    "doi": "10.1038/nature15257",
+    "meta_analysis": false,
+    "site_title": "Labelling and optical erasure of synaptic memory traces in the motor cortex",
+    "site_year": 2015,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the synapse claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 651,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Cortical area and species differences in dendritic spine morphology",
+    "authors": "Benavides-Piccione et al.",
+    "year": 2002,
+    "journal": "Journal of Neurocytology",
+    "doi": "10.1023/a:1024134312173",
+    "meta_analysis": false,
+    "site_title": "Cortical area and species differences in dendritic spine morphology",
+    "site_year": 2002,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the synapse claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 196,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Time cells in the hippocampus: a new dimension for mapping memories",
+    "authors": "Eichenbaum",
+    "year": 2014,
+    "journal": "Nature Reviews Neuroscience",
+    "doi": "10.1038/nrn3827",
+    "meta_analysis": false,
+    "site_title": "Time cells in the hippocampus: a new dimension for mapping memories",
+    "site_year": 2014,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the timecells claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 744,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Internally Generated Cell Assembly Sequences in the Rat Hippocampus",
+    "authors": "Pastalkova et al.",
+    "year": 2008,
+    "journal": "Science",
+    "doi": "10.1126/science.1159775",
+    "meta_analysis": false,
+    "site_title": "Internally Generated Cell Assembly Sequences in the Rat Hippocampus",
+    "site_year": 2008,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the timecells claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 1221,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "A neural microcircuit model for a scalable scale-invariant representation of time",
+    "authors": "Liu et al.",
+    "year": 2019,
+    "journal": "Hippocampus",
+    "doi": "10.1002/hipo.22994",
+    "meta_analysis": false,
+    "site_title": "A neural microcircuit model for a scalable scale-invariant representation of time",
+    "site_year": 2019,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the timecells claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 52,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Distinct Hippocampal Time Cell Sequences Represent Odor Memories in Immobilized Rats",
+    "authors": "MacDonald et al.",
+    "year": 2013,
+    "journal": "The Journal of Neuroscience",
+    "doi": "10.1523/JNEUROSCI.1537-13.2013",
+    "meta_analysis": false,
+    "site_title": "Distinct Hippocampal Time Cell Sequences Represent Odor Memories in Immobilized Rats",
+    "site_year": 2013,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the timecells claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 287,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Differential Emergence and Stability of Sensory and Temporal Representations in Context-Specific Hippocampal Sequences",
+    "authors": "Taxidis et al.",
+    "year": 2020,
+    "journal": "Neuron",
+    "doi": "10.1016/j.neuron.2020.08.028",
+    "meta_analysis": false,
+    "site_title": "Differential Emergence and Stability of Sensory and Temporal Representations in Context-Specific Hippocampal Sequences",
+    "site_year": 2020,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the timecells claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 146,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "A distributed representation of internal time",
+    "authors": "Howard et al.",
+    "year": 2015,
+    "journal": "Psychological Review",
+    "doi": "10.1037/a0037840",
+    "meta_analysis": false,
+    "site_title": "A distributed representation of internal time",
+    "site_year": 2015,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the timecells claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 122,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Compressed Timeline of Recent Experience in Monkey Lateral Prefrontal Cortex",
+    "authors": "Tiganj et al.",
+    "year": 2018,
+    "journal": "Journal of Cognitive Neuroscience",
+    "doi": "10.1162/jocn_a_01273",
+    "meta_analysis": false,
+    "site_title": "Compressed Timeline of Recent Experience in Monkey Lateral Prefrontal Cortex",
+    "site_year": 2018,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the timecells claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 66,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Cell Assembly Sequences Arising from Spike Threshold Adaptation Keep Track of Time in the Hippocampus",
+    "authors": "Itskov et al.",
+    "year": 2011,
+    "journal": "The Journal of Neuroscience",
+    "doi": "10.1523/JNEUROSCI.3773-10.2011",
+    "meta_analysis": false,
+    "site_title": "Cell Assembly Sequences Arising from Spike Threshold Adaptation Keep Track of Time in the Hippocampus",
+    "site_year": 2011,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the timecells claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 167,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Recurrent Network Models of Sequence Generation and Memory",
+    "authors": "Rajan et al.",
+    "year": 2016,
+    "journal": "Neuron",
+    "doi": "10.1016/j.neuron.2016.02.009",
+    "meta_analysis": false,
+    "site_title": "Recurrent Network Models of Sequence Generation and Memory",
+    "site_year": 2016,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the timecells claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 376,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "The Neural Basis of Timing: Distributed Mechanisms for Diverse Functions",
+    "authors": "Paton and Buonomano",
+    "year": 2018,
+    "journal": "Neuron",
+    "doi": "10.1016/j.neuron.2018.03.045",
+    "meta_analysis": false,
+    "site_title": "The Neural Basis of Timing: Distributed Mechanisms for Diverse Functions",
+    "site_year": 2018,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the timecells claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 465,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Hippocampal \"Time Cells\": Time versus Path Integration",
+    "authors": "Kraus et al.",
+    "year": 2013,
+    "journal": "Neuron",
+    "doi": "10.1016/j.neuron.2013.04.015",
+    "meta_analysis": false,
+    "site_title": "Hippocampal \"Time Cells\": Time versus Path Integration",
+    "site_year": 2013,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the timecells claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 492,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Development and Statement",
+    "authors": "Fusaroli et al.",
+    "year": 2024,
+    "journal": "Drug Safety",
+    "doi": "10.1007/s40264-024-01421-9",
+    "meta_analysis": false,
+    "site_title": "The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Development and Statement",
+    "site_year": 2024,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 338,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Drug Treatment of Canine Acral Lick: An Animal Model of Obsessive-compulsive Disorder",
+    "authors": "Rapoport et al.",
+    "year": 1992,
+    "journal": "Archives of General Psychiatry",
+    "doi": "10.1001/archpsyc.1992.01820070011002",
+    "meta_analysis": false,
+    "site_title": "Drug Treatment of Canine Acral Lick: An Animal Model of Obsessive-compulsive Disorder",
+    "site_year": 1992,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 162,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Randomized, controlled clinical trial of the efficacy of fluoxetine for treatment of compulsive disorders in dogs",
+    "authors": "Irimajiri et al.",
+    "year": 2009,
+    "journal": "Journal of the American Veterinary Medical Association",
+    "doi": "10.2460/javma.235.6.705",
+    "meta_analysis": false,
+    "site_title": "Randomized, controlled clinical trial of the efficacy of fluoxetine for treatment of compulsive disorders in dogs",
+    "site_year": 2009,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 54,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Use of low doses of ketamine administered by constant rate infusion as an adjunct for postoperative analgesia in dogs",
+    "authors": "Wagner et al.",
+    "year": 2002,
+    "journal": "Journal of the American Veterinary Medical Association",
+    "doi": "10.2460/javma.2002.221.72",
+    "meta_analysis": false,
+    "site_title": "Use of low doses of ketamine administered by constant rate infusion as an adjunct for postoperative analgesia in dogs",
+    "site_year": 2002,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 158,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Use of trazodone to facilitate postsurgical confinement in dogs",
+    "authors": "Gruen et al.",
+    "year": 2014,
+    "journal": "Journal of the American Veterinary Medical Association",
+    "doi": "10.2460/javma.245.3.296",
+    "meta_analysis": false,
+    "site_title": "Use of trazodone to facilitate postsurgical confinement in dogs",
+    "site_year": 2014,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 88,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Effects of a single oral dose of gabapentin on storm phobia in dogs: A double-blind, placebo-controlled crossover trial",
+    "authors": "Bleuer-Elsner et al.",
+    "year": 2021,
+    "journal": "Veterinary Record",
+    "doi": "10.1002/vetr.453",
+    "meta_analysis": false,
+    "site_title": "Effects of a single oral dose of gabapentin on storm phobia in dogs: A double-blind, placebo-controlled crossover trial",
+    "site_year": 2021,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 32,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "The Novel Anticonvulsant Drug, Gabapentin (Neurontin), Binds to the α2δ Subunit of a Calcium Channel",
+    "authors": "Gee et al.",
+    "year": 1996,
+    "journal": "Journal of Biological Chemistry",
+    "doi": "10.1074/jbc.271.10.5768",
+    "meta_analysis": false,
+    "site_title": "The Novel Anticonvulsant Drug, Gabapentin (Neurontin), Binds to the α2δ Subunit of a Calcium Channel",
+    "site_year": 1996,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 1017,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Pharmacokinetics of oral gabapentin in greyhound dogs",
+    "authors": "KuKanich and Cohen",
+    "year": 2011,
+    "journal": "The Veterinary Journal",
+    "doi": "10.1016/j.tvjl.2009.09.022",
+    "meta_analysis": false,
+    "site_title": "Pharmacokinetics of oral gabapentin in greyhound dogs",
+    "site_year": 2011,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 65,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Critical Period in the Social Development of Dogs",
+    "authors": "Freedman et al.",
+    "year": 1961,
+    "journal": "Science",
+    "doi": "10.1126/science.133.3457.1016",
+    "meta_analysis": false,
+    "site_title": "Critical Period in the Social Development of Dogs",
+    "site_year": 1961,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 213,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Environmental Effects on Compulsive Tail Chasing in Dogs",
+    "authors": "Tiira et al.",
+    "year": 2012,
+    "journal": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0041684",
+    "meta_analysis": false,
+    "site_title": "Environmental Effects on Compulsive Tail Chasing in Dogs",
+    "site_year": 2012,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 66,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "An Observational Study with Long-Term Follow-Up of Canine Cognitive Dysfunction: Clinical Characteristics, Survival, and Risk Factors",
+    "authors": "Fast et al.",
+    "year": 2013,
+    "journal": "Journal of Veterinary Internal Medicine",
+    "doi": "10.1111/jvim.12109",
+    "meta_analysis": false,
+    "site_title": "An Observational Study with Long-Term Follow-Up of Canine Cognitive Dysfunction: Clinical Characteristics, Survival, and Risk Factors",
+    "site_year": 2013,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 100,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "β-Amyloid Accumulation Correlates with Cognitive Dysfunction in the Aged Canine",
+    "authors": "Cummings et al.",
+    "year": 1996,
+    "journal": "Neurobiology of Learning and Memory",
+    "doi": "10.1006/nlme.1996.0039",
+    "meta_analysis": false,
+    "site_title": "β-Amyloid Accumulation Correlates with Cognitive Dysfunction in the Aged Canine",
+    "site_year": 1996,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 200,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "An open science study of ageing in companion dogs",
+    "authors": "Creevy et al.",
+    "year": 2022,
+    "journal": "Nature",
+    "doi": "10.1038/s41586-021-04282-9",
+    "meta_analysis": false,
+    "site_title": "An open science study of ageing in companion dogs",
+    "site_year": 2022,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 140,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Data Mining of the Public Version of the FDA Adverse Event Reporting System",
+    "authors": "Sakaeda et al.",
+    "year": 2013,
+    "journal": "International Journal of Medical Sciences",
+    "doi": "10.7150/ijms.6048",
+    "meta_analysis": false,
+    "site_title": "Data Mining of the Public Version of the FDA Adverse Event Reporting System",
+    "site_year": 2013,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 1046,
+    "citations_checked": "2026-11-30"
+  },
+  {
+    "group": "learn",
+    "title": "Under-Reporting of Adverse Drug Reactions: A Systematic Review",
+    "authors": "Hazell and Shakir",
+    "year": 2006,
+    "journal": "Drug Safety",
+    "doi": "10.2165/00002018-200629050-00003",
+    "meta_analysis": false,
+    "site_title": "Under-Reporting of Adverse Drug Reactions: A Systematic Review",
+    "site_year": 2006,
+    "updates": [],
+    "verification": {
+      "status": "confirmed",
+      "reasons": [
+        "Added in the comparative claim audit; Crossref and abstract checked by two independent passes, no retraction"
+      ],
+      "checked": "2026-11-30"
+    },
+    "citations": 1608,
+    "citations_checked": "2026-11-30"
   }
 ]

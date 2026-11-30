@@ -130,42 +130,83 @@
 <link rel="stylesheet" href="assets/atlas.css">
 
 <div class="bar">
-  <span class="brand">Neuro<b>scope</b></span>
+  <a class="brand" href="index.html" aria-label="Neuroscope home">Neuro<b>scope</b></a>
   <nav class="tabs" aria-label="Site">
-    <a class="tab" href="app.html">Explore</a>
-    <a class="tab" href="app.html#analyze">Analyze</a>
-    <a class="tab" href="spike.html">Spike</a>
-    <a class="tab" href="synapse.html">Spines</a>
-    <a class="tab" href="pharma.html">Pharmacology</a>
-    <a class="tab" href="index.html">Evidence</a>
-    <a class="tab" href="comparative.html" aria-current="true">Comparative</a>
-    <a class="tab" href="timecells.html">Time</a>
-    <a class="tab" href="learn.html">Learn</a>
-    <a class="tab" href="references.html">Sources</a>
+    <details class="menu" name="site-menu"><summary class="tab">Explore the brain</summary>
+      <div class="drop">
+        <a href="app.html"><b>Brain to receptor</b><span>Zoom from the whole brain down to one receptor, and measure a neuron.</span></a>
+        <a href="scans.html"><b>MRI brain scan</b><span>Slice through a real MRI brain in any direction.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab">How neurons work</summary>
+      <div class="drop">
+        <a href="spike.html"><b>Action potential</b><span>Fire a neuron with the 1952 Hodgkin–Huxley equations.</span></a>
+        <a href="synapse.html"><b>Dendritic spines</b><span>A 3D model of spines and how their shape changes.</span></a>
+        <a href="pharma.html"><b>Drugs at the synapse</b><span>How six drug classes act, with real receptor structures.</span></a>
+        <a href="timecells.html"><b>Time cells</b><span>A model of how the brain could keep track of time.</span></a>
+        <a href="conditioning.html"><b>Conditioning</b><span>Train, extinguish and test a learning model.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab">Real recordings</summary>
+      <div class="drop">
+        <a href="recordings.html"><b>EEG and ECG</b><span>Real brain and heart recordings you can read.</span></a>
+        <a href="sleep.html"><b>A night of sleep</b><span>One real night, stage by stage, and what sleep does for memory.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab on">How we know</summary>
+      <div class="drop">
+        <a href="methods.html"><b>Lab methods</b><span>How brain tissue is sliced, stained and imaged.</span></a>
+        <a href="evidence.html"><b>Neuroplasticity evidence</b><span>What studies of brain rewiring measured, including null results.</span></a>
+        <a href="comparative.html" aria-current="page"><b>Dogs and people</b><span>The same drugs and receptors in two species.</span></a>
+        <a href="references.html"><b>Sources</b><span>Every source the site cites, checked daily.</span></a>
+      </div></details>
+    <a class="tab" href="news.html">News</a>
     <a class="tab" href="about.html">About</a>
   </nav>
+  <details class="mnav"><summary>Menu</summary>
+    <nav class="sheet" aria-label="Site, all pages">
+      <p>Explore the brain</p>
+      <a href="app.html">Brain to receptor</a>
+      <a href="scans.html">MRI brain scan</a>
+      <p>How neurons work</p>
+      <a href="spike.html">Action potential</a>
+      <a href="synapse.html">Dendritic spines</a>
+      <a href="pharma.html">Drugs at the synapse</a>
+      <a href="timecells.html">Time cells</a>
+      <a href="conditioning.html">Conditioning</a>
+      <p>Real recordings</p>
+      <a href="recordings.html">EEG and ECG</a>
+      <a href="sleep.html">A night of sleep</a>
+      <p>How we know</p>
+      <a href="methods.html">Lab methods</a>
+      <a href="evidence.html">Neuroplasticity evidence</a>
+      <a href="comparative.html" aria-current="page">Dogs and people</a>
+      <a href="references.html">Sources</a>
+      <p>More</p>
+      <a href="learn.html">All topics</a>
+      <a href="news.html">News</a>
+      <a href="about.html">About</a>
+    </nav>
+  </details>
 </div>
 <script src="assets/nav.js" defer></script>
 
 <main>
 
   <p class="eyebrow mono">Comparative Neuropsychiatry</p>
-  <h1 class="serif">Dogs have the same drug receptors as people but <em>cannot describe symptoms</em></h1>
-  <p class="lede">Everything else on this site measures plasticity (the brain's ability to change) in humans, the one
-    species that can describe what a drug feels like. <strong>Dogs are prescribed the same
-    drugs, which act on the same receptors, but they cannot describe anything.</strong> That
-    gap is not a limitation of veterinary medicine. It is a central open problem in animal neuroscience, and parts of it are measurable.</p>
+  <h1 class="serif">Dogs are given some of the same drugs as people but <em>cannot describe symptoms</em></h1>
+  <p class="lede">Most of this site is about plasticity (the brain's ability to change) in humans, the one
+    species that can describe what a drug feels like. <strong>Dogs are prescribed some of the same
+    drugs, but they cannot describe anything.</strong> That
+    gap is not only a limitation of veterinary medicine. It is an open problem wherever an animal's pain or emotion is studied: with no verbal report, there is no direct way to check a label of pain or emotion against what the animal feels.<sup><a href=#r-1>1</a></sup> Parts of it are measurable.</p>
 
   <div class="counts mono">
     <div><b>1,378,854</b><span>Vet adverse-event reports</span></div>
     <div><b>21,054,159</b><span>Human adverse-event reports (FAERS)</span></div>
     <div><b>12 / 40</b><span>Top dog terms with a human match</span></div>
-    <div><b>5.55&times;</b><span>Canine lethargy vs human lethargy or somnolence (sleepiness)</span></div>
+    <div><b>5.55&times;</b><span>Share of dog reports listing lethargy vs share of human reports listing lethargy or somnolence (sleepiness). Not a risk ratio</span></div>
   </div>
 
   <div class="caveat">
     <h3>If your pet takes one of these medications</h3>
-    <p>This page is research commentary, not veterinary advice. Adverse-event reports cannot show that a drug caused a problem, or how often it happens. Do not stop or change a pet's medication, or give a pet a medication prescribed for a person, without talking to a veterinarian. <a href="about.html" style="color:inherit">About and limits</a></p>
+    <p>This page is research commentary, not veterinary advice. Adverse-event reports cannot show that a drug caused a problem, or how often it happens.<sup><a href=#r-2>2</a></sup> Do not stop or change a pet's medication, or give a pet a medication prescribed for a person, without talking to a veterinarian. <a href="about.html" style="color:inherit">About and limits</a></p>
   </div>
 
   <!-- ============ 1. SHARED PHARMACOLOGY ============ -->
@@ -173,8 +214,8 @@
     <h2 class="mono">Drugs given to both people and dogs</h2>
     <p class="gnote">The &ldquo;What each intervention acts on at the synapse&rdquo; section of the Evidence page models fluoxetine binding
       weakly to TrkB, a receptor whose signalling helps neurons grow and strengthen their
-      connections. It also models ketamine reducing inhibition in the local network. Both
-      of those drugs are given to dogs. So are most of the others.</p>
+      connections.<sup><a href=#r-3>3</a></sup> It also models ketamine reducing inhibition in the local network. That idea comes from recordings in awake rats given a drug that blocks NMDA receptors.<sup><a href=#r-4>4</a></sup> Ketamine's antidepressant effect is usually attributed to blocking the same receptors, though that account is debated.<sup><a href=#r-3>3</a></sup> Both
+      of those drugs are also given to dogs.<sup><a href=#r-5>5</a>,<a href=#r-6>6</a>,<a href=#r-7>7</a></sup></p>
 
     <div class="scroller">
       <table>
@@ -208,7 +249,7 @@
       </table>
     </div>
     <p class="gnote" style="margin-top:14px">The listed uses are approximate, and some
-      are off-label. Only fluoxetine's canine approval has been checked against a label so far.
+      are off-label. Only fluoxetine's canine approval has been checked against a label so far. Three other canine uses have at least one small veterinary study behind them: trazodone for calm confinement after orthopaedic surgery (36 dogs, owner-rated, no placebo group),<sup><a href=#r-8>8</a></sup> gabapentin for fear during thunderstorms (18 dogs, owner-rated, placebo-controlled),<sup><a href=#r-9>9</a></sup> and low-dose ketamine added to other pain relief after surgery (27 dogs, 13 of them given ketamine).<sup><a href=#r-7>7</a></sup> The human uses in the table have not been checked against labels here.
       The point of the table is the overlap, not the detail.</p>
   </div>
 
@@ -218,11 +259,11 @@
     <p class="gnote">The percentages are measured. The interpretation below them is a hypothesis.
       The figures compare the reactions reported with gabapentin in dogs and in humans.
       They come from the FDA's two spontaneous-reporting systems, which collect reports of
-      suspected reactions as they arrive rather than through planned studies. The data were
+      suspected reactions as they arrive rather than through planned studies. Reports like these cannot prove that a drug caused an event, and cannot show how often an event happens.<sup><a href=#r-2>2</a></sup> The data were
       retrieved from openFDA, the FDA's public data service, in November 2026. Dog figures count
       safety reports only: 8,444 of 9,028. Almost all of the 584 left out are reports that a
       product did not work. Gabapentin is rarely the main product in these dog reports. In the
-      first 100 safety reports openFDA returns, it was never the first drug listed. The first
+      first 100 safety reports openFDA returned on 30 November 2026, it was the first drug listed in one, and 99 of the 100 listed more than one drug. The first
       drug was usually another veterinary drug, such as bedinvetmab, grapiprant or carprofen. So the dog
       figures almost always describe reports in which gabapentin was given alongside something else, not
       reactions to gabapentin alone. The human figures also count gabapentin in any role.</p>
@@ -273,7 +314,7 @@
       </svg>
     </div>
 
-    <p>Taken at face value, the numbers suggest dogs are more than five times as likely as people to become lethargic on gabapentin. (The human figure pools two terms: 0.59% of reports say lethargy and 2.71% say somnolence, 3.21% with either. Treating them as one symptom is a judgment call, and using lethargy alone would make the gap far larger.) That reading is probably wrong, and the reason is the main problem this page is about. <strong>About a fifth of human gabapentin reports list at least one of six internal states that are hard to see from outside</strong>: pain, fatigue, nausea, headache, dizziness or anxiety. Owners can record some of these: pain appears in 5.64% of dog reports. A dog given the same drug, which acts on the same receptors, may have its experience recorded as a single word, because that may be the only word the observer has. Differences in patient populations and in reasons for prescribing also contribute.</p>
+    <p>Taken at face value, the numbers suggest dogs are more than five times as likely as people to become lethargic on gabapentin. (The human figure pools two terms: 0.59% of reports say lethargy and 2.71% say somnolence, 3.21% with either. Treating them as one symptom is a judgment call, and using lethargy alone would make the gap far larger.) That reading is probably wrong, and the reason is the main problem this page is about. <strong>About a fifth of human gabapentin reports list at least one of six internal states that are hard to see from outside</strong>: pain, fatigue, nausea, headache, dizziness or anxiety. Owners can record some of these: pain appears in 5.64% of dog reports. A dog given the same drug may have its experience recorded as a single word, because that may be the only word the observer has. (One known binding site for gabapentin is the &alpha;2&delta; subunit, one part of a calcium channel. It was identified in pig brain.<sup><a href=#r-10>10</a></sup> This page has not found a direct comparison of that site in dogs and people.) Other differences may also contribute: who the patients are, why the drug was prescribed, who files the report, which other drugs were given, and how each species handles the drug. In one study of six healthy greyhounds, gabapentin was absorbed and eliminated quickly.<sup><a href=#r-11>11</a></sup></p>
 
     <p class="pull serif">Canine "lethargy" may not be one symptom. It may be many different inner symptoms, all recorded as the one sign a person
       can see from across the room.</p>
@@ -282,12 +323,12 @@
       Supervised models that recognize pain in animals learn from examples that people
       have labelled. The labels are one of two kinds: an expert's reading of the
       animal's behaviour, or whether the recording was made during a stimulus expected to be
-      painful. Neither is the animal's own report, because the patient cannot be
+      painful.<sup><a href=#r-1>1</a></sup> Neither is the animal's own report, because the patient cannot be
       interviewed. Models of emotional states such as anxiety or distress face the same
       gap. A 2024 review of automated pain recognition calls the lack of a consistent
       ground truth (a reliable correct answer to train and test models against) a
       significant limitation (Chiavaccini et al., <em>Frontiers in
-      Veterinary Science</em> 2024). That limitation is the problem this
+      Veterinary Science</em> 2024).<sup><a href=#r-1>1</a></sup> That limitation is the problem this
       work is meant to address.</p>
   </div>
 
@@ -296,7 +337,7 @@
     <h2 class="mono">Three bridges from this site to pet psychiatry</h2>
     <p class="gnote">Each connects an existing section of this site to a pet behaviour or
       condition that has a public data source. They are ordered by how directly
-      the site already covers the mechanism. <strong>These are not yet sourced. Treat them as
+      the site already covers the mechanism. <strong>Single sentences below now carry citations, but the links drawn between them are this site's own and are untested. Treat them as
       hypotheses, as explained under Provenance below.</strong></p>
 
     <div class="bridges">
@@ -306,11 +347,11 @@
         <h3 class="serif">The socialization window</h3>
         <p>The Evidence page argues that critical periods, times early in life when
           experience changes brain circuits most easily, are actively closed by molecules that
-          limit how much the brain can change. It uses songbirds to show that the timing of
-          that closure differs by species. Dogs show the same pattern, with lifelong effects
-          on behaviour. A puppy's socialization window closes in the first months. After
-          that, fear responses generalize, spreading to similar situations, and rarely
-          fully reverse.</p>
+          limit how much the brain can change.<sup><a href=#r-12>12</a></sup> It uses songbirds to show that the timing of
+          that closure differs by species.<sup><a href=#r-13>13</a></sup> Dogs also have an early sensitive window, with lasting effects
+          on behaviour. In a 1961 experiment, litters of puppies lived with their mother in fenced fields, away from people, from 2 to 14 weeks of age. Withdrawal from people grew after 5 weeks. Puppies not socialized before 14 weeks withdrew so strongly that normal relationships with people could not be established afterwards.<sup><a href=#r-14>14</a></sup> That is one
+          old study of field-reared litters, not a study of pet dogs. No source found for this page tests whether the molecules that close critical periods in other species do so in dogs. That link is
+          a hypothesis.</p>
         <p class="link">Extends <b>&ldquo;How and why critical periods close&rdquo;</b> &middot;
           perineuronal nets, Scott &amp; Fuller lineage</p>
       </div>
@@ -319,12 +360,12 @@
         <p class="k">Bridge 02 &middot; Compulsion</p>
         <p class="fig-note"><span class="fig-kind" data-kind="hypothesis">Unsourced hypothesis</span></p>
         <h3 class="serif">Canine compulsive disorder</h3>
-        <p>Researchers treat tail-chasing and acral lick dermatitis (sores from repeated
-          licking of a leg or paw) as a naturally occurring model of human OCD. These
-          behaviours respond to the same drug class, and their concentration in certain
-          breeds implies a genetic basis rather than environment alone. They form a
+        <p>Tail-chasing and acral lick dermatitis (sores from repeated
+          licking of a leg or paw) have each been proposed as a naturally occurring model of human OCD.<sup><a href=#r-5>5</a>,<a href=#r-15>15</a></sup> In three small crossover comparisons covering 42 dogs with lick dermatitis, drugs that block serotonin reuptake, including fluoxetine, helped. The comparison treatments did not.<sup><a href=#r-5>5</a></sup> A later placebo-controlled trial of fluoxetine in 63 dogs with compulsive disorders was less clear: owners rated more treated dogs as improved, but diary counts of episodes did not differ.<sup><a href=#r-6>6</a></sup> Tail chasing
+          is reported to be more common in certain
+          breeds, which has led researchers to suggest that genes play a part.<sup><a href=#r-15>15</a></sup> Environment may matter too. In an owner survey of 368 dogs from four breeds, dogs given dietary supplements and neutered females chased their tails less, and tail chasers had left their mothers earlier.<sup><a href=#r-15>15</a></sup> These are associations from a survey, not proof of cause. The same study found no link to CDH2, a gene region tied earlier to flank sucking in dogs.<sup><a href=#r-15>15</a></sup> These behaviours form a
           spontaneous animal model. The behaviours arise on their own in homes shared
-          with people, something no rodent model offers.</p>
+          with people, not in a laboratory.</p>
         <p class="link">Extends <b>&ldquo;What each intervention acts on at the synapse&rdquo;</b> &middot;
           SSRI state</p>
       </div>
@@ -333,14 +374,14 @@
         <p class="k">Bridge 03 &middot; Decline</p>
         <p class="fig-note"><span class="fig-kind" data-kind="hypothesis">Mostly unsourced</span></p>
         <h3 class="serif">Cognitive dysfunction</h3>
-        <p>Canine cognitive dysfunction syndrome involves amyloid pathology, a build-up of
-          amyloid protein in the brain. It shows up as disorientation, altered social
-          interaction, and sleep-cycle disruption. Dogs live shorter lives and are exposed
-          to the same indoor environments as we are, so a longitudinal cohort (a group
-          followed over time) covers adulthood to old age in years rather than decades.
+        <p>Canine cognitive dysfunction syndrome is linked to amyloid pathology, a build-up of
+          amyloid protein in the brain.<sup><a href=#r-16>16</a></sup> In a laboratory study of 20 dogs, more amyloid went with worse scores on three of six learning and memory tasks. That is a correlation, not proof of cause, and the dogs were tested on laboratory tasks, not diagnosed in a clinic.<sup><a href=#r-17>17</a></sup> The syndrome shows up as disorientation, altered social
+          interaction, anxiety and sleep-cycle disruption.<sup><a href=#r-16>16</a></sup> Dogs live shorter lives and share
+          the human environment, so a longitudinal cohort (a group
+          followed over time) covers adulthood to old age in years rather than decades.<sup><a href=#r-18>18</a></sup>
           The dog-to-human age relationship is not a fixed ratio: a DNA methylation study
           in Labrador Retrievers found it is non-linear (Wang et al., <em>Cell Systems</em>
-          2020). DNA methylation is a pattern of chemical tags on DNA, and parts of the
+          2020).<sup><a href=#r-19>19</a></sup> The study covered 104 dogs of that one breed. DNA methylation is a pattern of chemical tags on DNA, and parts of the
           pattern change with age.</p>
         <p class="link">Not yet covered on this site &middot; Dog Aging Project is the public cohort</p>
       </div>
@@ -354,18 +395,53 @@
       alongside the analysis. Spontaneous reports have no denominator, meaning no count of
       how many animals or people took the drug. Disproportionality, where a reaction makes
       up a larger share of one group's reports than another's, is not a measure of
-      risk. The note that gabapentin is rarely the first drug listed comes from records
+      risk.<sup><a href=#r-2>2</a>,<a href=#r-20>20</a></sup> In human medicine most reactions are never reported: a review of 37 studies found a median of 94% went unreported.<sup><a href=#r-21>21</a></sup> In the human database, one case can also be filed more than once.<sup><a href=#r-20>20</a></sup> The note that gabapentin is rarely the first drug listed comes from records
       retrieved in openFDA's default order, not from a count query.</p>
-    <p><strong>The bridge sections are not yet sourced.</strong> They are hypotheses
-      written from background knowledge, with at most one citation each, and have not been
+    <p><strong>The bridge sections are only partly sourced.</strong> They are hypotheses
+      written from background knowledge. Single sentences were compared with the cited abstracts in November 2026, but the links between them have not been
       checked against current literature. Treat them as directions for research, not as
       evidence, and please do not cite them.</p>
   </div>
 
+  <section class="limits-sec" aria-labelledby="cant-h">
+  <h2 class="serif" id="cant-h">What this can&rsquo;t show</h2>
+  <div class="limits">
+    <div class="limit"><b>Rates or risk</b><span>Spontaneous reports have no denominator: nobody counts how many dogs or people took gabapentin. A share of reports is not a rate, so 17.82% versus 3.21% does not mean dogs are five times as likely to become lethargic.<sup><a href=#r-2>2</a>,<a href=#r-20>20</a></sup></span></div>
+    <div class="limit"><b>Cause</b><span>A report records that an event followed a drug, not that the drug caused it.<sup><a href=#r-2>2</a></sup> In a sample of 100 dog reports, 99 listed more than one drug, and the first drug listed was usually another veterinary product. The illness being treated or another drug may explain the sign.</span></div>
+    <div class="limit"><b>Missing and repeated reports</b><span>In human medicine most reactions are never reported. A review of 37 studies found a median of 94% went unreported.<sup><a href=#r-21>21</a></sup> The same case can also be filed more than once in the human database.<sup><a href=#r-20>20</a></sup> The counts here are taken as openFDA returns them, with no step to remove duplicates, and no comparable figures were found for the veterinary database.</span></div>
+    <div class="limit"><b>What the dog felt</b><span>A dog report can record only what a person could observe. A human report can include what the patient says. The two systems also use different term lists, so a difference between species may be a difference in vocabulary. There is no verbal report to check an animal label against.<sup><a href=#r-1>1</a></sup></span></div>
+    <div class="limit"><b>Same drug, same effect</b><span>The page does not show that these drugs act the same way in dogs and people. One binding site for gabapentin was identified in pig brain, and no source read for this page compares it in dogs and people.<sup><a href=#r-10>10</a></sup> The one dog study of how the body handles gabapentin cited here covered six healthy greyhounds.<sup><a href=#r-11>11</a></sup></span></div>
+    <div class="limit"><b>The three bridges</b><span>The bridge cards join findings from different species and decades: a 1961 puppy experiment, small drug trials in dogs, and a 20-dog laboratory amyloid study.<sup><a href=#r-14>14</a>,<a href=#r-5>5</a>,<a href=#r-17>17</a></sup> The links between them and the mechanisms on this site are untested ideas.</span></div>
+  </div>
+  <h2 class="serif" id="claims-h">Sources for the claims on this page</h2>
+  <ol class="claim-refs">
+    <li id="r-1">Chiavaccini L, Gupta A, Chiavaccini G (2024). From facial expressions to algorithms: a narrative review of animal pain recognition technologies. <em>Frontiers in Veterinary Science</em> 11:1436795. <a href="https://doi.org/10.3389/fvets.2024.1436795">doi.org/10.3389/fvets.2024.1436795</a></li>
+    <li id="r-2">Fusaroli M, Salvo F, Begaud B, AlShammari TM, Bate A, Battini V, et al. (34 authors) (2024). The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Development and Statement. <em>Drug Safety</em> 47(6):575-584. <a href="https://doi.org/10.1007/s40264-024-01421-9">doi.org/10.1007/s40264-024-01421-9</a></li>
+    <li id="r-3">Casarotto PC, Girych M, Fred SM, Kovaleva V, Moliner R, Enkavi G, et al. (28 authors) (2021). Antidepressant drugs act by directly binding to TRKB neurotrophin receptors. <em>Cell</em> 184(5):1299-1313.e19. <a href="https://doi.org/10.1016/j.cell.2021.01.034">doi.org/10.1016/j.cell.2021.01.034</a></li>
+    <li id="r-4">Homayoun H, Moghaddam B (2007). NMDA Receptor Hypofunction Produces Opposite Effects on Prefrontal Cortex Interneurons and Pyramidal Neurons. <em>The Journal of Neuroscience</em> 27(43):11496-11500. <a href="https://doi.org/10.1523/JNEUROSCI.2213-07.2007">doi.org/10.1523/JNEUROSCI.2213-07.2007</a></li>
+    <li id="r-5">Rapoport JL, Ryland DH, Kriete M (1992). Drug Treatment of Canine Acral Lick: An Animal Model of Obsessive-compulsive Disorder. <em>Archives of General Psychiatry</em> 49(7):517-521. <a href="https://doi.org/10.1001/archpsyc.1992.01820070011002">doi.org/10.1001/archpsyc.1992.01820070011002</a></li>
+    <li id="r-6">Irimajiri M, Luescher AU, Douglass G, Robertson-Plouch C, Zimmermann A, Hozak R (2009). Randomized, controlled clinical trial of the efficacy of fluoxetine for treatment of compulsive disorders in dogs. <em>Journal of the American Veterinary Medical Association</em> 235(6):705-709. <a href="https://doi.org/10.2460/javma.235.6.705">doi.org/10.2460/javma.235.6.705</a></li>
+    <li id="r-7">Wagner AE, Walton JA, Hellyer PW, Gaynor JS, Mama KR (2002). Use of low doses of ketamine administered by constant rate infusion as an adjunct for postoperative analgesia in dogs. <em>Journal of the American Veterinary Medical Association</em> 221(1):72-75. <a href="https://doi.org/10.2460/javma.2002.221.72">doi.org/10.2460/javma.2002.221.72</a></li>
+    <li id="r-8">Gruen ME, Roe SC, Griffith E, Hamilton A, Sherman BL (2014). Use of trazodone to facilitate postsurgical confinement in dogs. <em>Journal of the American Veterinary Medical Association</em> 245(3):296-301. <a href="https://doi.org/10.2460/javma.245.3.296">doi.org/10.2460/javma.245.3.296</a></li>
+    <li id="r-9">Bleuer-Elsner S, Medam T, Masson S (2021). Effects of a single oral dose of gabapentin on storm phobia in dogs: A double-blind, placebo-controlled crossover trial. <em>Veterinary Record</em> 189(7):e453. <a href="https://doi.org/10.1002/vetr.453">doi.org/10.1002/vetr.453</a></li>
+    <li id="r-10">Gee NS, Brown JP, Dissanayake VUK, Offord J, Thurlow R, Woodruff GN (1996). The Novel Anticonvulsant Drug, Gabapentin (Neurontin), Binds to the α2δ Subunit of a Calcium Channel. <em>Journal of Biological Chemistry</em> 271(10):5768-5776. <a href="https://doi.org/10.1074/jbc.271.10.5768">doi.org/10.1074/jbc.271.10.5768</a></li>
+    <li id="r-11">KuKanich B, Cohen RL (2011). Pharmacokinetics of oral gabapentin in greyhound dogs. <em>The Veterinary Journal</em> 187(1):133-135. <a href="https://doi.org/10.1016/j.tvjl.2009.09.022">doi.org/10.1016/j.tvjl.2009.09.022</a></li>
+    <li id="r-12">Takesian AE, Hensch TK (2013). Balancing Plasticity/Stability Across Brain Development. <em>Progress in Brain Research</em> 207:3-34. <a href="https://doi.org/10.1016/b978-0-444-63327-9.00001-1">doi.org/10.1016/b978-0-444-63327-9.00001-1</a></li>
+    <li id="r-13">Cornez G, Madison FN, Van der Linden A, Cornil C, Yoder KM, Ball GF, Balthazart J (2017). Perineuronal nets and vocal plasticity in songbirds: A proposed mechanism to explain the difference between closed-ended and open-ended learning. <em>Developmental Neurobiology</em> 77(8):975-994. <a href="https://doi.org/10.1002/dneu.22485">doi.org/10.1002/dneu.22485</a></li>
+    <li id="r-14">Freedman DG, King JA, Elliot O (1961). Critical Period in the Social Development of Dogs. <em>Science</em> 133(3457):1016-1017. <a href="https://doi.org/10.1126/science.133.3457.1016">doi.org/10.1126/science.133.3457.1016</a></li>
+    <li id="r-15">Tiira K, Hakosalo O, Kareinen L, Thomas A, Hielm-Björkman A, Escriou C, Arnold P, Lohi H (2012). Environmental Effects on Compulsive Tail Chasing in Dogs. <em>PLoS ONE</em> 7(7):e41684. <a href="https://doi.org/10.1371/journal.pone.0041684">doi.org/10.1371/journal.pone.0041684</a></li>
+    <li id="r-16">Fast R, Schütt T, Toft N, Møller A, Berendt M (2013). An Observational Study with Long-Term Follow-Up of Canine Cognitive Dysfunction: Clinical Characteristics, Survival, and Risk Factors. <em>Journal of Veterinary Internal Medicine</em> 27(4):822-829. <a href="https://doi.org/10.1111/jvim.12109">doi.org/10.1111/jvim.12109</a></li>
+    <li id="r-17">Cummings BJ, Head E, Afagh AJ, Milgram NW, Cotman CW (1996). β-Amyloid Accumulation Correlates with Cognitive Dysfunction in the Aged Canine. <em>Neurobiology of Learning and Memory</em> 66(1):11-23. <a href="https://doi.org/10.1006/nlme.1996.0039">doi.org/10.1006/nlme.1996.0039</a></li>
+    <li id="r-18">Creevy KE, Akey JM, Kaeberlein M, Promislow DEL, Dog Aging Project Consortium (2022). An open science study of ageing in companion dogs. <em>Nature</em> 602(7895):51-57. <a href="https://doi.org/10.1038/s41586-021-04282-9">doi.org/10.1038/s41586-021-04282-9</a></li>
+    <li id="r-19">Wang T, Ma J, Hogan AN, Fong S, Licon K, Tsui B, et al. (12 authors) (2020). Quantitative Translation of Dog-to-Human Aging by Conserved Remodeling of the DNA Methylome. <em>Cell Systems</em> 11(2):176-185.e6. <a href="https://doi.org/10.1016/j.cels.2020.06.006">doi.org/10.1016/j.cels.2020.06.006</a></li>
+    <li id="r-20">Sakaeda T, Tamon A, Kadoyama K, Okuno Y (2013). Data Mining of the Public Version of the FDA Adverse Event Reporting System. <em>International Journal of Medical Sciences</em> 10(7):796-803. <a href="https://doi.org/10.7150/ijms.6048">doi.org/10.7150/ijms.6048</a></li>
+    <li id="r-21">Hazell L, Shakir SAW (2006). Under-Reporting of Adverse Drug Reactions: A Systematic Review. <em>Drug Safety</em> 29(5):385-396. <a href="https://doi.org/10.2165/00002018-200629050-00003">doi.org/10.2165/00002018-200629050-00003</a></li>
+  </ol>
+  </section>
 </main>
 
 <footer class="mono">
   Updated November 2026<br>
-  Report figures can be reproduced from openFDA. Bridge sections are not yet sourced. Not affiliated with or endorsed by the FDA.<br>
+  Report figures can be reproduced from openFDA. Bridge sections are only partly sourced. Not affiliated with or endorsed by the FDA.<br>
   Educational only. Not medical or veterinary advice. <a href="about.html" style="color:inherit">About and limits</a>
 </footer>

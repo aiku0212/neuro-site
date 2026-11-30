@@ -127,20 +127,61 @@
 
 <div class="wrap">
 <div class="bar">
-  <span class="brand">Neuro<b>scope</b></span>
+  <a class="brand" href="index.html" aria-label="Neuroscope home">Neuro<b>scope</b></a>
   <nav class="tabs" aria-label="Site">
-    <a class="tab" href="app.html">Explore</a>
-    <a class="tab" href="app.html#analyze">Analyze</a>
-    <a class="tab" href="spike.html" aria-current="true">Spike</a>
-    <a class="tab" href="synapse.html">Spines</a>
-    <a class="tab" href="pharma.html">Pharmacology</a>
-    <a class="tab" href="index.html">Evidence</a>
-    <a class="tab" href="comparative.html">Comparative</a>
-    <a class="tab" href="timecells.html">Time</a>
-    <a class="tab" href="learn.html">Learn</a>
-    <a class="tab" href="references.html">Sources</a>
+    <details class="menu" name="site-menu"><summary class="tab">Explore the brain</summary>
+      <div class="drop">
+        <a href="app.html"><b>Brain to receptor</b><span>Zoom from the whole brain down to one receptor, and measure a neuron.</span></a>
+        <a href="scans.html"><b>MRI brain scan</b><span>Slice through a real MRI brain in any direction.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab on">How neurons work</summary>
+      <div class="drop">
+        <a href="spike.html" aria-current="page"><b>Action potential</b><span>Fire a neuron with the 1952 Hodgkin–Huxley equations.</span></a>
+        <a href="synapse.html"><b>Dendritic spines</b><span>A 3D model of spines and how their shape changes.</span></a>
+        <a href="pharma.html"><b>Drugs at the synapse</b><span>How six drug classes act, with real receptor structures.</span></a>
+        <a href="timecells.html"><b>Time cells</b><span>A model of how the brain could keep track of time.</span></a>
+        <a href="conditioning.html"><b>Conditioning</b><span>Train, extinguish and test a learning model.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab">Real recordings</summary>
+      <div class="drop">
+        <a href="recordings.html"><b>EEG and ECG</b><span>Real brain and heart recordings you can read.</span></a>
+        <a href="sleep.html"><b>A night of sleep</b><span>One real night, stage by stage, and what sleep does for memory.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab">How we know</summary>
+      <div class="drop">
+        <a href="methods.html"><b>Lab methods</b><span>How brain tissue is sliced, stained and imaged.</span></a>
+        <a href="evidence.html"><b>Neuroplasticity evidence</b><span>What studies of brain rewiring measured, including null results.</span></a>
+        <a href="comparative.html"><b>Dogs and people</b><span>The same drugs and receptors in two species.</span></a>
+        <a href="references.html"><b>Sources</b><span>Every source the site cites, checked daily.</span></a>
+      </div></details>
+    <a class="tab" href="news.html">News</a>
     <a class="tab" href="about.html">About</a>
   </nav>
+  <details class="mnav"><summary>Menu</summary>
+    <nav class="sheet" aria-label="Site, all pages">
+      <p>Explore the brain</p>
+      <a href="app.html">Brain to receptor</a>
+      <a href="scans.html">MRI brain scan</a>
+      <p>How neurons work</p>
+      <a href="spike.html" aria-current="page">Action potential</a>
+      <a href="synapse.html">Dendritic spines</a>
+      <a href="pharma.html">Drugs at the synapse</a>
+      <a href="timecells.html">Time cells</a>
+      <a href="conditioning.html">Conditioning</a>
+      <p>Real recordings</p>
+      <a href="recordings.html">EEG and ECG</a>
+      <a href="sleep.html">A night of sleep</a>
+      <p>How we know</p>
+      <a href="methods.html">Lab methods</a>
+      <a href="evidence.html">Neuroplasticity evidence</a>
+      <a href="comparative.html">Dogs and people</a>
+      <a href="references.html">Sources</a>
+      <p>More</p>
+      <a href="learn.html">All topics</a>
+      <a href="news.html">News</a>
+      <a href="about.html">About</a>
+    </nav>
+  </details>
 </div>
 <script src="assets/nav.js" defer></script>
 
@@ -148,10 +189,10 @@
   <div class="mast">
     <p class="eyebrow mono">Membrane &middot; Hodgkin and Huxley, 1952</p>
     <h1 class="serif">How a neuron fires an <em>action potential</em></h1>
-    <p class="lede">At rest, the membrane holds a voltage that the cell maintains by spending ATP. Raise
-      the voltage past about -55 mV and sodium channels open faster than the membrane can return to
-      rest. Sodium flows in, which raises the voltage further and opens more sodium channels. That
-      runaway feedback is the spike. Everything below runs the original 1952 equations in your
+    <p class="lede">At rest, the membrane holds a voltage. That voltage depends on ion gradients. A transport mechanism driven by the cell's metabolism maintains them by moving sodium out and potassium in.<sup><a href=#r-1>1</a></sup> In cyanide-poisoned squid axons, injecting ATP briefly restored the outward movement of sodium.<sup><a href=#r-2>2</a></sup> Raise
+      the voltage past threshold, about 6 mV above rest in the 1952 calculations, and sodium channels open faster than the membrane can return to
+      rest.<sup><a href=#r-3>3</a></sup> Sodium flows in, which raises the voltage further and opens more sodium channels. That
+      runaway feedback is the spike.<sup><a href=#r-3>3</a></sup> Everything below runs the original 1952 equations in your
       browser. The simulator's traces are recomputed every time you change a setting, rather than
       replayed from a stored picture.</p>
     <p class="fig-note"><span class="fig-kind" data-kind="simulation">Simulation</span>
@@ -221,23 +262,23 @@
 
   <div class="phases">
     <div class="phase"><b>1. Rest</b><span>Potassium, sodium and leak currents balance at about
-      -65 mV. The model has no pump. It treats the ion gradients as fixed. The h gate, which later
-      shuts the sodium channels, sits mostly open at rest. This is the part people forget.</span></div>
+      -65 mV. The 1952 paper gave every voltage relative to rest. This page sets rest to -65 mV, a common modern choice.<sup><a href=#r-3>3</a></sup> The model has no pump. It treats the ion gradients as fixed. The h gate, which later
+      shuts the sodium channels, sits about 60% open at rest in the model.<sup><a href=#r-3>3</a></sup></span></div>
     <div class="phase"><b>2. Upstroke</b><span>The m gate opens in tenths of a millisecond. Sodium
       flows in and makes the inside even less negative (depolarizes it further), which opens more m gates. This is
-      positive feedback, and the slower gates that end it have not acted yet.</span></div>
+      positive feedback, and the slower gates that end it have not acted yet.<sup><a href=#r-3>3</a></sup></span></div>
     <div class="phase"><b>3. Repolarization</b><span>The h gate closes and the n gate opens, both
       more slowly than m. The sodium current shuts off while potassium flows out. The membrane
-      voltage falls.</span></div>
+      voltage falls.<sup><a href=#r-3>3</a></sup></span></div>
     <div class="phase"><b>4. Undershoot (after-hyperpolarization)</b><span>The n gates are still open
       when the voltage gets back to rest, so the membrane drops below rest toward E_K, the voltage at
-      which potassium has no net flow, before settling. The refractory period overlaps this dip but
-      is not the same thing. It starts earlier, during the spike itself.</span></div>
+      which potassium has no net flow, before settling.<sup><a href=#r-3>3</a></sup> The refractory period overlaps this dip but
+      is not the same thing. It starts earlier, during the spike itself.<sup><a href=#r-3>3</a></sup></span></div>
   </div>
 
   <h2 class="serif">Three classic experiments in the model</h2>
   <p>Each one runs the same equations with one thing changed. They are the classic demonstrations
-    because each one disproves what most people would first expect.</p>
+    because each one shows a property of the spike that the 1952 paper compared with recordings from squid axons.<sup><a href=#r-3>3</a></sup></p>
 
   <div class="exp">
     <div class="card">
@@ -248,8 +289,8 @@
         about 13.3 uA/cm&sup2; for a half millisecond pulse. Below threshold the membrane returns to
         rest. Above it, every pulse gives a full spike of nearly the same height. A 35 uA/cm&sup2;
         pulse gives a peak of about 41 mV, and a 13.5 uA/cm&sup2; pulse gives about 36 mV. A much
-        stronger stimulus adds only a few millivolts. Mostly it makes the spike come earlier. Neurons
-        signal intensity by how often they fire, not by spike height.</p>
+        stronger stimulus adds only a few millivolts. Mostly it makes the spike come earlier. Recorded squid axons varied even less. Hodgkin and Huxley noted that their calculated spikes shrink more with a weak stimulus than the recorded ones do.<sup><a href=#r-3>3</a></sup> Many neurons
+        signal intensity largely by how often they fire, not by spike height. Adrian and Zotterman showed this in 1926 in a single stretch receptor in a frog muscle. It fired faster as the load on the muscle grew, from about 5 to 100 impulses per second, and the size of each impulse did not depend on the strength of the stimulus.<sup><a href=#r-4>4</a></sup></p>
     </div>
     <div class="card">
       <h3>Refractory period</h3>
@@ -258,26 +299,26 @@
       <p>The chart shows two identical pulses, separated by 8, 14, 17 and 22 ms. In this model the
         second pulse fails until the gap reaches about 15 ms. Near that limit the cause is potassium.
         Its channels are still slightly open, and the membrane is still about 3 mV below rest. At
-        shorter gaps, sodium channels are also still recovering from inactivation (the h gate). By
+        shorter gaps, sodium channels are also still recovering from inactivation (the h gate).<sup><a href=#r-3>3</a></sup> By
         17 ms the second spike is back at full height. No gap in between gives a half sized spike.
         This is the all or none rule again, seen in a second experiment. The block is not total, though. A much
         stronger second pulse, 80 uA/cm&sup2;, fires a slightly smaller spike at an 11 ms gap. The
-        refractory period sets the upper limit on firing rate. It is also why a spike cannot travel
-        backward along the axon.</p>
+        refractory period limits how fast a membrane can fire. Adrian and Zotterman explained the regular rhythm of their frog receptor by its refractory period, which they put at about 0.01 s.<sup><a href=#r-4>4</a></sup> Textbooks also give the refractory period as a reason a travelling spike does not turn
+        back along the axon. This single-patch model has no length, so it cannot show that.</p>
     </div>
     <div class="card">
       <h3>Temperature</h3>
       <div class="scope"><canvas id="expTMP" role="img" width="900" height="480"
         aria-label="Traces at 6.3, 10, 14 and 17 degrees showing faster, smaller spikes when warm, and no spike at 17 for this stimulus strength."></canvas></div>
       <p>The chart shows the same axon at 6.3, 10, 14 and 17 C. The gate rates have a Q10 of 3,
-        which means they triple for every 10 C of warming. Warming therefore makes the spike faster
+        which means they triple for every 10 C of warming.<sup><a href=#r-3>3</a></sup> Warming therefore makes the spike faster
         and smaller. The peak falls from 38 mV to 29 mV between 6.3 and 14 C. At 17 C this
         15 uA/cm&sup2; stimulus no longer triggers a spike. Potassium channels now open, and sodium
         channels inactivate, fast enough to stop the runaway feedback. This is a raised threshold,
         not heat block. In heat block the axon stops firing altogether. Here the threshold has gone
         from about 13.3 to about 15.3 uA/cm&sup2;, and a slightly stronger pulse still fires. Real squid axons
-        keep firing at much higher temperatures than this. Hodgkin and Katz (1949) found a
-        reversible heat block between 35 and 40 C.</p>
+        keep firing at much higher temperatures than this. In recordings by Hodgkin and Katz (1949), spike height fell only slightly between 2 and 20 C, from 85 to 80 mV on average. They found a
+        reversible heat block between 35 and 40 C.<sup><a href=#r-5>5</a></sup></p>
     </div>
   </div>
 
@@ -285,7 +326,7 @@
   <p>The simulator steps four linked differential equations forward in time. The model treats the
     membrane as a capacitor with three resistors across it, one each for sodium, potassium and leak
     current. The sodium and potassium resistors change their conductance (how easily current passes
-    through them) with the membrane voltage.</p>
+    through them) with the membrane voltage.<sup><a href=#r-3>3</a></sup></p>
 
   <div class="eq"><code>C dV/dt = I  <span class="c">-</span>  gNa m&sup3;h (V - E_Na)  <span class="c">-</span>  gK n&#8308; (V - E_K)  <span class="c">-</span>  gL (V - E_L)
 
@@ -296,10 +337,36 @@ dn/dt = &alpha;n(V)(1 - n) - &beta;n(V) n     <span class="c">// opens slowly, r
 <span class="c">C = 1 &micro;F/cm&sup2;   E_Na = +50 mV   E_K = -77 mV   E_L = -54.4 mV
 forward Euler, dt = 0.01 ms, rates scaled by 3^((T - 6.3)/10)</span></code></div>
 
-  <p>The exponent on m is the key detail. Three gates must open together for one channel to pass
-    current, so conductance rises as the cube of a probability. That is what makes the upstroke
-    steeper than anything else in the cell.</p>
+  <p>The exponent on m deserves a note. Hodgkin and Huxley wrote sodium conductance as m&sup3;h, a formula chosen to fit their voltage-clamp records. They noted it could be pictured as three activating molecules that must all be in place
+    at once, so conductance follows the cube of m.<sup><a href=#r-3>3</a></sup>
+    </p>
 
+  <section class="limits-sec" aria-labelledby="cant-h">
+  <h2 class="serif" id="cant-h">What this can&rsquo;t show</h2>
+  <div class="limits">
+    <div class="limit"><b>One patch, no travel</b><span>The simulator computes what Hodgkin and Huxley called a membrane action potential: the voltage is the same along the whole fibre at each instant.<sup><a href=#r-3>3</a></sup> Nothing here travels. There is no axon length, no myelin, no dendrites and no synapse, so conduction speed and one-way travel cannot be seen.</span></div>
+    <div class="limit"><b>Squid, not mammal</b><span>These are equations for a squid giant axon at 6.3 C with two voltage-dependent conductances. Mammalian central neurons typically express more than a dozen types of voltage-dependent channel, which give a wide range of spike shapes and firing patterns.<sup><a href=#r-6>6</a></sup> In rat hippocampal mossy fibres, sodium and potassium flows overlapped very little, and sodium entry per spike was about 1.3 times the theoretical minimum, against the factor of 4 used in earlier energy budgets.<sup><a href=#r-7>7</a></sup></span></div>
+    <div class="limit"><b>No single threshold voltage</b><span>The dashed line at -55 mV is a round reference marker on the upstroke, not this model's threshold. Here a just-sufficient half-millisecond pulse lifts the membrane about 6 mV, to about -59 mV, and the current needed changes with pulse length and temperature. The 1952 theory also predicts that a current which rises slowly enough will not excite at all.<sup><a href=#r-3>3</a></sup></span></div>
+    <div class="limit"><b>Smooth gates, no noise</b><span>The variables m, h and n change smoothly, so the same settings always give the same trace. Real channels open and close at random. This channel noise has long been thought to limit how reliably a neuron repeats its response to an identical stimulus.<sup><a href=#r-8>8</a></sup></span></div>
+    <div class="limit"><b>Gates are a curve fit</b><span>The gates are terms in equations fitted to voltage-clamp records, not pictures of protein parts. The authors listed misfits themselves: the potassium conductance rises with too little delay, and the calculated potassium exchange per spike is too large.<sup><a href=#r-3>3</a></sup> Later gating-current experiments supported a model in which sodium inactivation gets its voltage dependence by coupling to activation, not from a separate, independent h gate.<sup><a href=#r-9>9</a></sup></span></div>
+    <div class="limit"><b>Toxins as on-off switches</b><span>The TTX and TEA buttons set one conductance to zero. Real block depends on concentration. In lobster axons, tetrodotoxin suppressed the rise in sodium conductance and left the delayed potassium conductance unchanged.<sup><a href=#r-10>10</a></sup> In squid axon, TEA prolonged the spike when injected inside the fibre.<sup><a href=#r-11>11</a></sup> In frog nerve, low TEA concentrations left small potassium currents, so the block was graded with dose.<sup><a href=#r-12>12</a></sup></span></div>
+  </div>
+  <h2 class="serif" id="claims-h">Sources for the claims on this page</h2>
+  <ol class="claim-refs">
+    <li id="r-1">Hodgkin AL, Keynes RD (1955). Active transport of cations in giant axons from Sepia and Loligo. <em>The Journal of Physiology</em> 128:28-60. <a href="https://doi.org/10.1113/jphysiol.1955.sp005290">doi.org/10.1113/jphysiol.1955.sp005290</a></li>
+    <li id="r-2">Caldwell PC, Hodgkin AL, Keynes RD, Shaw TI (1960). The effects of injecting &#x27;energy-rich&#x27; phosphate compounds on the active transport of ions in the giant axons of Loligo. <em>The Journal of Physiology</em> 152:561-590. <a href="https://doi.org/10.1113/jphysiol.1960.sp006509">doi.org/10.1113/jphysiol.1960.sp006509</a></li>
+    <li id="r-3">Hodgkin AL, Huxley AF (1952). A quantitative description of membrane current and its application to conduction and excitation in nerve. <em>The Journal of Physiology</em> 117:500-544. <a href="https://doi.org/10.1113/jphysiol.1952.sp004764">doi.org/10.1113/jphysiol.1952.sp004764</a></li>
+    <li id="r-4">Adrian ED, Zotterman Y (1926). The impulses produced by sensory nerve-endings: Part II. The response of a single end-organ. <em>The Journal of Physiology</em> 61:151-171. <a href="https://doi.org/10.1113/jphysiol.1926.sp002281">doi.org/10.1113/jphysiol.1926.sp002281</a></li>
+    <li id="r-5">Hodgkin AL, Katz B (1949). The effect of temperature on the electrical activity of the giant axon of the squid. <em>The Journal of Physiology</em> 109:240-249. <a href="https://doi.org/10.1113/jphysiol.1949.sp004388">doi.org/10.1113/jphysiol.1949.sp004388</a></li>
+    <li id="r-6">Bean BP (2007). The action potential in mammalian central neurons. <em>Nature Reviews Neuroscience</em> 8:451-465. <a href="https://doi.org/10.1038/nrn2148">doi.org/10.1038/nrn2148</a></li>
+    <li id="r-7">Alle H, Roth A, Geiger JRP (2009). Energy-efficient action potentials in hippocampal mossy fibers. <em>Science</em> 325:1405-1408. <a href="https://doi.org/10.1126/science.1174331">doi.org/10.1126/science.1174331</a></li>
+    <li id="r-8">White JA, Rubinstein JT, Kay AR (2000). Channel noise in neurons. <em>Trends in Neurosciences</em> 23:131-137. <a href="https://doi.org/10.1016/s0166-2236(99)01521-0">doi.org/10.1016/s0166-2236(99)01521-0</a></li>
+    <li id="r-9">Armstrong CM, Bezanilla F (1977). Inactivation of the sodium channel. II. Gating current experiments. <em>The Journal of General Physiology</em> 70:567-590. <a href="https://doi.org/10.1085/jgp.70.5.567">doi.org/10.1085/jgp.70.5.567</a></li>
+    <li id="r-10">Narahashi T, Moore JW, Scott WR (1964). Tetrodotoxin blockage of sodium conductance increase in lobster giant axons. <em>The Journal of General Physiology</em> 47:965-974. <a href="https://doi.org/10.1085/jgp.47.5.965">doi.org/10.1085/jgp.47.5.965</a></li>
+    <li id="r-11">Armstrong CM, Binstock L (1965). Anomalous rectification in the squid giant axon injected with tetraethylammonium chloride. <em>The Journal of General Physiology</em> 48:859-872. <a href="https://doi.org/10.1085/jgp.48.5.859">doi.org/10.1085/jgp.48.5.859</a></li>
+    <li id="r-12">Hille B (1967). The selective inhibition of delayed potassium currents in nerve by tetraethylammonium ion. <em>The Journal of General Physiology</em> 50:1287-1302. <a href="https://doi.org/10.1085/jgp.50.5.1287">doi.org/10.1085/jgp.50.5.1287</a></li>
+  </ol>
+  </section>
   <footer>
     <a href="app.html">Back to the explorer</a>
     <a href="timecells.html">Up a level to how populations of neurons keep time</a>

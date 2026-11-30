@@ -141,20 +141,61 @@
 <link rel="stylesheet" href="assets/atlas.css">
 
 <div class="bar">
-  <span class="brand">Neuro<b>scope</b></span>
+  <a class="brand" href="index.html" aria-label="Neuroscope home">Neuro<b>scope</b></a>
   <nav class="tabs" aria-label="Site">
-    <a class="tab" href="app.html">Explore</a>
-    <a class="tab" href="app.html#analyze">Analyze</a>
-    <a class="tab" href="spike.html">Spike</a>
-    <a class="tab" href="synapse.html">Spines</a>
-    <a class="tab" href="pharma.html">Pharmacology</a>
-    <a class="tab" href="index.html">Evidence</a>
-    <a class="tab" href="comparative.html">Comparative</a>
-    <a class="tab" href="timecells.html" aria-current="true">Time</a>
-    <a class="tab" href="learn.html">Learn</a>
-    <a class="tab" href="references.html">Sources</a>
+    <details class="menu" name="site-menu"><summary class="tab">Explore the brain</summary>
+      <div class="drop">
+        <a href="app.html"><b>Brain to receptor</b><span>Zoom from the whole brain down to one receptor, and measure a neuron.</span></a>
+        <a href="scans.html"><b>MRI brain scan</b><span>Slice through a real MRI brain in any direction.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab on">How neurons work</summary>
+      <div class="drop">
+        <a href="spike.html"><b>Action potential</b><span>Fire a neuron with the 1952 Hodgkin–Huxley equations.</span></a>
+        <a href="synapse.html"><b>Dendritic spines</b><span>A 3D model of spines and how their shape changes.</span></a>
+        <a href="pharma.html"><b>Drugs at the synapse</b><span>How six drug classes act, with real receptor structures.</span></a>
+        <a href="timecells.html" aria-current="page"><b>Time cells</b><span>A model of how the brain could keep track of time.</span></a>
+        <a href="conditioning.html"><b>Conditioning</b><span>Train, extinguish and test a learning model.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab">Real recordings</summary>
+      <div class="drop">
+        <a href="recordings.html"><b>EEG and ECG</b><span>Real brain and heart recordings you can read.</span></a>
+        <a href="sleep.html"><b>A night of sleep</b><span>One real night, stage by stage, and what sleep does for memory.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab">How we know</summary>
+      <div class="drop">
+        <a href="methods.html"><b>Lab methods</b><span>How brain tissue is sliced, stained and imaged.</span></a>
+        <a href="evidence.html"><b>Neuroplasticity evidence</b><span>What studies of brain rewiring measured, including null results.</span></a>
+        <a href="comparative.html"><b>Dogs and people</b><span>The same drugs and receptors in two species.</span></a>
+        <a href="references.html"><b>Sources</b><span>Every source the site cites, checked daily.</span></a>
+      </div></details>
+    <a class="tab" href="news.html">News</a>
     <a class="tab" href="about.html">About</a>
   </nav>
+  <details class="mnav"><summary>Menu</summary>
+    <nav class="sheet" aria-label="Site, all pages">
+      <p>Explore the brain</p>
+      <a href="app.html">Brain to receptor</a>
+      <a href="scans.html">MRI brain scan</a>
+      <p>How neurons work</p>
+      <a href="spike.html">Action potential</a>
+      <a href="synapse.html">Dendritic spines</a>
+      <a href="pharma.html">Drugs at the synapse</a>
+      <a href="timecells.html" aria-current="page">Time cells</a>
+      <a href="conditioning.html">Conditioning</a>
+      <p>Real recordings</p>
+      <a href="recordings.html">EEG and ECG</a>
+      <a href="sleep.html">A night of sleep</a>
+      <p>How we know</p>
+      <a href="methods.html">Lab methods</a>
+      <a href="evidence.html">Neuroplasticity evidence</a>
+      <a href="comparative.html">Dogs and people</a>
+      <a href="references.html">Sources</a>
+      <p>More</p>
+      <a href="learn.html">All topics</a>
+      <a href="news.html">News</a>
+      <a href="about.html">About</a>
+    </nav>
+  </details>
 </div>
 <script src="assets/nav.js" defer></script>
 
@@ -216,8 +257,8 @@
 <div class="prose">
   <section class="sec">
     <h2>What you are looking at</h2>
-    <p>The top sheet is a population of <strong>Laplace cells</strong>, the kind reported in lateral entorhinal cortex. A Laplace cell is a neuron whose firing jumps when an event happens and then decays exponentially at its own rate. The term comes from Marc Howard's model of how the brain keeps track of time. Laplace cells are different from place cells, which encode location. Left to right, the sheet goes from fast decay to slow decay. No single Laplace cell says when anything happened. Together, their activity is the Laplace transform of the recent past. This is a mathematical recoding of the event history, and the timing of past events can be recovered from it.</p>
-    <p>The curved band below is a population of <strong>time cells</strong>, the kind reported in hippocampus. Each fires at a preferred delay after an event, and cells tuned to longer delays fire later and for longer. Each time cell takes input from only a few neighbouring Laplace cells (the thin wires), which is all the calculation needs. The model has four rows, one per event type, because many time cells respond to a particular stimulus.</p>
+    <p>The top sheet is a population of <strong>Laplace cells</strong>. Real cells that behave roughly like this have been reported in entorhinal cortex. In rats, activity across the lateral entorhinal cortex carried information about elapsed time, from seconds to hours.<sup><a href=#r-1>1</a></sup> In two macaque monkeys, many entorhinal neurons responded when an image appeared and then relaxed back to baseline at different rates. The authors called them temporal context cells.<sup><a href=#r-2>2</a></sup> In this model, a Laplace cell is a unit whose firing jumps when an event happens and then decays exponentially at its own rate.<sup><a href=#r-3>3</a></sup> 'Laplace cell' is this page's shorthand. It comes from the Laplace transform used in the model of Karthik Shankar and Marc Howard. The recording papers cited here do not use that name. Laplace cells are different from place cells, which are hippocampal neurons that fire at particular locations.<sup><a href=#r-4>4</a></sup> Left to right, the sheet goes from fast decay to slow decay. No single Laplace cell says when anything happened. Together, their activity is the Laplace transform of the recent past. This is a mathematical recoding of the event history, and the timing of past events can be recovered from it approximately.<sup><a href=#r-3>3</a>,<a href=#r-5>5</a></sup></p>
+    <p>The curved band below is a population of <strong>time cells</strong>, the kind first reported in the hippocampus of rats.<sup><a href=#r-6>6</a>,<a href=#r-7>7</a></sup> In the model, each fires at a preferred delay after an event, and cells tuned to longer delays fire later and for longer.<sup><a href=#r-3>3</a></sup> Rat recordings show the same pattern: time fields are wider at longer delays.<sup><a href=#r-8>8</a></sup> In the model, each time cell takes input only from neighbouring Laplace cells.<sup><a href=#r-3>3</a></sup> The drawing shows three thin wires per cell as a sketch. The number of neighbours the calculation needs grows with k. A published circuit version of the model with k = 2 used five neighbours.<sup><a href=#r-9>9</a></sup> This wiring is a proposal of the model, not a measured anatomical connection. The model has four rows, one per event type. This is a simplification of a real finding: in rats and mice, the sequence of time cells that fires depends on which stimulus is being remembered.<sup><a href=#r-10>10</a>,<a href=#r-11>11</a></sup> In the rat study, some cells were shared between memories.<sup><a href=#r-10>10</a></sup></p>
     <p>Present a few events, then watch the two charts below the 3D model. <span id="k-def">The slider marked <span class="mono">sharpness k</span> sets how sharply each time cell is tuned. <span class="mono">k</span> is a whole number that comes from the model's second equation, shown below.</span> At higher <span class="mono">k</span>, each time cell fires in a narrower window around its preferred delay. At every setting of <span class="mono">k</span>, the population's timeline of the past stays log-compressed.</p>
   </section>
 
@@ -226,9 +267,9 @@
     <div class="eq"><small>Laplace cells, one per decay rate s</small>dF<sub>s</sub>/dt = &minus;s&thinsp;F<sub>s</sub> + f(t)</div>
     <div class="eq"><small>Time cells, Post's inverse at s = k / &tau;*</small>f&#771;(&tau;*) = ((&minus;1)<sup>k</sup> / k!) &middot; s<sup>k+1</sup> &middot; d<sup>k</sup>F / ds<sup>k</sup></div>
     <p>In these equations, f(t) is the incoming signal, a brief pulse each time an event happens. F<sub>s</sub> is the firing of the Laplace cell with decay rate s. f&#771;(&tau;*) is the firing of the time cell with preferred delay &tau;*. k is a whole number that sets how many times F is differentiated with respect to s. The slider above changes k from 2 to 16.</p>
-    <p>Post's inverse is a standard formula that approximately recovers a signal from its Laplace transform, and larger k makes the approximation closer. After a single event &tau; seconds ago, the time cell with preferred delay &tau;* responds with a gamma curve (a lopsided bump) that peaks exactly at &tau;*. The width of that curve grows in proportion to &tau;*. Every cell has the same coefficient of variation (the spread of its response divided by its average delay), 1/&radic;(k+1). Because &tau;* is spaced logarithmically, the model uses the same number of cells for 1 to 2 seconds ago as for 10 to 20. This log spacing, combined with the equal coefficient of variation across cells, is Weber&ndash;Fechner compression of the past.</p>
-    <div class="pull serif">The model predicts that judging which of two events came first depends on the ratio of their gap to their age, not on the gap in seconds.</div>
-    <p>That prediction is testable. In simulation, the accuracy of order judgments for events 2, 8 and 32 seconds old forms three curves. Plotted against the raw gap, the three curves sit far apart. Plotted against gap divided by age, they fall onto one curve.</p>
+    <p>Post's inverse is a standard formula that approximately recovers a signal from its Laplace transform, and larger k makes the approximation closer.<sup><a href=#r-3>3</a></sup> After a single event &tau; seconds ago, the time cell with preferred delay &tau;* responds with a gamma curve (a lopsided bump) that peaks exactly at &tau;*. The width of that curve grows in proportion to &tau;*. Every cell has the same coefficient of variation (the spread of its response divided by its average delay), 1/&radic;(k+1). Because &tau;* is spaced logarithmically, the model uses the same number of cells for 1 to 2 seconds ago as for 10 to 20. This log spacing, combined with the equal coefficient of variation across cells, is Weber&ndash;Fechner compression of the past.<sup><a href=#r-8>8</a></sup> One study of 131 time cells in four rats found both features: field width grew linearly with delay, and the cells were spread evenly along a log time axis.<sup><a href=#r-8>8</a></sup> The delay in that study was 8 seconds, much shorter than the 40 seconds modelled here.</p>
+    <div class="pull serif">If order judgments were read straight from this timeline, they would depend on the ratio of the gap between two events to their age, not on the gap in seconds.</div>
+    <p>This follows from the mathematics. Making both events older by the same factor slides both bumps along the log axis by the same amount, so their overlap does not change.<sup><a href=#r-3>3</a></sup> You can see this in the chart above titled Population estimate of when each event happened. This page does not test the idea against behaviour. The model's authors have compared it with human judgments of recency and with recall and conditioning results.<sup><a href=#r-12>12</a></sup></p>
   </section>
 
   <section class="sec">
@@ -238,7 +279,40 @@
   </section>
 
   <section class="sec">
-    <h2>Sources</h2>
+    <section class="limits-sec" aria-labelledby="cant-h">
+  <h2 class="serif" id="cant-h">What this can&rsquo;t show</h2>
+  <div class="limits">
+    <div class="limit"><b>Whether real cells fit</b><span>Every number here was chosen by hand: the 0.4 to 40 second range, the 36 cells per row and the sharpness k. Nothing was fitted to recordings. The model also fires the same way every time, while real time cells vary from trial to trial. In one rat study, the trial-to-trial variation in timing was larger than the width of the time field for 93 of 131 cells.<sup><a href=#r-8>8</a></sup></span></div>
+    <div class="limit"><b>Which brains and regions</b><span>Time cells were first described in the hippocampus of rats.<sup><a href=#r-7>7</a></sup> Human evidence comes from 27 epilepsy patients doing a word-list recall task, and it links time cells to memory by correlation only.<sup><a href=#r-13>13</a></sup> The tidy split drawn here, with decaying cells in entorhinal cortex and time cells in hippocampus, is the model's proposal. Cells that fire in sequence have also been recorded in monkey prefrontal cortex.<sup><a href=#r-14>14</a></sup></span></div>
+    <div class="limit"><b>Whether this is the mechanism</b><span>The model shows one way a compressed timeline could be built. It cannot show that the brain builds it this way. Models of recurrent networks, in which neurons drive one another, can also produce firing sequences, with no Laplace transform involved.<sup><a href=#r-15>15</a>,<a href=#r-16>16</a></sup> A review of timing concluded that the brain uses many circuits and mechanisms, not one clock.<sup><a href=#r-17>17</a></sup></span></div>
+    <div class="limit"><b>Time, or something else</b><span>A cell that fires at a set moment may be tracking something that changes along with time. The first cells named time cells also carried information about location and behaviour.<sup><a href=#r-7>7</a></sup> When rats ran on a treadmill at different speeds, most cells were influenced by both elapsed time and distance run.<sup><a href=#r-18>18</a></sup> Time cells do still appear in rats held still, so movement is not required.<sup><a href=#r-10>10</a></sup></span></div>
+    <div class="limit"><b>The shape of each bump</b><span>The lopsided gamma curve comes from the equation, not from data. In the rat study above, a symmetric bell curve described time fields slightly better than a skewed one, although earlier work had reported skewed fields.<sup><a href=#r-8>8</a></sup></span></div>
+    <div class="limit"><b>Event boundaries</b><span>The model lets time run smoothly after each event. Real experience is broken into episodes. In human recordings, neurons in the medial temporal lobe responded at boundaries between episodes, and the changes in activity at boundaries went with worse memory for the order of events.<sup><a href=#r-19>19</a></sup> In rats, changing the length of the delay made most time cells change their firing pattern.<sup><a href=#r-7>7</a></sup> The model has neither effect.</span></div>
+  </div>
+  <h2 class="serif" id="claims-h">Sources for the claims on this page</h2>
+  <ol class="claim-refs">
+    <li id="r-1">Tsao A, Sugar J, Lu L, Wang C, Knierim JJ, Moser M-B, Moser EI (2018). Integrating time from experience in the lateral entorhinal cortex. <em>Nature</em> 561:57-62. <a href="https://doi.org/10.1038/s41586-018-0459-6">doi.org/10.1038/s41586-018-0459-6</a></li>
+    <li id="r-2">Bright IM, Meister MLR, Cruzado NA, Tiganj Z, Buffalo EA, Howard MW (2020). A temporal record of the past with a spectrum of time constants in the monkey entorhinal cortex. <em>Proceedings of the National Academy of Sciences</em> 117:20274-20283. <a href="https://doi.org/10.1073/pnas.1917197117">doi.org/10.1073/pnas.1917197117</a></li>
+    <li id="r-3">Shankar KH, Howard MW (2012). A Scale-Invariant Internal Representation of Time. <em>Neural Computation</em> 24:134-193. <a href="https://doi.org/10.1162/neco_a_00212">doi.org/10.1162/neco_a_00212</a></li>
+    <li id="r-4">Eichenbaum H (2014). Time cells in the hippocampus: a new dimension for mapping memories. <em>Nature Reviews Neuroscience</em> 15:732-744. <a href="https://doi.org/10.1038/nrn3827">doi.org/10.1038/nrn3827</a></li>
+    <li id="r-5">Howard MW, MacDonald CJ, Tiganj Z, Shankar KH, Du Q, Hasselmo ME, Eichenbaum H (2014). A Unified Mathematical Framework for Coding Time, Space, and Sequences in the Hippocampal Region. <em>The Journal of Neuroscience</em> 34:4692-4707. <a href="https://doi.org/10.1523/jneurosci.5808-12.2014">doi.org/10.1523/jneurosci.5808-12.2014</a></li>
+    <li id="r-6">Pastalkova E, Itskov V, Amarasingham A, Buzsaki G (2008). Internally Generated Cell Assembly Sequences in the Rat Hippocampus. <em>Science</em> 321:1322-1327. <a href="https://doi.org/10.1126/science.1159775">doi.org/10.1126/science.1159775</a></li>
+    <li id="r-7">MacDonald CJ, Lepage KQ, Eden UT, Eichenbaum H (2011). Hippocampal &quot;Time Cells&quot; Bridge the Gap in Memory for Discontiguous Events. <em>Neuron</em> 71:737-749. <a href="https://doi.org/10.1016/j.neuron.2011.07.012">doi.org/10.1016/j.neuron.2011.07.012</a></li>
+    <li id="r-8">Cao R, Bladon JH, Charczynski SJ, Hasselmo ME, Howard MW (2022). Internally generated time in the rodent hippocampus is logarithmically compressed. <em>eLife</em> 11:e75353. <a href="https://doi.org/10.7554/elife.75353">doi.org/10.7554/elife.75353</a></li>
+    <li id="r-9">Liu Y, Tiganj Z, Hasselmo ME, Howard MW (2019). A neural microcircuit model for a scalable scale-invariant representation of time. <em>Hippocampus</em> 29:260-274. <a href="https://doi.org/10.1002/hipo.22994">doi.org/10.1002/hipo.22994</a></li>
+    <li id="r-10">MacDonald CJ, Carrow S, Place R, Eichenbaum H (2013). Distinct Hippocampal Time Cell Sequences Represent Odor Memories in Immobilized Rats. <em>The Journal of Neuroscience</em> 33:14607-14616. <a href="https://doi.org/10.1523/JNEUROSCI.1537-13.2013">doi.org/10.1523/JNEUROSCI.1537-13.2013</a></li>
+    <li id="r-11">Taxidis J, Pnevmatikakis EA, Dorian CC, Mylavarapu AL, Arora JS, Samadian KD, Hoffberg EA, Golshani P (2020). Differential Emergence and Stability of Sensory and Temporal Representations in Context-Specific Hippocampal Sequences. <em>Neuron</em> 108:984-998.e9. <a href="https://doi.org/10.1016/j.neuron.2020.08.028">doi.org/10.1016/j.neuron.2020.08.028</a></li>
+    <li id="r-12">Howard MW, Shankar KH, Aue WR, Criss AH (2015). A distributed representation of internal time. <em>Psychological Review</em> 122:24-53. <a href="https://doi.org/10.1037/a0037840">doi.org/10.1037/a0037840</a></li>
+    <li id="r-13">Umbach G, Kantak P, Jacobs J, Kahana M, Pfeiffer BE, Sperling M, Lega B (2020). Time cells in the human hippocampus and entorhinal cortex support episodic memory. <em>Proceedings of the National Academy of Sciences</em> 117:28463-28474. <a href="https://doi.org/10.1073/pnas.2013250117">doi.org/10.1073/pnas.2013250117</a></li>
+    <li id="r-14">Tiganj Z, Cromer JA, Roy JE, Miller EK, Howard MW (2018). Compressed Timeline of Recent Experience in Monkey Lateral Prefrontal Cortex. <em>Journal of Cognitive Neuroscience</em> 30:935-950. <a href="https://doi.org/10.1162/jocn_a_01273">doi.org/10.1162/jocn_a_01273</a></li>
+    <li id="r-15">Itskov V, Curto C, Pastalkova E, Buzsaki G (2011). Cell Assembly Sequences Arising from Spike Threshold Adaptation Keep Track of Time in the Hippocampus. <em>The Journal of Neuroscience</em> 31:2828-2834. <a href="https://doi.org/10.1523/JNEUROSCI.3773-10.2011">doi.org/10.1523/JNEUROSCI.3773-10.2011</a></li>
+    <li id="r-16">Rajan K, Harvey CD, Tank DW (2016). Recurrent Network Models of Sequence Generation and Memory. <em>Neuron</em> 90:128-142. <a href="https://doi.org/10.1016/j.neuron.2016.02.009">doi.org/10.1016/j.neuron.2016.02.009</a></li>
+    <li id="r-17">Paton JJ, Buonomano DV (2018). The Neural Basis of Timing: Distributed Mechanisms for Diverse Functions. <em>Neuron</em> 98:687-705. <a href="https://doi.org/10.1016/j.neuron.2018.03.045">doi.org/10.1016/j.neuron.2018.03.045</a></li>
+    <li id="r-18">Kraus BJ, Robinson RJ, White JA, Eichenbaum H, Hasselmo ME (2013). Hippocampal &quot;Time Cells&quot;: Time versus Path Integration. <em>Neuron</em> 78:1090-1101. <a href="https://doi.org/10.1016/j.neuron.2013.04.015">doi.org/10.1016/j.neuron.2013.04.015</a></li>
+    <li id="r-19">Zheng J, Schjetnan AGP, Yebra M, Gomes BA, Mosher CP, Kalia SK, et al (2022). Neurons detect cognitive boundaries to structure episodic memories in humans. <em>Nature Neuroscience</em> 25:358-368. <a href="https://doi.org/10.1038/s41593-022-01020-w">doi.org/10.1038/s41593-022-01020-w</a></li>
+  </ol>
+  </section>
+  <h2>Sources</h2>
     <ol class="refs">
       <li>Shankar &amp; Howard (2012). A scale-invariant internal representation of time. <em>Neural Computation</em> 24(1).</li>
       <li>Howard et al. (2014). A unified mathematical framework for coding time, space, and sequences in the hippocampal region. <em>J Neurosci</em> 34(13).</li>

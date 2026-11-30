@@ -95,20 +95,61 @@
 
 <div class="wrap">
 <div class="bar">
-  <span class="brand">Neuro<b>scope</b></span>
+  <a class="brand" href="index.html" aria-label="Neuroscope home">Neuro<b>scope</b></a>
   <nav class="tabs" aria-label="Site">
-    <a class="tab" href="app.html">Explore</a>
-    <a class="tab" href="app.html#analyze">Analyze</a>
-    <a class="tab" href="spike.html">Spike</a>
-    <a class="tab" href="synapse.html">Spines</a>
-    <a class="tab" href="pharma.html">Pharmacology</a>
-    <a class="tab" href="index.html">Evidence</a>
-    <a class="tab" href="comparative.html">Comparative</a>
-    <a class="tab" href="timecells.html">Time</a>
-    <a class="tab" href="learn.html" aria-current="true">Learn</a>
-    <a class="tab" href="references.html">Sources</a>
+    <details class="menu" name="site-menu"><summary class="tab">Explore the brain</summary>
+      <div class="drop">
+        <a href="app.html"><b>Brain to receptor</b><span>Zoom from the whole brain down to one receptor, and measure a neuron.</span></a>
+        <a href="scans.html"><b>MRI brain scan</b><span>Slice through a real MRI brain in any direction.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab">How neurons work</summary>
+      <div class="drop">
+        <a href="spike.html"><b>Action potential</b><span>Fire a neuron with the 1952 Hodgkin–Huxley equations.</span></a>
+        <a href="synapse.html"><b>Dendritic spines</b><span>A 3D model of spines and how their shape changes.</span></a>
+        <a href="pharma.html"><b>Drugs at the synapse</b><span>How six drug classes act, with real receptor structures.</span></a>
+        <a href="timecells.html"><b>Time cells</b><span>A model of how the brain could keep track of time.</span></a>
+        <a href="conditioning.html"><b>Conditioning</b><span>Train, extinguish and test a learning model.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab on">Real recordings</summary>
+      <div class="drop">
+        <a href="recordings.html"><b>EEG and ECG</b><span>Real brain and heart recordings you can read.</span></a>
+        <a href="sleep.html" aria-current="page"><b>A night of sleep</b><span>One real night, stage by stage, and what sleep does for memory.</span></a>
+      </div></details>
+    <details class="menu" name="site-menu"><summary class="tab">How we know</summary>
+      <div class="drop">
+        <a href="methods.html"><b>Lab methods</b><span>How brain tissue is sliced, stained and imaged.</span></a>
+        <a href="evidence.html"><b>Neuroplasticity evidence</b><span>What studies of brain rewiring measured, including null results.</span></a>
+        <a href="comparative.html"><b>Dogs and people</b><span>The same drugs and receptors in two species.</span></a>
+        <a href="references.html"><b>Sources</b><span>Every source the site cites, checked daily.</span></a>
+      </div></details>
+    <a class="tab" href="news.html">News</a>
     <a class="tab" href="about.html">About</a>
   </nav>
+  <details class="mnav"><summary>Menu</summary>
+    <nav class="sheet" aria-label="Site, all pages">
+      <p>Explore the brain</p>
+      <a href="app.html">Brain to receptor</a>
+      <a href="scans.html">MRI brain scan</a>
+      <p>How neurons work</p>
+      <a href="spike.html">Action potential</a>
+      <a href="synapse.html">Dendritic spines</a>
+      <a href="pharma.html">Drugs at the synapse</a>
+      <a href="timecells.html">Time cells</a>
+      <a href="conditioning.html">Conditioning</a>
+      <p>Real recordings</p>
+      <a href="recordings.html">EEG and ECG</a>
+      <a href="sleep.html" aria-current="page">A night of sleep</a>
+      <p>How we know</p>
+      <a href="methods.html">Lab methods</a>
+      <a href="evidence.html">Neuroplasticity evidence</a>
+      <a href="comparative.html">Dogs and people</a>
+      <a href="references.html">Sources</a>
+      <p>More</p>
+      <a href="learn.html">All topics</a>
+      <a href="news.html">News</a>
+      <a href="about.html">About</a>
+    </nav>
+  </details>
 </div>
 <script src="assets/nav.js" defer></script>
 

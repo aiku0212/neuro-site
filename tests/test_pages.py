@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PUBLIC = ["index", "app", "spike", "synapse", "pharma", "comparative", "timecells", "references", "about",
+PUBLIC = ["index", "evidence", "app", "spike", "synapse", "pharma", "comparative", "timecells", "references", "about",
           "learn", "conditioning", "news", "scans", "recordings", "sleep", "methods"]
 NOT_PUBLISHED = ["explore", "morphometry"]
 
@@ -38,13 +38,44 @@ class PublicPages(unittest.TestCase):
                 self.assertIn('<meta charset="utf-8">', start)
                 self.assertIn('name="viewport"', start)
 
-    def test_every_page_reaches_every_tab_and_the_limits(self):
+    def test_every_page_carries_the_generated_menu(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("site_nav", ROOT / "tools" / "site_nav.py")
+        nav = importlib.util.module_from_spec(spec); spec.loader.exec_module(nav)
+        grouped = [p[0] for g in nav.GROUPS for p in g[3]]
+        # Every public page is in a group, in the extras, or is the home page or the topic list.
+        self.assertEqual(sorted(grouped + [e[0] for e in nav.EXTRA] + ["index", "learn"]), sorted(PUBLIC))
+        self.assertLessEqual(len(nav.GROUPS) + len(nav.EXTRA), 6)
         for name in PUBLIC:
-            nav = re.search(r'<nav class="tabs".*?</nav>', read(name), re.S).group(0)
+            page = read(name)
             with self.subTest(page=name):
-                self.assertEqual(nav.count('class="tab"'), 11)
-                self.assertIn('href="learn.html"', nav)
-                self.assertIn('href="about.html"', nav)
+                # The bar in the file is exactly what the generator writes, so no page drifts.
+                self.assertIn(nav.bar(name), page)
+                self.assertEqual(page.count('<div class="bar">'), 1)
+                bar = nav.bar(name)
+                for slug in grouped + ["news", "about", "learn"]:
+                    self.assertIn('href="%s.html"' % slug, bar)
+                self.assertIn('<a class="brand" href="index.html"', bar)
+                # At most one page is marked current in each of the two lists (desktop menus, phone sheet).
+                self.assertLessEqual(bar.count('aria-current="page"'), 2)
+        self.assertNotIn("#analyze", nav.bar("index"))          # Analyze is a mode inside Explore, not a menu entry
+        self.assertIn('id="t-analyze"', nav.bar("app"))
+        self.assertIn("if(location.hash==='#analyze') setMode('analyze');", read("app"))   # old shared links still work
+
+    def test_home_page_introduces_the_site_and_links_the_moved_review(self):
+        home = read("index")
+        for group in ("Explore the brain", "How neurons work", "Real recordings", "How we know"):
+            self.assertIn(group + "</h2>", home)
+        self.assertEqual(len(re.findall(r'<section class="way"', home)), 4)
+        self.assertEqual(len(re.findall(r'<a class="pic"[^>]*><img ', home)), 4)     # one picture per group
+        moved = re.search(r'<p class="moved">.*?</p>', home, re.S).group(0)
+        self.assertIn('href="evidence.html"', moved)
+        self.assertLess(home.index('class="moved"'), home.index('class="ways"'))     # shown before the groups
+        for src in re.findall(r'<img src="([^"]+)"', home):
+            self.assertTrue((ROOT / src).is_file(), src)
+        review = read("evidence")
+        self.assertIn("The brain actively limits", review)
+        self.assertIn('og:url" content="https://aiku0212.github.io/neuro-site/evidence.html"', review)
 
     def test_links_stay_on_published_pages(self):
         for name in PUBLIC:
@@ -90,13 +121,16 @@ class PublicPages(unittest.TestCase):
                 self.assertEqual(read(name).count('<script src="assets/nav.js" defer></script>'), want)
         self.assertNotIn("<script", read("news"))
 
-    def test_learn_hub_links_every_learn_page(self):
+    def test_topic_list_groups_every_page_by_what_readers_can_explore(self):
         hub = read("learn")
-        for name in ["conditioning", "news", "scans", "recordings", "sleep", "methods"]:
-            self.assertIn(f'href="{name}.html"', hub)
-        for name in ["learn", "conditioning", "news", "scans", "recordings", "sleep", "methods"]:
-            nav = re.search(r'<nav class="tabs".*?</nav>', read(name), re.S).group(0)
-            self.assertIn('<a class="tab" href="learn.html" aria-current="true">Learn</a>', nav)
+        block = re.search(r"<!--topics:start-->(.*?)<!--topics:end-->", hub, re.S).group(1)
+        for name in PUBLIC:
+            if name in ("index", "learn", "news", "about"):
+                continue
+            with self.subTest(page=name):
+                self.assertEqual(block.count('href="%s.html"' % name), 1)
+        for old in ("New pages written for this section", "were here before the Learn section", "Models on the rest of the site"):
+            self.assertNotIn(old, hub)
 
     def test_external_scripts_have_integrity(self):
         for name in PUBLIC:
@@ -267,6 +301,25 @@ class PublicPages(unittest.TestCase):
         self.assertIn("Concepts, not protocols.", page)
         self.assertNotRegex(re.sub(r"<[^>]+>", " ", page.split("Sources and image licences")[0]), r"\b\d+(\.\d+)?\s?(%|mM|M|mg|ml|mL)\b(?! of neurons)")
         self.assertNotRegex(page, r'src="https?://')
+
+    def test_model_pages_cite_claims_and_state_their_limits(self):
+        dois = {r.get("doi", "").lower() for r in json.loads((ROOT / "data" / "references.json").read_text(encoding="utf8"))}
+        for name in ("spike", "synapse", "timecells", "comparative"):
+            page = read(name)
+            with self.subTest(page=name):
+                cited = {int(n) for n in re.findall(r'href=\\?"?#r-(\d+)', page)}
+                listed = re.findall(r'<li id="r-(\d+)">(.*?)</li>', page, re.S)
+                self.assertGreaterEqual(len(listed), 10)
+                self.assertEqual(cited, {int(n) for n, _ in listed})
+                for n, body in listed:
+                    self.assertIn(re.search(r'href="https://doi.org/([^"]+)"', body).group(1).lower(), dois)
+                self.assertIn("What this can&rsquo;t show</h2>", page)
+                self.assertGreaterEqual(page.count('<div class="limit">'), 4)
+        # Corrections from the audit stay corrected.
+        self.assertNotIn("past about -55 mV", read("spike"))
+        self.assertNotIn("steeper than anything else in the cell", read("spike"))
+        self.assertNotIn("Thin spines appear and vanish within hours", read("synapse"))
+        self.assertNotIn("which act on the same receptors", read("comparative"))
 
     def test_explore_membrane_shows_basic_glutamate_receptors(self):
         page = read("app")
@@ -451,7 +504,7 @@ class PublicPages(unittest.TestCase):
                 self.assertTrue("<main" in page or 'role="main"' in page)
 
     def test_animation_respects_reduced_motion(self):
-        checks = {"index": "if(!drag && !reduce) ry+=vy;",
+        checks = {"evidence": "if(!drag && !reduce) ry+=vy;",
                   "app": "if(!drag&&!reduce) ry+=",
                   "synapse": "autoYaw = !reduceMotion",
                   "pharma": "autoplay=!reduce",
@@ -461,7 +514,7 @@ class PublicPages(unittest.TestCase):
                 page = read(name)
                 self.assertRegex(page, r"= *(window\.matchMedia && )?matchMedia\('\(prefers-reduced-motion: ?reduce\)'\)\.matches;")
                 self.assertIn(code, page)
-        self.assertIn("ry=reduce?1.25:0.5", read("index"))
+        self.assertIn("ry=reduce?1.25:0.5", read("evidence"))
 
     def test_pharmacology_scenes_follow_the_mechanism_steps(self):
         page = read("pharma")
@@ -492,7 +545,7 @@ class PublicPages(unittest.TestCase):
                     self.assertTrue(start < m.start() < end, page[m.start():m.start() + 40])
 
     def test_home_page_names_the_lobes(self):
-        page = read("index")
+        page = read("evidence")
         self.assertIn("var NAMES=[['Frontal'", page)
         self.assertIn("X.fillText(nm[0],lx,ly)", page)
         self.assertIn("y:nm[2]-YC", page)
