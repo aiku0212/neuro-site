@@ -135,3 +135,15 @@ input[type=range]{accent-color:var(--accent)}
 /* Text for screen readers only. */
 .sr-only{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
   clip:rect(0,0,0,0); white-space:nowrap; border:0}
+
+/* ---- limits and per-claim sources, shared by the model pages ---- */
+.limits-sec{max-width:1080px; margin:0 auto}
+.limits{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:14px; margin:14px 0 0}
+.limit{background:var(--card); border:1px solid var(--edge); border-radius:var(--radius); padding:14px 16px}
+.limit b{display:block; font:600 14.5px/1.3 var(--f-body); color:var(--atlas-ink); margin-bottom:4px}
+.limit span{display:block; font:400 14px/1.55 var(--f-body); color:#3f4c59}
+.claim-refs{padding-left:22px; max-width:80ch}
+.claim-refs li{font:400 13.5px/1.5 var(--f-body); color:#3f4c59; margin:0 0 7px; overflow-wrap:anywhere}
+sup a[href^="#r-"]{text-decoration:none}
+sup{font-size:.72em; line-height:0}
+.limits-sec.pad{padding:8px 20px 40px; box-sizing:border-box}

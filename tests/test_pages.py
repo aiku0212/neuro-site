@@ -302,6 +302,25 @@ class PublicPages(unittest.TestCase):
         self.assertNotRegex(re.sub(r"<[^>]+>", " ", page.split("Sources and image licences")[0]), r"\b\d+(\.\d+)?\s?(%|mM|M|mg|ml|mL)\b(?! of neurons)")
         self.assertNotRegex(page, r'src="https?://')
 
+    def test_model_pages_cite_claims_and_state_their_limits(self):
+        dois = {r.get("doi", "").lower() for r in json.loads((ROOT / "data" / "references.json").read_text(encoding="utf8"))}
+        for name in ("spike", "synapse", "timecells", "comparative"):
+            page = read(name)
+            with self.subTest(page=name):
+                cited = {int(n) for n in re.findall(r'href=\\?"?#r-(\d+)', page)}
+                listed = re.findall(r'<li id="r-(\d+)">(.*?)</li>', page, re.S)
+                self.assertGreaterEqual(len(listed), 10)
+                self.assertEqual(cited, {int(n) for n, _ in listed})
+                for n, body in listed:
+                    self.assertIn(re.search(r'href="https://doi.org/([^"]+)"', body).group(1).lower(), dois)
+                self.assertIn("What this can&rsquo;t show</h2>", page)
+                self.assertGreaterEqual(page.count('<div class="limit">'), 4)
+        # Corrections from the audit stay corrected.
+        self.assertNotIn("past about -55 mV", read("spike"))
+        self.assertNotIn("steeper than anything else in the cell", read("spike"))
+        self.assertNotIn("Thin spines appear and vanish within hours", read("synapse"))
+        self.assertNotIn("which act on the same receptors", read("comparative"))
+
     def test_explore_membrane_shows_basic_glutamate_receptors(self):
         page = read("app")
         # The membrane level teaches the basic receptors of a spine synapse, not drug targets.

@@ -187,3 +187,80 @@ Every sentence in the stage notes and the evidence section came from a two-pass 
 | Golgi-stained cells figure | Commons tags it CC BY 2.5; the article (Churchill et al. 2004) grants CC BY 2.0. Credited under the article's licence |
 | No THC-bound CB1 or CB2 structure | Rechecked 2026-11-28 against RCSB: THC is ligand TCI, in 7 entries, none a cannabinoid receptor; none of 35 CB1 entries holds it; preprint and on-hold searches found none. Closest: 9ERX, CB1 with HU-210 (Thorsen et al. 2025), where THC was docked, not observed |
 | 5XRA and 5XR8 | The 2017 paper was retracted on 2025-08-27 and republished after peer review the same day with the same structures (Hua et al. 2025). Not used on the site |
+
+## Older pages audit (2026-11-30)
+
+Spike, Spines, Time cells and Dogs and people were audited in two passes: one found a source for each claim and drafted the limits, and a second re-checked every source on Crossref and every edit against the file. Each page now has citations beside its claims, a "What this can't show" section and its own numbered source list.
+
+| Page | Edits | Notable corrections |
+|---|---|---|
+| spike.html | 11 citations added, 8 claims qualified, 3 corrected, 1 removed | Threshold is about 6 mV above rest in this model, not -55 mV (re-run from the page's equations and HH 1952 Fig. 12A). m³h is a fitted formula, not proof of three gates. Removed "steeper than anything else in the cell" |
+| synapse.html | 5 citations added, 13 qualified, 6 corrected, 1 removed | The spine neck's measured role is slowing molecules, not electrical resistance (Harris & Stevens 1989). Spine density range widened to what the sources report. Thin spines turn over in days, not hours (Holtmaat 2005). Filopodia can carry synapses in newborn rats |
+| timecells.html | 5 citations added, 5 qualified, 1 corrected | "Laplace cell" is this page's shorthand, not a term from the literature |
+| comparative.html | 13 citations added, 15 qualified, 6 corrected, 2 removed | Removed "act on the same receptors" in dogs as unsupported. The gabapentin openFDA statement was re-run on 2026-11-30: first-listed drug in 1 of 100 reports, 99 of 100 list more than one drug. The bridge sections are now described as partly sourced |
+
+Claims the audit could not support, and what was done, are recorded per page below.
+
+**spike.html**
+
+- 'Raise the voltage past about -55 mV': not supported by HH 1952 (about 6 mV above rest) or by the page's own equations (about -59 mV). Corrected in the lede. The chart's dashed '-55' line, the 'threshold' marker, the 'threshold crossed' readout and the canvas aria-label are JavaScript or attributes and were left alone; the 'No single threshold voltage' limit explains them.
+- 'It is also why a spike cannot travel backward along the axon': no primary source was opened that states it, and a single-patch model cannot show it. Reworded to attribute it to textbooks, uncited, with a plain note that the model cannot show it. The owner may prefer to delete the sentence.
+- 'That is what makes the upstroke steeper than anything else in the cell': no source. Removed. The colleague's replacement sentence (steepness comes from feedback, 'not because of the cube alone') was also uncited interpretation, so I dropped it too.
+- 'They are the classic demonstrations because each one disproves what most people would first expect' and 'This is the part people forget': claims about readers with no source. Reworded or removed.
+- 'Three gates must open together for one channel to pass current': HH 1952 p.512 offers three activating molecules only as a possible physical basis for a fitted formula. Reworded to say so.
+- 'The refractory period sets the upper limit on firing rate': the colleague cited Adrian & Zotterman 1926, but its summary only says the regular rhythm follows from the refractory period and gives a refractory period of about 0.01 s. Reworded to those two facts. The general statement 'limits how fast a membrane can fire' stands on that and on the model itself.
+- 'Rest ... at about -65 mV': HH 1952 gives voltages relative to rest only. Kept, with a sentence saying -65 mV is this page's (common modern) choice. The 'common modern choice' part is uncited.
+- 'Neurons signal intensity by how often they fire, not by spike height': narrowed to 'Many neurons ... largely' and cited to one frog receptor (Adrian & Zotterman 1926). It is not a universal rule.
+- JavaScript verdict strings carry uncited claims that could not be edited under the rules: TTX is 'the toxin in pufferfish' (consistent with Narahashi 1964), TEA 'blocks many potassium channels' (supported for squid and frog only), and TEA 'is still used in the lab to separate the two currents' (no source opened). The toxins limit carries the citations. Consider dropping 'still used in the lab' from the script later.
+- Faisal et al. 2008 (10.1038/nrn2258) was dropped as a citation for channel noise: its abstract does not mention ion channels and the full text was not read.
+- Myelin is mentioned in a limit only as something absent from the model; no claim about saltatory conduction is made, and Huxley & Stampfli 1949 is not cited because it could not be opened.
+- Temperature card: 'Potassium channels now open, and sodium channels inactivate, fast enough to stop the runaway feedback' is an interpretation of the model run, not a cited finding. Left as is, since it describes the simulation the reader is looking at.
+
+**synapse.html**
+
+- Fact tiles '0.5 to 2 um total spine length' and '0.1 to 0.3 um neck diameter': no opened source gives these exact ranges (Harris & Stevens 1989 full text is a scan). Numbers kept, both tiles now labelled as rounded typical values, and the measured averages and ranges (via Arellano 2007) are given in the cite paragraph.
+- Fact tile '1 to 3 per um on the apical dendrite': no source supports it. Replaced with 0.5 to 5, a span across two opened studies (mouse frontal cortex by confocal, rat CA1 by EM), and labelled as region- and method-dependent. It is not a range from any single study.
+- 'AMPA receptors produce most of the fast electrical response': only the Traynelis abstract was readable (PMC full text did not return), and it does not single out AMPA receptors. Softened to 'one of the main receptor types'.
+- 'A drug that shifts the population toward mushroom spines is interesting and a drug that only adds filopodia is not': unsourced value judgement; removed. The replacement only states what Shao 2021 measured.
+- Colleague's 'Stability by spine size in mouse cortex, Holtmaat and Svoboda 2009': the review abstract names no species and gives no lifetimes. Fixed by naming Holtmaat 2005 as the primary source.
+- Colleague's limits item said stimulated spines 'enlarged within minutes' (Matsuzaki 2004): the abstract says only 'rapid', and the full text was not readable. Phrase removed.
+- Inspector text '#plastNote' ('Strengthening a synapse can make the head of a small, thin spine grow') is supported by Matsuzaki 2004, but select(null) rewrites it from JavaScript on load (line 652), so a citation added in the HTML would be overwritten. No edit proposed.
+- JS inspector notes not edited: Mushroom 'Stable for months' holds for thick spines in mouse cortex only, and 'thought to help store long-lasting memories' is a hypothesis (Matsuzaki 2004 says 'might'); Stubby 'No real neck, so no chemical isolation' has no source. Three one-phrase fixes inside JS strings are proposed and flagged (Thin 'hours' to 'days', Stubby 'after injury', Filopodium 'Not a synapse yet'); the task rules restrict edits to prose elements, so apply them only if string literals are allowed.
+- JS class shares (45/35/14/6%), per-class head and neck ranges, and the code comment 'Real measurements ... Harris & Stevens 1989' could not be confirmed against any opened source. Covered by the 'Four classes' and 'Not a traced dendrite' limit items, not edited.
+- Errata exist for Holtmaat & Svoboda 2009 (10.1038/nrn2721), Traynelis 2010 (10.1124/pr.113.002451err) and Harris 1992. Crossref confirms they are errata, not retractions, but none of the erratum texts could be read, so it is unknown whether they touch the cited points.
+
+**timecells.html**
+
+- 'Laplace cells ... reported in lateral entorhinal cortex': no cited recording paper uses the name (Bright 2020 says 'temporal context cells'; Europe PMC returned 0 hits for "Laplace cells"). Reworded to what Tsao 2018 and Bright 2020 each found. I narrowed the colleague's blanket 'not the name used in the recording papers' to 'the recording papers cited here', since a zero-hit search does not prove the term is absent everywhere.
+- 'The term comes from Marc Howard's model': corrected to credit Shankar and Howard and to say the term is page shorthand.
+- 'In simulation, the accuracy of order judgments for events 2, 8 and 32 seconds old forms three curves ...': no such simulation is in the file and no source reports it. Replaced with the scale-invariance argument plus Howard et al. 2015. Restore only alongside a labelled figure.
+- 'The model predicts that judging which of two events came first depends on the ratio ...': qualified to a conditional about a direct readout.
+- 'takes input from only a few neighbouring Laplace cells ... all the calculation needs': the drawing has three wires at every k, but the published circuit used five neighbours at k = 2 (Liu 2019 full text). The colleague's replacement added an uncited 'at least k + 1 neighbours' and kept 'small group'; I replaced both with the published figure and a statement that the wiring is a model proposal.
+- 'many time cells respond to a particular stimulus': no page source supported it. Replaced with MacDonald 2013 and Taxidis 2020, and added that some cells were shared between memories.
+- Colleague's 'Fechner compression of the past.[Shankar & Howard 2012]': the 2012 abstract does not mention Weber-Fechner. Citation moved to Cao 2022, whose full text states the two-part definition.
+- Colleague's limit 'Most time-cell recordings come from the hippocampus of rats and mice [Eichenbaum 2014]': a 2014 review abstract cannot support a 'most' claim about the whole literature. Replaced with 'Time cells were first described in the hippocampus of rats' (MacDonald 2011).
+- Colleague's limit wording 'firing sequences that track time' for Rajan 2016: that abstract is about sequences and working memory in parietal cortex, not timing. Reworded to 'produce firing sequences'. 'Reviews of timing conclude' changed to 'A review' (one source).
+- Colleague's 'right-hand chart above': the two charts stack in one column on narrow screens, so the chart is now named by its title.
+- Colleague's note that Bright 2020 recorded 'anterior and posterior EC, not specifically lateral': I could not confirm the recording sites in the full text, so no edit depends on it. The edit says only 'entorhinal'.
+- Howard & Kahana 2002 (page source 3): unused by the prose and its abstract could not be opened; set ok=false and left uncited.
+- Not edited (JavaScript string): the click panel says 'Field width is about +/- tau*/sqrt(k+1)'. For the page's gamma curve the standard deviation is tau* x sqrt(k+1)/k (0.56 tau* at k = 4, not 0.45 tau*). The prose CV of 1/sqrt(k+1) is correct because the mean delay is tau* x (k+1)/k. Needs a one-line code fix by the script owner.
+- Not edited (text duplicated in the setMode JavaScript string): the raster caption 'That curve is what a logarithmically compressed timeline looks like.' It describes the model only; any wording change must be made in both places.
+- The two chart captions and the 'Status' paragraph describe the model's own behaviour and are accurate against the code (36 cells, 0.4 to 40 s, 4 rows, deterministic firing); left unchanged and uncited.
+
+**comparative.html**
+
+- '12 / 40 top dog terms with a human match': not verifiable. It comes from a private script (docs/claim-check.md, line 117; an earlier pass recorded 13 of 40). Left unchanged and removed from the 'can't show' text so the unverified number is not repeated.
+- openFDA numbers re-queried by the checker on 2026-11-30 and matching the page: 1,378,854 veterinary and 21,054,159 human reports; dog gabapentin 9,028 total, 8,444 safety; dog lethargy 1,505 (two spellings of the term, 952 + 553) = 17.82%; dog 'Pain NOS' 476 = 5.64%; human gabapentin 370,443; lethargy 2,190 (0.59%), somnolence 10,056 (2.71%), either 11,900 (3.21%). The six human symptom percentages and the 21% figure were not re-queried by the checker.
+- 'It was never the first drug listed': false on re-run (1 of 100). Replaced with the dated result. openFDA default order can change, so the figure is tied to 30 November 2026.
+- 'Fluoxetine: Separation anxiety (FDA-approved for dogs)': no DOI source read. Left as is under the page's own statement that it was checked against a label.
+- Human-use column of the table and canine 'situational anxiety' (trazodone) and 'anaesthesia' (ketamine): no sources read. Left under the 'approximate' note, with a sentence added that human uses were not checked.
+- 'Same receptors' in dogs and people (h1, lede, gabapentin paragraph): no source found; removed in all three places. The nav blurb 'The same drugs and receptors in two species.' repeats it but is shared navigation and was not edited. The owner should change it.
+- 'So are most of the others': unsourced; removed by the checker.
+- 'Everything else on this site measures plasticity in humans': contradicted by the page itself (songbirds, rat data); qualified to 'Most of this site'.
+- 'Fear responses generalize and rarely fully reverse': no source; replaced with the Freedman 1961 finding and its limits.
+- Perineuronal nets or other molecular brakes closing the socialization window in dogs: no source found; now stated as untested. The card link line 'perineuronal nets, Scott & Fuller lineage' was left unchanged and has no citation.
+- Breed concentration of acral lick dermatitis: no source read; the breed sentence is now limited to tail chasing.
+- That veterinary reports are under-reported or duplicated at the same rate as human reports: no source; the added sentences are limited to human medicine.
+- Figure-kind labels 'Unsourced hypothesis' and 'Mostly unsourced' on the bridge cards were not changed, as instructed. They will be out of step with 'only partly sourced' in the prose.
+- Dropped from the colleague's source list because they are cited nowhere: Landsberg 2008, Bate and Evans 2009, Dodman 2010.
+

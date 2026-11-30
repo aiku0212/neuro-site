@@ -42,9 +42,12 @@ Pages that draw with canvas or WebGL, and so matter most for Safari, Firefox and
 WebGL in the receptor cards), `spike.html`, `timecells.html`, `conditioning.html`, `recordings.html`, `sleep.html`
 and `evidence.html` (canvas). The earlier list of five was the 3D pages plus the first canvas pages; the full list is ten.
 
-## 4. Older pages (Spike, Spines, Time, Comparative)
-A two-pass audit is running: one pass finds a source for each claim and drafts the limits, a second re-checks
-every source and every edit. Results are applied to this branch when it finishes. See the log at the end.
+## 4. Older pages (Spike, Spines, Time cells, Dogs and people)
+Done on this branch. A two-pass audit proposed 95 edits; all were applied. Each page now has citations beside its
+claims (29, 43, 33 and 46 citation marks), a "What this can't show" section with six limits, and its own numbered
+source list (12, 19, 19 and 21 sources). 47 new sources joined the Sources page. Working interactions were not
+changed. The corrections and the claims that could not be supported are in `docs/claim-check.md`.
+Not done: a qualified neuroscientist has not read these pages.
 
 ## 5. Reader feedback
 - About now has a Feedback section linking a GitHub issue form with three questions (what were you trying to
