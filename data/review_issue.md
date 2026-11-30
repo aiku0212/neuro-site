@@ -1,31 +1,15 @@
-Last run: 2026-11-29
+Last run: 2026-11-30
 
 ## Lookup problems (1)
 The last good data stayed in place.
 
 - No Crossref record for 10.13026/C2X676
-## Correction and retraction notices (5)
+## Correction and retraction notices (1)
 Review any claims that rely on these papers. Each notice stays here until you tick Dismiss.
 
-**erratum**: Glutamate receptor ion channels: structure, regulation, and function  
-found 2026-11-20 · https://doi.org/10.1124/pr.109.002451 · [notice](https://doi.org/10.1124/pr.113.002451err)
-- [ ] Dismiss <!-- alert:9282d59ecb:dismiss -->
-
-**correction**: Structural basis of ketamine action on human NMDA receptors  
-found 2026-11-20 · https://doi.org/10.1038/s41586-021-03769-9 · [notice](https://doi.org/10.1038/s41586-021-04038-5)
-- [ ] Dismiss <!-- alert:46cae34d1c:dismiss -->
-
-**correction**: Structure of the human dopamine transporter in complex with cocaine  
-found 2026-11-20 · https://doi.org/10.1038/s41586-024-07804-3 · [notice](https://doi.org/10.1038/s41586-025-08976-2)
-- [ ] Dismiss <!-- alert:6763bd49aa:dismiss -->
-
-**erratum**: The Visual Scoring of Sleep in Adults  
-found 2026-11-20 · https://doi.org/10.5664/jcsm.26814 · [notice](https://doi.org/10.5664/jcsm.26927)
-- [ ] Dismiss <!-- alert:2cebd10f8a:dismiss -->
-
-**correction**: Mechanisms of systems memory consolidation during sleep  
-found 2026-11-20 · https://doi.org/10.1038/s41593-019-0467-3 · [notice](https://doi.org/10.1038/s41593-019-0507-z)
-- [ ] Dismiss <!-- alert:ef830ca5f9:dismiss -->
+**correction**: An open science study of ageing in companion dogs  
+found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
+- [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
 ## New papers to review (17)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.

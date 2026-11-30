@@ -384,7 +384,7 @@
     "authors": "Nardou et al.",
     "year": 2023,
     "journal": "Nature",
-    "citations": 363,
+    "citations": 364,
     "tag": "key",
     "meta_analysis": false,
     "verification": {
@@ -404,7 +404,7 @@
     "site_title": "Psychedelics reopen the social reward learning critical period",
     "site_year": 2023,
     "citations_at_compile": 281,
-    "citations_checked": "2026-11-20",
+    "citations_checked": "2026-11-30",
     "updates": [],
     "crossref_year": 2023
   },
@@ -414,7 +414,7 @@
     "authors": "Dölen et al.",
     "year": 2026,
     "journal": "Annual Review of Neuroscience",
-    "citations": 4,
+    "citations": 5,
     "meta_analysis": false,
     "verification": {
       "status": "confirmed",
@@ -432,7 +432,7 @@
     "site_title": "The emerging neurobiology of psychedelics: critical periods, metaplasticity, and extracellular matrix remodeling",
     "site_year": 2026,
     "citations_at_compile": 1,
-    "citations_checked": "2026-11-20",
+    "citations_checked": "2026-11-30",
     "updates": [],
     "crossref_year": 2026
   },
@@ -1292,8 +1292,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 18544,
-    "citations_checked": "2026-11-29"
+    "citations": 18547,
+    "citations_checked": "2026-11-30"
   },
   {
     "group": "found",
@@ -1413,7 +1413,7 @@
     "authors": "MacDonald et al.",
     "year": 2011,
     "journal": "Neuron",
-    "citations": 1129,
+    "citations": 1130,
     "tag": null,
     "meta_analysis": false,
     "note": "Rats: hippocampal time cells fire at successive moments of an empty gap between two events",
@@ -1427,7 +1427,7 @@
     "citations_at_compile": 1127,
     "doi": "10.1016/j.neuron.2011.07.012",
     "pmid": "21867888",
-    "citations_checked": "2026-11-27",
+    "citations_checked": "2026-11-30",
     "updates": [],
     "crossref_year": 2011
   },
@@ -2156,7 +2156,7 @@
     "authors": "Azevedo et al.",
     "year": 2009,
     "journal": "Journal of Comparative Neurology",
-    "citations": 2052,
+    "citations": 2053,
     "tag": null,
     "meta_analysis": false,
     "note": "Adult male human brains: about 86 billion neurons, 19% of them in the cerebral cortex",
@@ -2170,7 +2170,7 @@
     "citations_at_compile": 2051,
     "doi": "10.1002/cne.21974",
     "pmid": "19226510",
-    "citations_checked": "2026-11-28",
+    "citations_checked": "2026-11-30",
     "updates": [],
     "crossref_year": 2009
   },
@@ -2358,8 +2358,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 1831,
-    "citations_checked": "2026-11-29"
+    "citations": 1832,
+    "citations_checked": "2026-11-30"
   },
   {
     "group": "found",
@@ -2852,8 +2852,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 1568,
-    "citations_checked": "2026-11-26"
+    "citations": 1569,
+    "citations_checked": "2026-11-30"
   },
   {
     "group": "learn",
@@ -2874,8 +2874,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 477,
-    "citations_checked": "2026-11-19"
+    "citations": 478,
+    "citations_checked": "2026-11-30"
   },
   {
     "group": "learn",
@@ -3000,8 +3000,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 12774,
-    "citations_checked": "2026-11-29"
+    "citations": 12776,
+    "citations_checked": "2026-11-30"
   },
   {
     "group": "learn",
@@ -3297,8 +3297,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2932,
-    "citations_checked": "2026-11-28"
+    "citations": 2933,
+    "citations_checked": "2026-11-30"
   },
   {
     "group": "learn",
@@ -3407,8 +3407,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 1190,
-    "citations_checked": "2026-11-28"
+    "citations": 1191,
+    "citations_checked": "2026-11-30"
   },
   {
     "group": "learn",
@@ -4247,8 +4247,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 10,
-    "citations_checked": "2026-11-28"
+    "citations": 11,
+    "citations_checked": "2026-11-30"
   },
   {
     "group": "learn",
@@ -5276,8 +5276,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 2667,
-    "citations_checked": "2026-11-28"
+    "citations": 2668,
+    "citations_checked": "2026-11-30"
   },
   {
     "group": "learn",
@@ -6221,7 +6221,7 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 338,
+    "citations": 339,
     "citations_checked": "2026-11-30"
   },
   {
@@ -6465,7 +6465,12 @@
     "meta_analysis": false,
     "site_title": "An open science study of ageing in companion dogs",
     "site_year": 2022,
-    "updates": [],
+    "updates": [
+      {
+        "type": "correction",
+        "notice_doi": "10.1038/s41586-022-05179-x"
+      }
+    ],
     "verification": {
       "status": "confirmed",
       "reasons": [

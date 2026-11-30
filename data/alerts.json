@@ -1,54 +1,13 @@
 {
   "open": [
     {
-      "type": "erratum",
-      "doi": "10.1124/pr.109.002451",
-      "title": "Glutamate receptor ion channels: structure, regulation, and function",
-      "notice_doi": "10.1124/pr.113.002451err",
-      "pmid": null,
-      "id": "9282d59ecb",
-      "found": "2026-11-20",
-      "announced": "2026-11-20"
-    },
-    {
       "type": "correction",
-      "doi": "10.1038/s41586-021-03769-9",
-      "title": "Structural basis of ketamine action on human NMDA receptors",
-      "notice_doi": "10.1038/s41586-021-04038-5",
+      "doi": "10.1038/s41586-021-04282-9",
+      "title": "An open science study of ageing in companion dogs",
+      "notice_doi": "10.1038/s41586-022-05179-x",
       "pmid": null,
-      "id": "46cae34d1c",
-      "found": "2026-11-20",
-      "announced": "2026-11-20"
-    },
-    {
-      "type": "correction",
-      "doi": "10.1038/s41586-024-07804-3",
-      "title": "Structure of the human dopamine transporter in complex with cocaine",
-      "notice_doi": "10.1038/s41586-025-08976-2",
-      "pmid": null,
-      "id": "6763bd49aa",
-      "found": "2026-11-20",
-      "announced": "2026-11-20"
-    },
-    {
-      "type": "erratum",
-      "doi": "10.5664/jcsm.26814",
-      "title": "The Visual Scoring of Sleep in Adults",
-      "notice_doi": "10.5664/jcsm.26927",
-      "pmid": null,
-      "id": "2cebd10f8a",
-      "found": "2026-11-20",
-      "announced": "2026-11-20"
-    },
-    {
-      "type": "correction",
-      "doi": "10.1038/s41593-019-0467-3",
-      "title": "Mechanisms of systems memory consolidation during sleep",
-      "notice_doi": "10.1038/s41593-019-0507-z",
-      "pmid": null,
-      "id": "ef830ca5f9",
-      "found": "2026-11-20",
-      "announced": "2026-11-20"
+      "id": "4b85c1bcc0",
+      "found": "2026-11-30"
     }
   ]
 }
