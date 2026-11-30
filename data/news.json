@@ -1,57 +1,141 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "sources": [
     {
       "id": "nat-rev-neurosci",
       "name": "Nature Reviews Neuroscience",
       "kind": "Review article",
-      "last_ok": "2026-11-23",
+      "last_ok": "2026-11-30",
       "status": "ok"
     },
     {
       "id": "annu-rev-neurosci",
       "name": "Annual Review of Neuroscience",
       "kind": "Review article",
-      "last_ok": "2026-11-23",
+      "last_ok": "2026-11-30",
       "status": "ok"
     },
     {
       "id": "trends-neurosci",
       "name": "Trends in Neurosciences",
       "kind": "Review article",
-      "last_ok": "2026-11-23",
+      "last_ok": "2026-11-30",
       "status": "ok"
     },
     {
       "id": "neuron",
       "name": "Neuron",
       "kind": "Review article",
-      "last_ok": "2026-11-23",
+      "last_ok": "2026-11-30",
       "status": "ok"
     },
     {
       "id": "curr-opin-neurobiol",
       "name": "Current Opinion in Neurobiology",
       "kind": "Review article",
-      "last_ok": "2026-11-23",
+      "last_ok": "2026-11-30",
       "status": "ok"
     },
     {
       "id": "elife",
       "name": "eLife",
       "kind": "Research paper (eLife reviewed preprint)",
-      "last_ok": "2026-11-23",
+      "last_ok": "2026-11-30",
       "status": "ok"
     },
     {
       "id": "mit-news",
       "name": "MIT News",
       "kind": "University news office",
-      "last_ok": "2026-11-23",
+      "last_ok": "2026-11-30",
       "status": "ok"
     }
   ],
   "items": [
+    {
+      "source": "mit-news",
+      "title": "Sound intuition",
+      "url": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130",
+      "date": "2026-11-30"
+    },
+    {
+      "source": "elife",
+      "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
+      "url": "https://elifesciences.org/articles/111731",
+      "date": "2026-11-30"
+    },
+    {
+      "source": "elife",
+      "title": "Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits",
+      "url": "https://elifesciences.org/articles/111303",
+      "date": "2026-11-30"
+    },
+    {
+      "source": "elife",
+      "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
+      "url": "https://elifesciences.org/articles/107993",
+      "date": "2026-11-30"
+    },
+    {
+      "source": "neuron",
+      "title": "Tuning curves as random projections",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103406/",
+      "date": "2026-11-27"
+    },
+    {
+      "source": "nat-rev-neurosci",
+      "title": "The role of circadian clock dysfunction in Alzheimer disease pathogenesis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104072/",
+      "date": "2026-11-27"
+    },
+    {
+      "source": "trends-neurosci",
+      "title": "Primate area FST: a nexus for synthesizing a world in motion",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098835/",
+      "date": "2026-11-26"
+    },
+    {
+      "source": "trends-neurosci",
+      "title": "Hypoxic pockets in the brain",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098834/",
+      "date": "2026-11-26"
+    },
+    {
+      "source": "elife",
+      "title": "Hippocampal representations differentiate reactive and anticipatory responses during foraging under threat",
+      "url": "https://elifesciences.org/articles/111762",
+      "date": "2026-11-26"
+    },
+    {
+      "source": "nat-rev-neurosci",
+      "title": "The what, how and where of statistical learning: a neurocognitive synthesis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086462/",
+      "date": "2026-11-25"
+    },
+    {
+      "source": "nat-rev-neurosci",
+      "title": "Rewiring cancer: peripheral nerves control tumours",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078909/",
+      "date": "2026-11-24"
+    },
+    {
+      "source": "elife",
+      "title": "Nitric oxide feedback to ciliary photoreceptor cells gates a UV avoidance circuit",
+      "url": "https://elifesciences.org/articles/91258",
+      "date": "2026-11-24"
+    },
+    {
+      "source": "elife",
+      "title": "Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in Drosophila melanogaster",
+      "url": "https://elifesciences.org/articles/107990",
+      "date": "2026-11-24"
+    },
+    {
+      "source": "mit-news",
+      "title": "Many languages, one common neural code",
+      "url": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
+      "date": "2026-11-23"
+    },
     {
       "source": "elife",
       "title": "ATP8B1–TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
@@ -207,90 +291,6 @@
       "title": "Advancing brain organoids from disease phenotypes to mechanisms and translation across developmental, infectious, and neurodegenerative diseases",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43014286/",
       "date": "2026-11-11"
-    },
-    {
-      "source": "nat-rev-neurosci",
-      "title": "The cortico-basal ganglia-thalamic network: a connectomic framework",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43009606/",
-      "date": "2026-11-10"
-    },
-    {
-      "source": "nat-rev-neurosci",
-      "title": "Network approaches to community detection in nanoscale connectomics",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43009607/",
-      "date": "2026-11-10"
-    },
-    {
-      "source": "elife",
-      "title": "Midbrain somatostatin-expressing cells control pain-suppression during defensive states",
-      "url": "https://elifesciences.org/articles/106826",
-      "date": "2026-11-10"
-    },
-    {
-      "source": "trends-neurosci",
-      "title": "Functional brain signatures of successful cognitive aging",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43009411/",
-      "date": "2026-11-10"
-    },
-    {
-      "source": "elife",
-      "title": "Dual-feature selectivity enables bidirectional coding in visual cortical neurons",
-      "url": "https://elifesciences.org/articles/109861",
-      "date": "2026-11-09"
-    },
-    {
-      "source": "elife",
-      "title": "The resource elasticity of control",
-      "url": "https://elifesciences.org/articles/105507",
-      "date": "2026-11-06"
-    },
-    {
-      "source": "elife",
-      "title": "The hypoxic response extends lifespan through a bioaminergic and peptidergic neural circuit",
-      "url": "https://elifesciences.org/articles/107651",
-      "date": "2026-11-06"
-    },
-    {
-      "source": "nat-rev-neurosci",
-      "title": "Single-cell and spatial transcriptomics of cellular heterogeneity in Alzheimer disease",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42995230/",
-      "date": "2026-11-06"
-    },
-    {
-      "source": "elife",
-      "title": "Simple methods to acutely measure multiple timing metrics among the sexual repertoire of male Drosophila",
-      "url": "https://elifesciences.org/articles/109742",
-      "date": "2026-11-06"
-    },
-    {
-      "source": "elife",
-      "title": "Expectation-driven gain modulation of preparatory spatial attention",
-      "url": "https://elifesciences.org/articles/110315",
-      "date": "2026-11-06"
-    },
-    {
-      "source": "trends-neurosci",
-      "title": "Constructing events across perception, action, and thought",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42995135/",
-      "date": "2026-11-06"
-    },
-    {
-      "source": "elife",
-      "title": "Spectraplakin is required for dendritic microtubule organization via a tip-based mechanism in Drosophila",
-      "url": "https://elifesciences.org/articles/108055",
-      "date": "2026-11-05"
-    },
-    {
-      "source": "mit-news",
-      "title": "Mentees, colleagues, friends share remembrances of Susumu Tonegawa",
-      "url": "https://news.mit.edu/2026/sharing-remembrances-susumu-tonegawa-1104",
-      "date": "2026-11-04"
-    },
-    {
-      "source": "neuron",
-      "title": "Hypothalamus-driven brain health through metabolic flexibility",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42976852/",
-      "date": "2026-11-03"
     }
   ]
 }
