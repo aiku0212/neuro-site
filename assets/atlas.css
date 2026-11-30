@@ -42,26 +42,49 @@ a:hover{color:var(--accent-ink)}
 .bar .brand{flex:none; font:600 19px/1 var(--f-head); letter-spacing:-.01em;
   text-transform:none; color:var(--atlas-ink); white-space:nowrap}
 .bar .brand b{color:inherit; font-weight:inherit}
-.bar .tabs{display:flex; flex-wrap:nowrap; gap:2px; margin-left:auto; min-width:0;
-  overflow-x:auto; scrollbar-width:none}
-.bar .tabs::-webkit-scrollbar{display:none}
-/* When the tabs do not all fit, the row scrolls sideways. A soft fade on the right
-   edge shows that more tabs follow. */
-@media (max-width:1080px){
-  .bar .tabs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent);
-    mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent); padding-right:22px}
-}
-/* nav.js marks which edge has more tabs beyond it, so the fade follows the scroll position. */
-.bar .tabs[data-fade="left"]{-webkit-mask-image:linear-gradient(90deg,transparent,#000 30px);
-  mask-image:linear-gradient(90deg,transparent,#000 30px)}
-.bar .tabs[data-fade="both"]{-webkit-mask-image:linear-gradient(90deg,transparent,#000 30px,#000 calc(100% - 30px),transparent);
-  mask-image:linear-gradient(90deg,transparent,#000 30px,#000 calc(100% - 30px),transparent)}
-.bar .tabs[data-fade="none"]{-webkit-mask-image:none; mask-image:none}
+.bar a.brand{text-decoration:none}
+.bar .tabs{display:flex; flex-wrap:nowrap; align-items:center; gap:2px; margin-left:auto; min-width:0; overflow:visible;
+  -webkit-mask-image:none; mask-image:none; padding-right:0}
 .bar .tab{flex:none; font:500 13.5px/1 var(--f-body); letter-spacing:0; text-transform:none;
-  padding:8px 11px; border:0; border-radius:var(--radius-sm); background:none;
+  padding:9px 11px; border:0; border-radius:var(--radius-sm); background:none;
   color:var(--atlas-muted); text-decoration:none; white-space:nowrap; cursor:pointer}
 .bar .tab:hover{color:var(--atlas-ink); background:var(--chip)}
-.bar .tab[aria-current="true"]{color:var(--accent); background:var(--chip); border:0}
+.bar .tab.on,.bar .tab[aria-current="true"],.bar .tab[aria-current="page"]{color:var(--accent); background:var(--chip); border:0}
+
+/* Menus are <details> elements, so they open and close without any script. */
+.bar .menu{position:relative}
+.bar .menu > summary{list-style:none; display:flex; align-items:center; gap:6px}
+.bar .menu > summary::-webkit-details-marker{display:none}
+.bar .menu > summary::after{content:""; width:6px; height:6px; border-right:1.5px solid; border-bottom:1.5px solid;
+  transform:translateY(-2px) rotate(45deg); opacity:.7}
+.bar .menu[open] > summary{color:var(--atlas-ink); background:var(--chip)}
+.bar .drop{position:absolute; top:calc(100% + 8px); left:0; z-index:40; width:300px; padding:6px;
+  background:#fff; border:1px solid var(--edge); border-radius:var(--radius); box-shadow:0 18px 40px -18px rgba(31,42,53,.35)}
+.bar .menu:nth-of-type(n+3) .drop{left:auto; right:0}
+.bar .drop a{display:block; padding:9px 11px; border-radius:var(--radius-sm); text-decoration:none; color:var(--atlas-ink)}
+.bar .drop a:hover,.bar .drop a:focus-visible{background:var(--chip)}
+.bar .drop a[aria-current="page"]{background:var(--chip)}
+.bar .drop b{display:block; font:600 14px/1.3 var(--f-body)}
+.bar .drop span{display:block; font:400 12.5px/1.4 var(--f-body); color:var(--atlas-muted); margin-top:2px}
+.bar .modes{display:flex; gap:2px; flex:none}
+
+/* Narrow screens: one Menu button that opens a sheet listing every page. */
+.bar .mnav{display:none; margin-left:auto}
+.bar .mnav > summary{list-style:none; font:600 13.5px/1 var(--f-body); padding:10px 14px; border:1px solid var(--edge);
+  border-radius:var(--radius-sm); color:var(--atlas-ink); background:#fff; cursor:pointer}
+.bar .mnav > summary::-webkit-details-marker{display:none}
+.bar .mnav[open] > summary{background:var(--chip)}
+.bar .sheet{position:absolute; left:0; right:0; top:100%; z-index:40; max-height:calc(100vh - var(--bar,56px)); overflow:auto;
+  background:#fff; border-bottom:1px solid var(--edge); box-shadow:0 24px 40px -24px rgba(31,42,53,.4); padding:6px 16px 18px}
+.bar .sheet p{font:600 11.5px/1 var(--f-body); letter-spacing:.08em; text-transform:uppercase; color:var(--atlas-muted); margin:16px 0 4px; max-width:none}
+.bar .sheet a{display:block; padding:11px 10px; border-radius:var(--radius-sm); font:500 15.5px/1.2 var(--f-body);
+  color:var(--atlas-ink); text-decoration:none}
+.bar .sheet a[aria-current="page"]{background:var(--chip); color:var(--accent)}
+@media (max-width:900px){
+  .bar .tabs{display:none}
+  .bar .mnav{display:block}
+  .wrap > .bar{position:relative}
+}
 
 /* ---- labels and type ---- */
 .eyebrow,.region,.scope-tag,.k,.kicker{font-family:var(--f-body); font-weight:600;

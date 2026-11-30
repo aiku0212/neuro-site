@@ -556,14 +556,12 @@ class PublishedPage(unittest.TestCase):
         self.assertRegex(head, r'<meta property="og:image:alt" content="[^"]{20,}">')
         self.assertLess(self.page.index("</style>"), self.page.index('href="assets/atlas.css"'))
 
-    def test_nav_has_eleven_tabs_with_learn_current(self):
-        nav = re.search(r'<nav class="tabs".*?</nav>', self.page, re.S).group(0)
-        tabs = re.findall(r'<a class="tab" href="([^"]+)"', nav)
-        self.assertEqual(tabs, ["app.html", "app.html#analyze", "spike.html", "synapse.html", "pharma.html",
-                                "index.html", "comparative.html", "timecells.html", "learn.html",
-                                "references.html", "about.html"])
-        self.assertIn('<a class="tab" href="learn.html" aria-current="true">Learn</a>', nav)
-        self.assertEqual(nav.count("aria-current"), 1)
+    def test_nav_is_the_generated_menu_with_news_current(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("site_nav", ROOT / "tools" / "site_nav.py")
+        nav = importlib.util.module_from_spec(spec); spec.loader.exec_module(nav)
+        self.assertIn(nav.bar("news"), self.page)
+        self.assertIn('<a class="tab on" href="news.html" aria-current="page">News</a>', self.page)
 
     def test_one_h1_inside_main(self):
         self.assertEqual(len(re.findall(r"<h1\b", self.page)), 1)

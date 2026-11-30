@@ -1,20 +1,19 @@
-// Keeps the current tab in view when the tab row is too narrow to show every tab,
-// and fades whichever edge has more tabs beyond it.
+// Menu behaviour on top of the plain <details> menus, which already work without this file:
+// only one menu open at a time, and Escape or a click elsewhere closes it.
 (function(){
-  var tabs = document.querySelector('.bar .tabs');
-  if (!tabs) return;
-  function fade(){
-    var max = tabs.scrollWidth - tabs.clientWidth;
-    if (max <= 1){ tabs.removeAttribute('data-fade'); return; }
-    var left = tabs.scrollLeft > 2, right = tabs.scrollLeft < max - 2;
-    tabs.setAttribute('data-fade', left && right ? 'both' : left ? 'left' : right ? 'right' : 'none');
-  }
-  var cur = tabs.querySelector('[aria-current="true"]');
-  if (cur && tabs.scrollWidth > tabs.clientWidth){
-    var left = cur.offsetLeft - tabs.offsetLeft - (tabs.clientWidth - cur.offsetWidth) / 2;
-    tabs.scrollLeft = Math.max(0, left);
-  }
-  fade();
-  tabs.addEventListener('scroll', fade, { passive: true });
-  window.addEventListener('resize', fade);
+  var menus = Array.prototype.slice.call(document.querySelectorAll('.bar details'));
+  if (!menus.length) return;
+  function closeAll(except){ menus.forEach(function(m){ if (m !== except) m.removeAttribute('open'); }); }
+  menus.forEach(function(m){
+    m.addEventListener('toggle', function(){ if (m.open) closeAll(m); });
+  });
+  document.addEventListener('click', function(e){
+    if (!e.target.closest || !e.target.closest('.bar details')) closeAll(null);
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Escape') return;
+    var open = menus.filter(function(m){ return m.open; })[0];
+    if (!open) return;
+    closeAll(null); var s = open.querySelector('summary'); if (s) s.focus();
+  });
 })();

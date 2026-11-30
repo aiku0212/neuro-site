@@ -387,7 +387,7 @@ class Review(unittest.TestCase):
         apply_review.apply_decisions(reading, queue, {"2": "approve"}, TODAY)
         out = daily_check.render_issue(queue, [], [], TODAY, reading)
         self.assertIn("pages to check (1)", out)
-        self.assertIn("index.html, pharma.html", out)
+        self.assertIn("evidence.html, pharma.html", out)
         ticked = out.replace("- [ ] Page checked", "- [x] Page checked")
         done = apply_review.parse_page_checks(ticked)
         self.assertEqual(apply_review.apply_page_checks(reading, done, TODAY), 1)
@@ -794,9 +794,9 @@ class Freshness(unittest.TestCase):
 
 class Cleanup(unittest.TestCase):
     def test_index_counts_helper_is_gone(self):
-        # index.html no longer quotes citation counts, so the rewrite it did was a no-op.
+        # evidence.html no longer quotes citation counts, so the rewrite it did was a no-op.
         self.assertFalse(hasattr(build_refs, "update_index_counts"))
-        self.assertNotRegex((ROOT / "index.html").read_text("utf8"), r"\\u00B7 [\d,]+ citations'")
+        self.assertNotRegex((ROOT / "evidence.html").read_text("utf8"), r"\\u00B7 [\d,]+ citations'")
 
 
 class Build(unittest.TestCase):
