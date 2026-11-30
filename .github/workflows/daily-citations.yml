@@ -22,7 +22,9 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # The citation check asks Crossref about every source, one at a time. With about 300 sources and a slow
+    # day at Crossref (5 s per source) it needs about 25 minutes, so 20 was too short.
+    timeout-minutes: 45
     permissions:
       contents: write   # commit refreshed data
       issues: write     # review queue and failure notices
