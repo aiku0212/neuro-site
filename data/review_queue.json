@@ -186,6 +186,26 @@
       "year": 2026,
       "queued": "2026-11-28",
       "announced": "2026-11-28"
+    },
+    {
+      "pmid": "43115194",
+      "doi": "10.3389/fimmu.2026.1933579",
+      "group": "bdnf",
+      "title": "Potential adjunct disease-modifying effects of exercise and physical activity in multiple sclerosis: an umbrella review of disease activity/progression, safety, and inflammatory-neurobiomarker evidence.",
+      "authors": "Dai et al.",
+      "journal": "Frontiers in immunology",
+      "year": 2026,
+      "queued": "2026-12-02"
+    },
+    {
+      "pmid": "43119318",
+      "doi": "10.1016/j.neubiorev.2026.107129",
+      "group": "psy",
+      "title": "Gamma entrainment as a new therapeutic strategy for depression: The interplay between microglial modulation and brain plasticity.",
+      "authors": "Kox et al.",
+      "journal": "Neuroscience and biobehavioral reviews",
+      "year": 2026,
+      "queued": "2026-12-02"
     }
   ],
   "seen": [
@@ -221,6 +241,8 @@
     "43098249",
     "43101475",
     "43104797",
-    "43104571"
+    "43104571",
+    "43115194",
+    "43119318"
   ]
 }

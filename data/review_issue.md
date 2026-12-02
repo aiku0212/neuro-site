@@ -1,4 +1,4 @@
-Last run: 2026-11-30
+Last run: 2026-12-02
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (17)
+## New papers to review (19)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -98,4 +98,14 @@ Molnár et al., Journal of anatomy, 2026 · group `psy` · https://doi.org/10.11
 Hamilton et al., Biology of sex differences, 2026 · group `cp` · https://doi.org/10.1186/s13293-026-00961-2
 - [ ] Approve <!-- review:43104571:approve -->
 - [ ] Dismiss <!-- review:43104571:dismiss -->
+
+**Potential adjunct disease-modifying effects of exercise and physical activity in multiple sclerosis: an umbrella review of disease activity/progression, safety, and inflammatory-neurobiomarker evidence.**  
+Dai et al., Frontiers in immunology, 2026 · group `bdnf` · https://doi.org/10.3389/fimmu.2026.1933579
+- [ ] Approve <!-- review:43115194:approve -->
+- [ ] Dismiss <!-- review:43115194:dismiss -->
+
+**Gamma entrainment as a new therapeutic strategy for depression: The interplay between microglial modulation and brain plasticity.**  
+Kox et al., Neuroscience and biobehavioral reviews, 2026 · group `psy` · https://doi.org/10.1016/j.neubiorev.2026.107129
+- [ ] Approve <!-- review:43119318:approve -->
+- [ ] Dismiss <!-- review:43119318:dismiss -->
 
