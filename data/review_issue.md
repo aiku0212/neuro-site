@@ -1,4 +1,4 @@
-Last run: 2026-12-02
+Last run: 2026-12-03
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (19)
+## New papers to review (21)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -108,4 +108,14 @@ Dai et al., Frontiers in immunology, 2026 · group `bdnf` · https://doi.org/10.
 Kox et al., Neuroscience and biobehavioral reviews, 2026 · group `psy` · https://doi.org/10.1016/j.neubiorev.2026.107129
 - [ ] Approve <!-- review:43119318:approve -->
 - [ ] Dismiss <!-- review:43119318:dismiss -->
+
+**Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.**  
+Mlost et al., Translational psychiatry, 2026 · group `psy` · https://doi.org/10.1038/s41398-026-04563-9
+- [ ] Approve <!-- review:43126858:approve -->
+- [ ] Dismiss <!-- review:43126858:dismiss -->
+
+**Pharmacological Inhibition of MAPK Signaling Attenuates LSD-Induced Hallucinogenic-like Effects and Differentially Modulates Persistent Behavioral and Structural Plasticity in Mice.**  
+Maltman et al., ACS chemical neuroscience, 2026 · group `psy` · https://doi.org/10.1021/acschemneuro.6c00716
+- [ ] Approve <!-- review:43124893:approve -->
+- [ ] Dismiss <!-- review:43124893:dismiss -->
 

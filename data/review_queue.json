@@ -208,6 +208,26 @@
       "year": 2026,
       "queued": "2026-12-02",
       "announced": "2026-12-02"
+    },
+    {
+      "pmid": "43126858",
+      "doi": "10.1038/s41398-026-04563-9",
+      "group": "psy",
+      "title": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
+      "authors": "Mlost et al.",
+      "journal": "Translational psychiatry",
+      "year": 2026,
+      "queued": "2026-12-03"
+    },
+    {
+      "pmid": "43124893",
+      "doi": "10.1021/acschemneuro.6c00716",
+      "group": "psy",
+      "title": "Pharmacological Inhibition of MAPK Signaling Attenuates LSD-Induced Hallucinogenic-like Effects and Differentially Modulates Persistent Behavioral and Structural Plasticity in Mice.",
+      "authors": "Maltman et al.",
+      "journal": "ACS chemical neuroscience",
+      "year": 2026,
+      "queued": "2026-12-03"
     }
   ],
   "seen": [
@@ -245,6 +265,8 @@
     "43104797",
     "43104571",
     "43115194",
-    "43119318"
+    "43119318",
+    "43126858",
+    "43124893"
   ]
 }
