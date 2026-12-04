@@ -230,6 +230,46 @@
       "year": 2026,
       "queued": "2026-12-03",
       "announced": "2026-12-03"
+    },
+    {
+      "pmid": "43132790",
+      "doi": "10.1038/s41398-026-04455-y",
+      "group": "psy",
+      "title": "5-HT2A receptor and psychedelics: a trip through the mechanisms of action and therapeutic potential in mental disorders.",
+      "authors": "Asim et al.",
+      "journal": "Translational psychiatry",
+      "year": 2026,
+      "queued": "2026-12-04"
+    },
+    {
+      "pmid": "43130169",
+      "doi": "10.7554/elife.91769",
+      "group": "bird",
+      "title": "Auditory cortical feedback signals are modulated during songbird courtship.",
+      "authors": "Jones et al.",
+      "journal": "eLife",
+      "year": 2026,
+      "queued": "2026-12-04"
+    },
+    {
+      "pmid": "43136662",
+      "doi": "10.1002/alz71965_009566",
+      "group": "gen",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "authors": "Robb et al.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "year": 2026,
+      "queued": "2026-12-04"
+    },
+    {
+      "pmid": "43131784",
+      "doi": "10.1016/j.psychres.2026.117663",
+      "group": "gen",
+      "title": "Repeated intravenous ketamine treatment and paired associative stimulation-related changes in TMS-evoked activity of the dorsolateral prefrontal cortex in treatment-resistant depression: A TMS-EEG study.",
+      "authors": "Taniguchi et al.",
+      "journal": "Psychiatry research",
+      "year": 2026,
+      "queued": "2026-12-04"
     }
   ],
   "seen": [
@@ -269,6 +309,10 @@
     "43115194",
     "43119318",
     "43126858",
-    "43124893"
+    "43124893",
+    "43132790",
+    "43130169",
+    "43136662",
+    "43131784"
   ]
 }

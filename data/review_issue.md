@@ -1,4 +1,4 @@
-Last run: 2026-12-03
+Last run: 2026-12-04
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (21)
+## New papers to review (25)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -118,4 +118,24 @@ Mlost et al., Translational psychiatry, 2026 · group `psy` · https://doi.org/1
 Maltman et al., ACS chemical neuroscience, 2026 · group `psy` · https://doi.org/10.1021/acschemneuro.6c00716
 - [ ] Approve <!-- review:43124893:approve -->
 - [ ] Dismiss <!-- review:43124893:dismiss -->
+
+**5-HT2A receptor and psychedelics: a trip through the mechanisms of action and therapeutic potential in mental disorders.**  
+Asim et al., Translational psychiatry, 2026 · group `psy` · https://doi.org/10.1038/s41398-026-04455-y
+- [ ] Approve <!-- review:43132790:approve -->
+- [ ] Dismiss <!-- review:43132790:dismiss -->
+
+**Auditory cortical feedback signals are modulated during songbird courtship.**  
+Jones et al., eLife, 2026 · group `bird` · https://doi.org/10.7554/elife.91769
+- [ ] Approve <!-- review:43130169:approve -->
+- [ ] Dismiss <!-- review:43130169:dismiss -->
+
+**Abstract Supplement: Basic Science and Pathogenesis.**  
+Robb et al., Alzheimer's & dementia : the journal of the Alzheimer's Association, 2026 · group `gen` · https://doi.org/10.1002/alz71965_009566
+- [ ] Approve <!-- review:43136662:approve -->
+- [ ] Dismiss <!-- review:43136662:dismiss -->
+
+**Repeated intravenous ketamine treatment and paired associative stimulation-related changes in TMS-evoked activity of the dorsolateral prefrontal cortex in treatment-resistant depression: A TMS-EEG study.**  
+Taniguchi et al., Psychiatry research, 2026 · group `gen` · https://doi.org/10.1016/j.psychres.2026.117663
+- [ ] Approve <!-- review:43131784:approve -->
+- [ ] Dismiss <!-- review:43131784:dismiss -->
 
