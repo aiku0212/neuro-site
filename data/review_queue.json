@@ -274,6 +274,46 @@
       "year": 2026,
       "queued": "2026-12-04",
       "announced": "2026-12-04"
+    },
+    {
+      "pmid": "43143166",
+      "doi": "10.1016/j.biopsych.2026.11.012",
+      "group": "psy",
+      "title": "Negativity Bias, Sleep, and Psychedelic Action: A Unified Model Through Sleep-Dependent Emotional Recalibration.",
+      "authors": "Kox et al.",
+      "journal": "Biological psychiatry",
+      "year": 2026,
+      "queued": "2026-12-06"
+    },
+    {
+      "pmid": "43142747",
+      "doi": "10.1021/acschemneuro.6c00497",
+      "group": "psy",
+      "title": "Structural Plasticity and Enhanced Fear Extinction Following Psilocybin in Chronically Stressed Mice.",
+      "authors": "Knox et al.",
+      "journal": "ACS chemical neuroscience",
+      "year": 2026,
+      "queued": "2026-12-06"
+    },
+    {
+      "pmid": "43142398",
+      "doi": "10.1007/s12035-026-06384-9",
+      "group": "psy",
+      "title": "The anatomical response window for Psilocybin in Alzheimer's Disease: A 5-HT2A Receptor-to-Network Framework.",
+      "authors": "Cerasuolo et al.",
+      "journal": "Molecular neurobiology",
+      "year": 2026,
+      "queued": "2026-12-06"
+    },
+    {
+      "pmid": "43141296",
+      "doi": "10.3389/fpsyt.2026.1966279",
+      "group": "psy",
+      "title": "Mechanism-aligned ketamine therapy for treatment-resistant depression: a 2026 update-toward an integrative mechanistic framework for clinical translation.",
+      "authors": "Muscat et al.",
+      "journal": "Frontiers in psychiatry",
+      "year": 2026,
+      "queued": "2026-12-06"
     }
   ],
   "seen": [
@@ -317,6 +357,10 @@
     "43132790",
     "43130169",
     "43136662",
-    "43131784"
+    "43131784",
+    "43143166",
+    "43142747",
+    "43142398",
+    "43141296"
   ]
 }

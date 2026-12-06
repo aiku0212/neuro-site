@@ -45,8 +45,8 @@
     "pmid": "37280397",
     "site_title": "Psychedelics promote plasticity by directly binding to BDNF receptor TrkB",
     "site_year": 2023,
-    "citations": 526,
-    "citations_checked": "2026-12-03",
+    "citations": 527,
+    "citations_checked": "2026-12-06",
     "updates": [],
     "citations_at_compile": 508,
     "crossref_year": 2023
@@ -216,7 +216,7 @@
     "authors": "Shao et al.",
     "year": 2021,
     "journal": "Neuron",
-    "citations": 647,
+    "citations": 649,
     "tag": "key",
     "meta_analysis": false,
     "verification": {
@@ -236,7 +236,7 @@
     "site_year": 2021,
     "citations_at_compile": 458,
     "doi": "10.1016/j.neuron.2021.06.008",
-    "citations_checked": "2026-12-05",
+    "citations_checked": "2026-12-06",
     "updates": [],
     "crossref_year": 2021
   },
@@ -246,7 +246,7 @@
     "authors": "Shao et al.",
     "year": 2025,
     "journal": "Nature",
-    "citations": 134,
+    "citations": 136,
     "meta_analysis": false,
     "verification": {
       "status": "confirmed",
@@ -259,7 +259,7 @@
     "site_title": "Psilocybin's lasting action requires pyramidal cell types and 5-HT2A receptors",
     "site_year": 2025,
     "citations_at_compile": 69,
-    "citations_checked": "2026-12-04",
+    "citations_checked": "2026-12-06",
     "updates": [
       {
         "type": "correction",
@@ -274,7 +274,7 @@
     "authors": "Vargas et al.",
     "year": 2023,
     "journal": "Science",
-    "citations": 539,
+    "citations": 541,
     "tag": "key",
     "meta_analysis": false,
     "verification": {
@@ -292,7 +292,7 @@
     "site_title": "Psychedelics promote neuroplasticity through activation of intracellular 5-HT2A receptors",
     "site_year": 2023,
     "citations_at_compile": 402,
-    "citations_checked": "2026-12-04",
+    "citations_checked": "2026-12-06",
     "updates": [],
     "crossref_year": 2023
   },
@@ -302,7 +302,7 @@
     "authors": "Siegel et al.",
     "year": 2024,
     "journal": "Nature",
-    "citations": 318,
+    "citations": 319,
     "tag": "key",
     "meta_analysis": false,
     "verification": {
@@ -320,7 +320,7 @@
     "site_title": "Psilocybin desynchronizes the human brain",
     "site_year": 2024,
     "citations_at_compile": 213,
-    "citations_checked": "2026-12-04",
+    "citations_checked": "2026-12-06",
     "updates": [],
     "crossref_year": 2024
   },
@@ -1178,7 +1178,7 @@
     "authors": "Jannati et al.",
     "year": 2022,
     "journal": "Neuropsychopharmacology",
-    "citations": 299,
+    "citations": 300,
     "meta_analysis": false,
     "verification": {
       "status": "confirmed",
@@ -1191,7 +1191,7 @@
     "site_title": "Assessing the mechanisms of brain plasticity by transcranial magnetic stimulation",
     "site_year": 2022,
     "citations_at_compile": 233,
-    "citations_checked": "2026-12-03",
+    "citations_checked": "2026-12-06",
     "updates": [],
     "crossref_year": 2022
   },
@@ -1201,7 +1201,7 @@
     "authors": "Zrenner et al.",
     "year": 2017,
     "journal": "Brain Stimulation",
-    "citations": 517,
+    "citations": 518,
     "tag": "key",
     "meta_analysis": false,
     "verification": {
@@ -1220,7 +1220,7 @@
     "site_title": "Real-time EEG-defined excitability states determine efficacy of TMS-induced plasticity in human motor cortex",
     "site_year": 2017,
     "citations_at_compile": 411,
-    "citations_checked": "2026-12-04",
+    "citations_checked": "2026-12-06",
     "updates": [],
     "crossref_year": 2018
   },
@@ -1292,8 +1292,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 18567,
-    "citations_checked": "2026-12-05"
+    "citations": 18570,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "found",
@@ -1381,8 +1381,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 137,
-    "citations_checked": "2026-12-02"
+    "citations": 138,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "found",
@@ -1604,7 +1604,7 @@
     "authors": "Li et al.",
     "year": 2010,
     "journal": "Science",
-    "citations": 2686,
+    "citations": 2687,
     "tag": null,
     "meta_analysis": false,
     "note": "Rats: ketamine activates mTOR and adds prefrontal spine synapses; blocking mTOR blocks the effect",
@@ -1617,7 +1617,7 @@
     "site_year": 2010,
     "citations_at_compile": 2669,
     "doi": "10.1126/science.1190287",
-    "citations_checked": "2026-12-04",
+    "citations_checked": "2026-12-06",
     "updates": [],
     "crossref_year": 2010
   },
@@ -1696,7 +1696,7 @@
     "authors": "Kang et al.",
     "year": 2012,
     "journal": "Nature Medicine",
-    "citations": 777,
+    "citations": 778,
     "tag": null,
     "meta_analysis": false,
     "note": "Human postmortem dorsolateral prefrontal cortex: fewer synapses in major depression",
@@ -1709,7 +1709,7 @@
     "site_year": 2012,
     "citations_at_compile": 773,
     "doi": "10.1038/nm.2886",
-    "citations_checked": "2026-12-05",
+    "citations_checked": "2026-12-06",
     "updates": [],
     "crossref_year": 2012
   },
@@ -1834,7 +1834,7 @@
     "authors": "Wilson & Nicoll",
     "year": 2001,
     "journal": "Nature",
-    "citations": 1375,
+    "citations": 1376,
     "tag": null,
     "meta_analysis": false,
     "note": "Rat hippocampus: endocannabinoids mediate retrograde suppression of inhibition via CB1",
@@ -1847,7 +1847,7 @@
     "site_year": 2001,
     "citations_at_compile": 1371,
     "doi": "10.1038/35069076",
-    "citations_checked": "2026-12-05",
+    "citations_checked": "2026-12-06",
     "updates": [],
     "crossref_year": 2001
   },
@@ -1880,7 +1880,7 @@
     "authors": "Tanz et al.",
     "year": 2025,
     "journal": "MMWR. Morbidity and Mortality Weekly Report",
-    "citations": 53,
+    "citations": 54,
     "tag": null,
     "meta_analysis": false,
     "note": "US stimulant overdose deaths 2021 to mid-2024: 73% also involved opioids",
@@ -1893,7 +1893,7 @@
     "site_year": 2025,
     "citations_at_compile": 51,
     "doi": "10.15585/mmwr.mm7432a1",
-    "citations_checked": "2026-12-04",
+    "citations_checked": "2026-12-06",
     "updates": [],
     "crossref_year": 2025
   },
@@ -2018,7 +2018,7 @@
     "authors": "Faraone",
     "year": 2018,
     "journal": "Neuroscience &amp; Biobehavioral Reviews",
-    "citations": 615,
+    "citations": 616,
     "tag": null,
     "meta_analysis": false,
     "note": "Review: amphetamine and methylphenidate raise dopamine and noradrenaline",
@@ -2031,7 +2031,7 @@
     "site_year": 2018,
     "citations_at_compile": 611,
     "doi": "10.1016/j.neubiorev.2018.02.001",
-    "citations_checked": "2026-11-27",
+    "citations_checked": "2026-12-06",
     "updates": [],
     "crossref_year": 2018
   },
@@ -2698,8 +2698,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 1595,
-    "citations_checked": "2026-12-05"
+    "citations": 1596,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "learn",
@@ -2852,8 +2852,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 1576,
-    "citations_checked": "2026-12-05"
+    "citations": 1577,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "learn",
@@ -3000,8 +3000,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 12818,
-    "citations_checked": "2026-12-05"
+    "citations": 12827,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "learn",
@@ -3063,8 +3063,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 698,
-    "citations_checked": "2026-12-05"
+    "citations": 699,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "learn",
@@ -3105,8 +3105,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 4397,
-    "citations_checked": "2026-12-05"
+    "citations": 4398,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "learn",
@@ -3381,8 +3381,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2669,
-    "citations_checked": "2026-12-05"
+    "citations": 2670,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "learn",
@@ -3407,8 +3407,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 1194,
-    "citations_checked": "2026-12-03"
+    "citations": 1195,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "learn",
@@ -3428,8 +3428,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 923,
-    "citations_checked": "2026-12-03"
+    "citations": 924,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "learn",
@@ -3491,8 +3491,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 590,
-    "citations_checked": "2026-12-03"
+    "citations": 591,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "learn",
@@ -4037,8 +4037,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 44,
-    "citations_checked": "2026-11-26"
+    "citations": 45,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "learn",
@@ -4646,8 +4646,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 7,
-    "citations_checked": "2026-11-28"
+    "citations": 8,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "learn",
@@ -5024,8 +5024,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 802,
-    "citations_checked": "2026-12-05"
+    "citations": 803,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "learn",
@@ -5612,8 +5612,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 1717,
-    "citations_checked": "2026-12-05"
+    "citations": 1718,
+    "citations_checked": "2026-12-06"
   },
   {
     "group": "learn",
