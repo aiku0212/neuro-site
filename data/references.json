@@ -216,7 +216,7 @@
     "authors": "Shao et al.",
     "year": 2021,
     "journal": "Neuron",
-    "citations": 649,
+    "citations": 650,
     "tag": "key",
     "meta_analysis": false,
     "verification": {
@@ -236,7 +236,7 @@
     "site_year": 2021,
     "citations_at_compile": 458,
     "doi": "10.1016/j.neuron.2021.06.008",
-    "citations_checked": "2026-12-06",
+    "citations_checked": "2026-12-07",
     "updates": [],
     "crossref_year": 2021
   },
@@ -274,7 +274,7 @@
     "authors": "Vargas et al.",
     "year": 2023,
     "journal": "Science",
-    "citations": 541,
+    "citations": 542,
     "tag": "key",
     "meta_analysis": false,
     "verification": {
@@ -292,7 +292,7 @@
     "site_title": "Psychedelics promote neuroplasticity through activation of intracellular 5-HT2A receptors",
     "site_year": 2023,
     "citations_at_compile": 402,
-    "citations_checked": "2026-12-06",
+    "citations_checked": "2026-12-07",
     "updates": [],
     "crossref_year": 2023
   },
@@ -330,7 +330,7 @@
     "authors": "Schmidt et al.",
     "year": 2026,
     "journal": "eLife",
-    "citations": 4,
+    "citations": 5,
     "meta_analysis": false,
     "verification": {
       "status": "confirmed",
@@ -346,7 +346,7 @@
     "site_title": "Psilocin fosters neuroplasticity in iPSC-derived human cortical neurons",
     "site_year": 2026,
     "citations_at_compile": 9,
-    "citations_checked": "2026-11-24",
+    "citations_checked": "2026-12-07",
     "updates": [],
     "crossref_year": 2026
   },
@@ -384,7 +384,7 @@
     "authors": "Nardou et al.",
     "year": 2023,
     "journal": "Nature",
-    "citations": 366,
+    "citations": 367,
     "tag": "key",
     "meta_analysis": false,
     "verification": {
@@ -404,7 +404,7 @@
     "site_title": "Psychedelics reopen the social reward learning critical period",
     "site_year": 2023,
     "citations_at_compile": 281,
-    "citations_checked": "2026-12-05",
+    "citations_checked": "2026-12-07",
     "updates": [],
     "crossref_year": 2023
   },
@@ -414,7 +414,7 @@
     "authors": "Dölen et al.",
     "year": 2026,
     "journal": "Annual Review of Neuroscience",
-    "citations": 5,
+    "citations": 6,
     "meta_analysis": false,
     "verification": {
       "status": "confirmed",
@@ -432,7 +432,7 @@
     "site_title": "The emerging neurobiology of psychedelics: critical periods, metaplasticity, and extracellular matrix remodeling",
     "site_year": 2026,
     "citations_at_compile": 1,
-    "citations_checked": "2026-11-30",
+    "citations_checked": "2026-12-07",
     "updates": [],
     "crossref_year": 2026
   },
@@ -1292,8 +1292,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 18570,
-    "citations_checked": "2026-12-06"
+    "citations": 18573,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "found",
@@ -1360,8 +1360,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 1802,
-    "citations_checked": "2026-12-05"
+    "citations": 1803,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "found",
@@ -1926,7 +1926,7 @@
     "authors": "Di Forti et al.",
     "year": 2019,
     "journal": "The Lancet Psychiatry",
-    "citations": 806,
+    "citations": 808,
     "tag": null,
     "meta_analysis": false,
     "note": "Multi-country case-control: daily high-potency cannabis and psychotic disorder (association)",
@@ -1939,7 +1939,7 @@
     "site_year": 2019,
     "citations_at_compile": 798,
     "doi": "10.1016/S2215-0366(19)30048-3",
-    "citations_checked": "2026-11-29",
+    "citations_checked": "2026-12-07",
     "updates": [],
     "crossref_year": 2019
   },
@@ -2064,7 +2064,7 @@
     "authors": "Baldo & Rose",
     "year": 2022,
     "journal": "Archives of Toxicology",
-    "citations": 76,
+    "citations": 77,
     "tag": null,
     "meta_analysis": false,
     "note": "Review: opioid-induced respiratory depression and overdose death",
@@ -2077,7 +2077,7 @@
     "site_year": 2022,
     "citations_at_compile": 76,
     "doi": "10.1007/s00204-022-03300-7",
-    "citations_checked": "2026-11-19",
+    "citations_checked": "2026-12-07",
     "updates": [],
     "crossref_year": 2022
   },
@@ -2250,7 +2250,7 @@
     "authors": "Matsuzaki et al.",
     "year": 2004,
     "journal": "Nature",
-    "citations": 2270,
+    "citations": 2271,
     "tag": null,
     "meta_analysis": false,
     "note": "Rat hippocampal slice cultures: stimulating single spines enlarges them, persistently in small spines, with stronger AMPA currents",
@@ -2263,7 +2263,7 @@
     "site_year": 2004,
     "citations_at_compile": 2259,
     "doi": "10.1038/nature02617",
-    "citations_checked": "2026-12-05",
+    "citations_checked": "2026-12-07",
     "updates": [],
     "crossref_year": 2004
   },
@@ -2720,8 +2720,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 401,
-    "citations_checked": "2026-11-30"
+    "citations": 402,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "learn",
@@ -2895,8 +2895,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2422,
-    "citations_checked": "2026-12-05"
+    "citations": 2423,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "learn",
@@ -2916,8 +2916,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2290,
-    "citations_checked": "2026-12-05"
+    "citations": 2291,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "learn",
@@ -3000,8 +3000,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 12827,
-    "citations_checked": "2026-12-06"
+    "citations": 12828,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "learn",
@@ -3021,8 +3021,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 4472,
-    "citations_checked": "2026-12-05"
+    "citations": 4474,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "learn",
@@ -3105,8 +3105,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 4398,
-    "citations_checked": "2026-12-06"
+    "citations": 4401,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "learn",
@@ -4247,8 +4247,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 11,
-    "citations_checked": "2026-11-30"
+    "citations": 12,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "learn",
@@ -4940,8 +4940,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 2137,
-    "citations_checked": "2026-12-04"
+    "citations": 2138,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "learn",
@@ -5024,8 +5024,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 803,
-    "citations_checked": "2026-12-06"
+    "citations": 805,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "learn",
@@ -5045,8 +5045,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 602,
-    "citations_checked": "2026-11-28"
+    "citations": 603,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "learn",
@@ -5087,8 +5087,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 634,
-    "citations_checked": "2026-12-05"
+    "citations": 635,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "learn",
@@ -5255,8 +5255,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 954,
-    "citations_checked": "2026-11-28"
+    "citations": 955,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "learn",
@@ -5381,8 +5381,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 919,
-    "citations_checked": "2026-11-30"
+    "citations": 920,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "learn",
@@ -5780,8 +5780,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 290,
-    "citations_checked": "2026-11-30"
+    "citations": 291,
+    "citations_checked": "2026-12-07"
   },
   {
     "group": "learn",
@@ -6520,7 +6520,7 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 1615,
-    "citations_checked": "2026-12-05"
+    "citations": 1616,
+    "citations_checked": "2026-12-07"
   }
 ]

@@ -1,4 +1,4 @@
-Last run: 2026-12-06
+Last run: 2026-12-07
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (29)
+## New papers to review (32)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -158,4 +158,19 @@ Cerasuolo et al., Molecular neurobiology, 2026 · group `psy` · https://doi.org
 Muscat et al., Frontiers in psychiatry, 2026 · group `psy` · https://doi.org/10.3389/fpsyt.2026.1966279
 - [ ] Approve <!-- review:43141296:approve -->
 - [ ] Dismiss <!-- review:43141296:dismiss -->
+
+**Hyaluronan Depletion Remodels Extracellular Matrix and Glial-Neurovascular Organization in the Adult Rat Cortex.**  
+Basheer et al., Glia, 2027 · group `cp` · https://doi.org/10.1002/glia.70260
+- [ ] Approve <!-- review:43145994:approve -->
+- [ ] Dismiss <!-- review:43145994:dismiss -->
+
+**Does Brain-Derived Neurotrophic Factor Mediate the Effect of Exercise on Cognitive Function in Non-Clinical Populations? A Systematic Review and Meta-Analysis.**  
+Guo et al., International journal of psychology : Journal international de psychologie, 2027 · group `int` · https://doi.org/10.1002/ijop.70289
+- [ ] Approve <!-- review:43145652:approve -->
+- [ ] Dismiss <!-- review:43145652:dismiss -->
+
+**TMS-EEG Signatures of Obsessive-Compulsive Disorder: Altered Cortical Reactivity Following SMA Stimulation.**  
+Sun et al., CNS neuroscience & therapeutics, 2026 · group `gen` · https://doi.org/10.1002/cns.71312
+- [ ] Approve <!-- review:43145604:approve -->
+- [ ] Dismiss <!-- review:43145604:dismiss -->
 

@@ -318,6 +318,36 @@
       "year": 2026,
       "queued": "2026-12-06",
       "announced": "2026-12-06"
+    },
+    {
+      "pmid": "43145994",
+      "doi": "10.1002/glia.70260",
+      "group": "cp",
+      "title": "Hyaluronan Depletion Remodels Extracellular Matrix and Glial-Neurovascular Organization in the Adult Rat Cortex.",
+      "authors": "Basheer et al.",
+      "journal": "Glia",
+      "year": 2027,
+      "queued": "2026-12-07"
+    },
+    {
+      "pmid": "43145652",
+      "doi": "10.1002/ijop.70289",
+      "group": "int",
+      "title": "Does Brain-Derived Neurotrophic Factor Mediate the Effect of Exercise on Cognitive Function in Non-Clinical Populations? A Systematic Review and Meta-Analysis.",
+      "authors": "Guo et al.",
+      "journal": "International journal of psychology : Journal international de psychologie",
+      "year": 2027,
+      "queued": "2026-12-07"
+    },
+    {
+      "pmid": "43145604",
+      "doi": "10.1002/cns.71312",
+      "group": "gen",
+      "title": "TMS-EEG Signatures of Obsessive-Compulsive Disorder: Altered Cortical Reactivity Following SMA Stimulation.",
+      "authors": "Sun et al.",
+      "journal": "CNS neuroscience & therapeutics",
+      "year": 2026,
+      "queued": "2026-12-07"
     }
   ],
   "seen": [
@@ -365,6 +395,9 @@
     "43143166",
     "43142747",
     "43142398",
-    "43141296"
+    "43141296",
+    "43145994",
+    "43145652",
+    "43145604"
   ]
 }
