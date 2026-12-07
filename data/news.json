@@ -1,79 +1,133 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "sources": [
     {
       "id": "nat-rev-neurosci",
       "name": "Nature Reviews Neuroscience",
       "kind": "Review article",
-      "last_ok": "2026-11-30",
+      "last_ok": "2026-12-07",
       "status": "ok"
     },
     {
       "id": "annu-rev-neurosci",
       "name": "Annual Review of Neuroscience",
       "kind": "Review article",
-      "last_ok": "2026-11-30",
+      "last_ok": "2026-12-07",
       "status": "ok"
     },
     {
       "id": "trends-neurosci",
       "name": "Trends in Neurosciences",
       "kind": "Review article",
-      "last_ok": "2026-11-30",
+      "last_ok": "2026-12-07",
       "status": "ok"
     },
     {
       "id": "neuron",
       "name": "Neuron",
       "kind": "Review article",
-      "last_ok": "2026-11-30",
+      "last_ok": "2026-12-07",
       "status": "ok"
     },
     {
       "id": "curr-opin-neurobiol",
       "name": "Current Opinion in Neurobiology",
       "kind": "Review article",
-      "last_ok": "2026-11-30",
+      "last_ok": "2026-12-07",
       "status": "ok"
     },
     {
       "id": "elife",
       "name": "eLife",
       "kind": "Research paper (eLife reviewed preprint)",
-      "last_ok": "2026-11-30",
+      "last_ok": "2026-12-07",
       "status": "ok"
     },
     {
       "id": "mit-news",
       "name": "MIT News",
       "kind": "University news office",
-      "last_ok": "2026-11-30",
+      "last_ok": "2026-12-07",
       "status": "ok"
     }
   ],
   "items": [
     {
       "source": "mit-news",
+      "title": "Timely, far-reaching theta waves help organize cognition, study shows",
+      "url": "https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207",
+      "date": "2026-12-07"
+    },
+    {
+      "source": "elife",
+      "title": "Neural mechanisms of willed attention control",
+      "url": "https://elifesciences.org/articles/110199",
+      "date": "2026-12-07"
+    },
+    {
+      "source": "elife",
+      "title": "Automated behavioral profiling reveals baseline phenotypes in marmosets",
+      "url": "https://elifesciences.org/articles/103586",
+      "date": "2026-12-07"
+    },
+    {
+      "source": "curr-opin-neurobiol",
+      "title": "Non-sensory coding in somatosensory cortex",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142752/",
+      "date": "2026-12-05"
+    },
+    {
+      "source": "neuron",
+      "title": "Neurobiology of host defense: How the nervous system detects and responds to peripheral infection",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139037/",
+      "date": "2026-12-04"
+    },
+    {
+      "source": "elife",
+      "title": "Multi-nodal regulation of olfactory dishabituation in Drosophila",
+      "url": "https://elifesciences.org/articles/106322",
+      "date": "2026-12-04"
+    },
+    {
+      "source": "elife",
+      "title": "Auditory cortical feedback signals are modulated during songbird courtship",
+      "url": "https://elifesciences.org/articles/91769",
+      "date": "2026-12-03"
+    },
+    {
+      "source": "elife",
+      "title": "The time course of neural activity predictive of self-initiated movement",
+      "url": "https://elifesciences.org/articles/109913",
+      "date": "2026-12-02"
+    },
+    {
+      "source": "neuron",
+      "title": "Ring, resonance, and renormalization: A selectionist perspective on sleep function",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126130/",
+      "date": "2026-12-02"
+    },
+    {
+      "source": "elife",
+      "title": "Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans",
+      "url": "https://elifesciences.org/articles/108043",
+      "date": "2026-12-02"
+    },
+    {
+      "source": "elife",
+      "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
+      "url": "https://elifesciences.org/articles/108798",
+      "date": "2026-12-02"
+    },
+    {
+      "source": "mit-news",
+      "title": "An unexpected player in the response to low oxygen",
+      "url": "https://news.mit.edu/2026/unexpected-player-response-to-low-oxygen-1201",
+      "date": "2026-12-01"
+    },
+    {
+      "source": "mit-news",
       "title": "Sound intuition",
       "url": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130",
-      "date": "2026-11-30"
-    },
-    {
-      "source": "elife",
-      "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
-      "url": "https://elifesciences.org/articles/111731",
-      "date": "2026-11-30"
-    },
-    {
-      "source": "elife",
-      "title": "Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits",
-      "url": "https://elifesciences.org/articles/111303",
-      "date": "2026-11-30"
-    },
-    {
-      "source": "elife",
-      "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
-      "url": "https://elifesciences.org/articles/107993",
       "date": "2026-11-30"
     },
     {
@@ -237,60 +291,6 @@
       "title": "Altered ER-mitochondria contact sites in neurons: Mechanisms and functional implications",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43025014/",
       "date": "2026-11-13"
-    },
-    {
-      "source": "elife",
-      "title": "Synthetic torpor in the rat protects the heart from ischaemia-reperfusion injury",
-      "url": "https://elifesciences.org/articles/110559",
-      "date": "2026-11-12"
-    },
-    {
-      "source": "curr-opin-neurobiol",
-      "title": "Mitochondria on the move: Mitochondrial release and transfer in nervous system health and disease",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43019692/",
-      "date": "2026-11-12"
-    },
-    {
-      "source": "elife",
-      "title": "Learning-associated flexibility of cortical taste coding is impaired in Shank3 knockout mice",
-      "url": "https://elifesciences.org/articles/108988",
-      "date": "2026-11-12"
-    },
-    {
-      "source": "neuron",
-      "title": "Unbundling the ethical and social issues in human neural organoid research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43014281/",
-      "date": "2026-11-11"
-    },
-    {
-      "source": "neuron",
-      "title": "Neural organoid models of human brain evolution",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43014285/",
-      "date": "2026-11-11"
-    },
-    {
-      "source": "neuron",
-      "title": "Cognitive evaluation of brain organoids and assembloids",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43014282/",
-      "date": "2026-11-11"
-    },
-    {
-      "source": "elife",
-      "title": "Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval",
-      "url": "https://elifesciences.org/articles/108972",
-      "date": "2026-11-11"
-    },
-    {
-      "source": "neuron",
-      "title": "Brain organoids: Experimental access to human-specific brain development",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43014284/",
-      "date": "2026-11-11"
-    },
-    {
-      "source": "neuron",
-      "title": "Advancing brain organoids from disease phenotypes to mechanisms and translation across developmental, infectious, and neurodegenerative diseases",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43014286/",
-      "date": "2026-11-11"
     }
   ]
 }
