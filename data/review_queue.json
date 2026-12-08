@@ -351,6 +351,16 @@
       "year": 2026,
       "queued": "2026-12-07",
       "announced": "2026-12-07"
+    },
+    {
+      "pmid": "43149613",
+      "doi": "10.1038/s42003-026-10810-y",
+      "group": "cp",
+      "title": "Social separation stress accelerates vocal motor circuit maturation and impairs song learning in zebra finches (Taeniopygia guttata).",
+      "authors": "Pedro et al.",
+      "journal": "Communications biology",
+      "year": 2026,
+      "queued": "2026-12-08"
     }
   ],
   "seen": [
@@ -401,6 +411,7 @@
     "43141296",
     "43145994",
     "43145652",
-    "43145604"
+    "43145604",
+    "43149613"
   ]
 }

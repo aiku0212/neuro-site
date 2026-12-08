@@ -1,4 +1,4 @@
-Last run: 2026-12-07
+Last run: 2026-12-08
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (32)
+## New papers to review (33)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -173,4 +173,9 @@ Guo et al., International journal of psychology : Journal international de psych
 Sun et al., CNS neuroscience & therapeutics, 2026 · group `gen` · https://doi.org/10.1002/cns.71312
 - [ ] Approve <!-- review:43145604:approve -->
 - [ ] Dismiss <!-- review:43145604:dismiss -->
+
+**Social separation stress accelerates vocal motor circuit maturation and impairs song learning in zebra finches (Taeniopygia guttata).**  
+Pedro et al., Communications biology, 2026 · group `cp` · https://doi.org/10.1038/s42003-026-10810-y
+- [ ] Approve <!-- review:43149613:approve -->
+- [ ] Dismiss <!-- review:43149613:dismiss -->
 
