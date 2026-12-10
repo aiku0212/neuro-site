@@ -1,4 +1,4 @@
-Last run: 2026-12-08
+Last run: 2026-12-10
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (33)
+## New papers to review (35)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -178,4 +178,14 @@ Sun et al., CNS neuroscience & therapeutics, 2026 · group `gen` · https://doi.
 Pedro et al., Communications biology, 2026 · group `cp` · https://doi.org/10.1038/s42003-026-10810-y
 - [ ] Approve <!-- review:43149613:approve -->
 - [ ] Dismiss <!-- review:43149613:dismiss -->
+
+**Adolescent alcohol consumption in male and female rats increases vulnerability to adult stress-related drinking and potentiates neural activity within fear and reward networks following stress.**  
+Seth et al., Frontiers in behavioral neuroscience, 2026 · group `cp` · https://doi.org/10.3389/fnbeh.2026.1996089
+- [ ] Approve <!-- review:43156651:approve -->
+- [ ] Dismiss <!-- review:43156651:dismiss -->
+
+**Perineuronal net alterations in psychiatric disorders and in response to psychotropic medication.**  
+Rieder et al., Neuroscience and biobehavioral reviews, 2026 · group `cp` · https://doi.org/10.1016/j.neubiorev.2026.107141
+- [ ] Approve <!-- review:43154361:approve -->
+- [ ] Dismiss <!-- review:43154361:dismiss -->
 

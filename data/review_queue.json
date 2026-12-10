@@ -362,6 +362,26 @@
       "year": 2026,
       "queued": "2026-12-08",
       "announced": "2026-12-08"
+    },
+    {
+      "pmid": "43156651",
+      "doi": "10.3389/fnbeh.2026.1996089",
+      "group": "cp",
+      "title": "Adolescent alcohol consumption in male and female rats increases vulnerability to adult stress-related drinking and potentiates neural activity within fear and reward networks following stress.",
+      "authors": "Seth et al.",
+      "journal": "Frontiers in behavioral neuroscience",
+      "year": 2026,
+      "queued": "2026-12-10"
+    },
+    {
+      "pmid": "43154361",
+      "doi": "10.1016/j.neubiorev.2026.107141",
+      "group": "cp",
+      "title": "Perineuronal net alterations in psychiatric disorders and in response to psychotropic medication.",
+      "authors": "Rieder et al.",
+      "journal": "Neuroscience and biobehavioral reviews",
+      "year": 2026,
+      "queued": "2026-12-10"
     }
   ],
   "seen": [
@@ -413,6 +433,8 @@
     "43145994",
     "43145652",
     "43145604",
-    "43149613"
+    "43149613",
+    "43156651",
+    "43154361"
   ]
 }
