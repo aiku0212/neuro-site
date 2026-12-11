@@ -384,6 +384,16 @@
       "year": 2026,
       "queued": "2026-12-10",
       "announced": "2026-12-10"
+    },
+    {
+      "pmid": "43162774",
+      "doi": "10.3389/fnsyn.2026.1981015",
+      "group": "cp",
+      "title": "An examination of cerebellar perineuronal nets in major depression and child abuse.",
+      "authors": "Mpai et al.",
+      "journal": "Frontiers in synaptic neuroscience",
+      "year": 2026,
+      "queued": "2026-12-11"
     }
   ],
   "seen": [
@@ -437,6 +447,7 @@
     "43145604",
     "43149613",
     "43156651",
-    "43154361"
+    "43154361",
+    "43162774"
   ]
 }

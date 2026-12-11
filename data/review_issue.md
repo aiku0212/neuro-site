@@ -1,4 +1,4 @@
-Last run: 2026-12-10
+Last run: 2026-12-11
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (35)
+## New papers to review (36)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -188,4 +188,9 @@ Seth et al., Frontiers in behavioral neuroscience, 2026 · group `cp` · https:/
 Rieder et al., Neuroscience and biobehavioral reviews, 2026 · group `cp` · https://doi.org/10.1016/j.neubiorev.2026.107141
 - [ ] Approve <!-- review:43154361:approve -->
 - [ ] Dismiss <!-- review:43154361:dismiss -->
+
+**An examination of cerebellar perineuronal nets in major depression and child abuse.**  
+Mpai et al., Frontiers in synaptic neuroscience, 2026 · group `cp` · https://doi.org/10.3389/fnsyn.2026.1981015
+- [ ] Approve <!-- review:43162774:approve -->
+- [ ] Dismiss <!-- review:43162774:dismiss -->
 
