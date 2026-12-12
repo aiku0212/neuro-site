@@ -1,4 +1,4 @@
-Last run: 2026-12-11
+Last run: 2026-12-12
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (36)
+## New papers to review (37)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -193,4 +193,9 @@ Rieder et al., Neuroscience and biobehavioral reviews, 2026 · group `cp` · htt
 Mpai et al., Frontiers in synaptic neuroscience, 2026 · group `cp` · https://doi.org/10.3389/fnsyn.2026.1981015
 - [ ] Approve <!-- review:43162774:approve -->
 - [ ] Dismiss <!-- review:43162774:dismiss -->
+
+**Psilocybin as a treatment for repetitive mild head injury: evidence from neuroradiology and molecular biology.**  
+Brengel et al., Communications biology, 2026 · group `psy` · https://doi.org/10.1038/s42003-026-10804-w
+- [ ] Approve <!-- review:43167329:approve -->
+- [ ] Dismiss <!-- review:43167329:dismiss -->
 

@@ -395,6 +395,16 @@
       "year": 2026,
       "queued": "2026-12-11",
       "announced": "2026-12-11"
+    },
+    {
+      "pmid": "43167329",
+      "doi": "10.1038/s42003-026-10804-w",
+      "group": "psy",
+      "title": "Psilocybin as a treatment for repetitive mild head injury: evidence from neuroradiology and molecular biology.",
+      "authors": "Brengel et al.",
+      "journal": "Communications biology",
+      "year": 2026,
+      "queued": "2026-12-12"
     }
   ],
   "seen": [
@@ -449,6 +459,7 @@
     "43149613",
     "43156651",
     "43154361",
-    "43162774"
+    "43162774",
+    "43167329"
   ]
 }
