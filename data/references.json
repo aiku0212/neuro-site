@@ -45,8 +45,8 @@
     "pmid": "37280397",
     "site_title": "Psychedelics promote plasticity by directly binding to BDNF receptor TrkB",
     "site_year": 2023,
-    "citations": 530,
-    "citations_checked": "2026-12-12",
+    "citations": 531,
+    "citations_checked": "2026-12-13",
     "updates": [],
     "citations_at_compile": 508,
     "crossref_year": 2023
@@ -274,7 +274,7 @@
     "authors": "Vargas et al.",
     "year": 2023,
     "journal": "Science",
-    "citations": 543,
+    "citations": 545,
     "tag": "key",
     "meta_analysis": false,
     "verification": {
@@ -292,7 +292,7 @@
     "site_title": "Psychedelics promote neuroplasticity through activation of intracellular 5-HT2A receptors",
     "site_year": 2023,
     "citations_at_compile": 402,
-    "citations_checked": "2026-12-10",
+    "citations_checked": "2026-12-13",
     "updates": [],
     "crossref_year": 2023
   },
@@ -302,7 +302,7 @@
     "authors": "Siegel et al.",
     "year": 2024,
     "journal": "Nature",
-    "citations": 320,
+    "citations": 321,
     "tag": "key",
     "meta_analysis": false,
     "verification": {
@@ -320,7 +320,7 @@
     "site_title": "Psilocybin desynchronizes the human brain",
     "site_year": 2024,
     "citations_at_compile": 213,
-    "citations_checked": "2026-12-08",
+    "citations_checked": "2026-12-13",
     "updates": [],
     "crossref_year": 2024
   },
@@ -1292,8 +1292,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 18579,
-    "citations_checked": "2026-12-11"
+    "citations": 18584,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "found",
@@ -1390,7 +1390,7 @@
     "authors": "Howard & Kahana",
     "year": 2002,
     "journal": "Journal of Mathematical Psychology",
-    "citations": 914,
+    "citations": 915,
     "tag": null,
     "meta_analysis": false,
     "note": "Temporal context model: context changes as earlier contexts are retrieved, which can explain recency and contiguity effects in free recall",
@@ -1403,7 +1403,7 @@
     "site_year": 2002,
     "citations_at_compile": 908,
     "doi": "10.1006/jmps.2001.1388",
-    "citations_checked": "2026-12-12",
+    "citations_checked": "2026-12-13",
     "updates": [],
     "crossref_year": 2002
   },
@@ -1834,7 +1834,7 @@
     "authors": "Wilson & Nicoll",
     "year": 2001,
     "journal": "Nature",
-    "citations": 1376,
+    "citations": 1377,
     "tag": null,
     "meta_analysis": false,
     "note": "Rat hippocampus: endocannabinoids mediate retrograde suppression of inhibition via CB1",
@@ -1847,7 +1847,7 @@
     "site_year": 2001,
     "citations_at_compile": 1371,
     "doi": "10.1038/35069076",
-    "citations_checked": "2026-12-06",
+    "citations_checked": "2026-12-13",
     "updates": [],
     "crossref_year": 2001
   },
@@ -1926,7 +1926,7 @@
     "authors": "Di Forti et al.",
     "year": 2019,
     "journal": "The Lancet Psychiatry",
-    "citations": 810,
+    "citations": 812,
     "tag": null,
     "meta_analysis": false,
     "note": "Multi-country case-control: daily high-potency cannabis and psychotic disorder (association)",
@@ -1939,7 +1939,7 @@
     "site_year": 2019,
     "citations_at_compile": 798,
     "doi": "10.1016/S2215-0366(19)30048-3",
-    "citations_checked": "2026-12-10",
+    "citations_checked": "2026-12-13",
     "updates": [],
     "crossref_year": 2019
   },
@@ -2064,7 +2064,7 @@
     "authors": "Baldo & Rose",
     "year": 2022,
     "journal": "Archives of Toxicology",
-    "citations": 77,
+    "citations": 78,
     "tag": null,
     "meta_analysis": false,
     "note": "Review: opioid-induced respiratory depression and overdose death",
@@ -2077,7 +2077,7 @@
     "site_year": 2022,
     "citations_at_compile": 76,
     "doi": "10.1007/s00204-022-03300-7",
-    "citations_checked": "2026-12-07",
+    "citations_checked": "2026-12-13",
     "updates": [],
     "crossref_year": 2022
   },
@@ -2156,7 +2156,7 @@
     "authors": "Azevedo et al.",
     "year": 2009,
     "journal": "Journal of Comparative Neurology",
-    "citations": 2058,
+    "citations": 2059,
     "tag": null,
     "meta_analysis": false,
     "note": "Adult male human brains: about 86 billion neurons, 19% of them in the cerebral cortex",
@@ -2170,7 +2170,7 @@
     "citations_at_compile": 2051,
     "doi": "10.1002/cne.21974",
     "pmid": "19226510",
-    "citations_checked": "2026-12-12",
+    "citations_checked": "2026-12-13",
     "updates": [],
     "crossref_year": 2009
   },
@@ -2698,8 +2698,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 1599,
-    "citations_checked": "2026-12-12"
+    "citations": 1600,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -2852,8 +2852,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 1579,
-    "citations_checked": "2026-12-10"
+    "citations": 1580,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -2916,8 +2916,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2296,
-    "citations_checked": "2026-12-12"
+    "citations": 2297,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -3000,8 +3000,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 12857,
-    "citations_checked": "2026-12-12"
+    "citations": 12858,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -3042,8 +3042,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 1011,
-    "citations_checked": "2026-12-12"
+    "citations": 1012,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -3084,8 +3084,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 3246,
-    "citations_checked": "2026-12-10"
+    "citations": 3248,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -3105,8 +3105,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 4405,
-    "citations_checked": "2026-12-12"
+    "citations": 4406,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -3360,8 +3360,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 51,
-    "citations_checked": "2026-11-24"
+    "citations": 52,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -3407,8 +3407,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 1196,
-    "citations_checked": "2026-12-12"
+    "citations": 1197,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -3428,8 +3428,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 925,
-    "citations_checked": "2026-12-08"
+    "citations": 926,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -3449,8 +3449,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 1553,
-    "citations_checked": "2026-12-11"
+    "citations": 1554,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -3470,8 +3470,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 715,
-    "citations_checked": "2026-12-03"
+    "citations": 716,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -3491,8 +3491,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 591,
-    "citations_checked": "2026-12-06"
+    "citations": 592,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -4142,8 +4142,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 278,
-    "citations_checked": "2026-12-08"
+    "citations": 279,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -4352,8 +4352,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 269,
-    "citations_checked": "2026-12-05"
+    "citations": 270,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -4604,8 +4604,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 494,
-    "citations_checked": "2026-12-04"
+    "citations": 495,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -4940,8 +4940,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 2139,
-    "citations_checked": "2026-12-10"
+    "citations": 2140,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -5192,8 +5192,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 1990,
-    "citations_checked": "2026-12-12"
+    "citations": 1991,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -5276,8 +5276,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 2673,
-    "citations_checked": "2026-12-12"
+    "citations": 2674,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -5381,8 +5381,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 921,
-    "citations_checked": "2026-12-11"
+    "citations": 922,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -5591,8 +5591,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 415,
-    "citations_checked": "2026-12-02"
+    "citations": 416,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -5633,8 +5633,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 397,
-    "citations_checked": "2026-12-02"
+    "citations": 398,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -6011,8 +6011,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 1225,
-    "citations_checked": "2026-12-04"
+    "citations": 1226,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -6221,8 +6221,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 359,
-    "citations_checked": "2026-12-12"
+    "citations": 361,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
@@ -6499,8 +6499,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 1052,
-    "citations_checked": "2026-12-12"
+    "citations": 1054,
+    "citations_checked": "2026-12-13"
   },
   {
     "group": "learn",
