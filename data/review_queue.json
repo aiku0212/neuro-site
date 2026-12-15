@@ -406,6 +406,26 @@
       "year": 2026,
       "queued": "2026-12-12",
       "announced": "2026-12-12"
+    },
+    {
+      "pmid": "43187350",
+      "doi": "10.1016/j.clinph.2026.2112476",
+      "group": "cp",
+      "title": "The effects of cardiovascular exercise on corticospinal excitability in people with subacute stroke.",
+      "authors": "De Las Heras et al.",
+      "journal": "Clinical neurophysiology : official journal of the International Federation of Clinical Neurophysiology",
+      "year": 2026,
+      "queued": "2026-12-15"
+    },
+    {
+      "pmid": "43183020",
+      "doi": "10.7554/elife.108826",
+      "group": "bird",
+      "title": "Progressive postnatal hearing development limits early parent-offspring vocal communication in the zebra finch.",
+      "authors": "Anttonen et al.",
+      "journal": "eLife",
+      "year": 2026,
+      "queued": "2026-12-15"
     }
   ],
   "seen": [
@@ -461,6 +481,8 @@
     "43156651",
     "43154361",
     "43162774",
-    "43167329"
+    "43167329",
+    "43187350",
+    "43183020"
   ]
 }

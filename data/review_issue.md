@@ -1,4 +1,4 @@
-Last run: 2026-12-14
+Last run: 2026-12-15
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (37)
+## New papers to review (39)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -198,4 +198,14 @@ Mpai et al., Frontiers in synaptic neuroscience, 2026 · group `cp` · https://d
 Brengel et al., Communications biology, 2026 · group `psy` · https://doi.org/10.1038/s42003-026-10804-w
 - [ ] Approve <!-- review:43167329:approve -->
 - [ ] Dismiss <!-- review:43167329:dismiss -->
+
+**The effects of cardiovascular exercise on corticospinal excitability in people with subacute stroke.**  
+De Las Heras et al., Clinical neurophysiology : official journal of the International Federation of Clinical Neurophysiology, 2026 · group `cp` · https://doi.org/10.1016/j.clinph.2026.2112476
+- [ ] Approve <!-- review:43187350:approve -->
+- [ ] Dismiss <!-- review:43187350:dismiss -->
+
+**Progressive postnatal hearing development limits early parent-offspring vocal communication in the zebra finch.**  
+Anttonen et al., eLife, 2026 · group `bird` · https://doi.org/10.7554/elife.108826
+- [ ] Approve <!-- review:43183020:approve -->
+- [ ] Dismiss <!-- review:43183020:dismiss -->
 
