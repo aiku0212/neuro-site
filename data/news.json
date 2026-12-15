@@ -1,57 +1,135 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "sources": [
     {
       "id": "nat-rev-neurosci",
       "name": "Nature Reviews Neuroscience",
       "kind": "Review article",
-      "last_ok": "2026-12-07",
+      "last_ok": "2026-12-15",
       "status": "ok"
     },
     {
       "id": "annu-rev-neurosci",
       "name": "Annual Review of Neuroscience",
       "kind": "Review article",
-      "last_ok": "2026-12-07",
+      "last_ok": "2026-12-15",
       "status": "ok"
     },
     {
       "id": "trends-neurosci",
       "name": "Trends in Neurosciences",
       "kind": "Review article",
-      "last_ok": "2026-12-07",
+      "last_ok": "2026-12-15",
       "status": "ok"
     },
     {
       "id": "neuron",
       "name": "Neuron",
       "kind": "Review article",
-      "last_ok": "2026-12-07",
+      "last_ok": "2026-12-15",
       "status": "ok"
     },
     {
       "id": "curr-opin-neurobiol",
       "name": "Current Opinion in Neurobiology",
       "kind": "Review article",
-      "last_ok": "2026-12-07",
+      "last_ok": "2026-12-15",
       "status": "ok"
     },
     {
       "id": "elife",
       "name": "eLife",
       "kind": "Research paper (eLife reviewed preprint)",
-      "last_ok": "2026-12-07",
+      "last_ok": "2026-12-15",
       "status": "ok"
     },
     {
       "id": "mit-news",
       "name": "MIT News",
       "kind": "University news office",
-      "last_ok": "2026-12-07",
+      "last_ok": "2026-12-15",
       "status": "ok"
     }
   ],
   "items": [
+    {
+      "source": "curr-opin-neurobiol",
+      "title": "Therapeutics for the fragile X syndrome: From setbacks to progress in precision medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186382/",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "elife",
+      "title": "Progressive postnatal hearing development limits early parent-offspring vocal communication in the zebra finch",
+      "url": "https://elifesciences.org/articles/108826",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "trends-neurosci",
+      "title": "Decoding the vagal grammar of brain function and dysfunction",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187292/",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "neuron",
+      "title": "When immunity meets the brain: The neural control of sickness",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166481/",
+      "date": "2026-12-10"
+    },
+    {
+      "source": "elife",
+      "title": "Neurotrophin-3 produced by motor neurons non-cell autonomously regulates the development of pre-motor interneurons in the mouse developing spinal cord",
+      "url": "https://elifesciences.org/articles/110788",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "neuron",
+      "title": "Inside-out intelligence: Nested brain computation and the next generation of AI",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160183/",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "neuron",
+      "title": "Digital brains in the AI era",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160180/",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "trends-neurosci",
+      "title": "Comparative chemosensation in flies",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161136/",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "mit-news",
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "elife",
+      "title": "A quantitative portrait of habituation in Stentor coeruleus",
+      "url": "https://elifesciences.org/articles/112314",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "elife",
+      "title": "Working memory guides perceptual decisions through fast capture and slow drift",
+      "url": "https://elifesciences.org/articles/110055",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "trends-neurosci",
+      "title": "When axonal stress fails to resolve: a distal-to-proximal model of ALS",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154922/",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "nat-rev-neurosci",
+      "title": "Body-brain communication across the microbiota-gut-brain axis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155119/",
+      "date": "2026-12-08"
+    },
     {
       "source": "mit-news",
       "title": "Timely, far-reaching theta waves help organize cognition, study shows",
@@ -59,9 +137,27 @@
       "date": "2026-12-07"
     },
     {
+      "source": "trends-neurosci",
+      "title": "Sensory cortex participation in human motor learning and memory",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149383/",
+      "date": "2026-12-07"
+    },
+    {
+      "source": "trends-neurosci",
+      "title": "Perceptual regulation of food intake and dietary preference formation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149384/",
+      "date": "2026-12-07"
+    },
+    {
       "source": "elife",
       "title": "Neural mechanisms of willed attention control",
       "url": "https://elifesciences.org/articles/110199",
+      "date": "2026-12-07"
+    },
+    {
+      "source": "curr-opin-neurobiol",
+      "title": "Flattening the somatosensory hierarchy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148405/",
       "date": "2026-12-07"
     },
     {
@@ -195,102 +291,6 @@
       "title": "ATP8B1–TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
       "url": "https://elifesciences.org/articles/110466",
       "date": "2026-11-23"
-    },
-    {
-      "source": "elife",
-      "title": "A step towards modelling amyotrophic lateral sclerosis in primates",
-      "url": "https://elifesciences.org/articles/113568",
-      "date": "2026-11-23"
-    },
-    {
-      "source": "elife",
-      "title": "Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory",
-      "url": "https://elifesciences.org/articles/111304",
-      "date": "2026-11-20"
-    },
-    {
-      "source": "elife",
-      "title": "Cognitive control networks in human and macaque",
-      "url": "https://elifesciences.org/articles/111502",
-      "date": "2026-11-20"
-    },
-    {
-      "source": "elife",
-      "title": "Blood-derived dietary protein promotes sleep in the mosquito Aedes aegypti",
-      "url": "https://elifesciences.org/articles/110245",
-      "date": "2026-11-20"
-    },
-    {
-      "source": "trends-neurosci",
-      "title": "The dark and light sides of dynorphin and enkephalin: from reward to aversion",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43057930/",
-      "date": "2026-11-19"
-    },
-    {
-      "source": "mit-news",
-      "title": "Scientists create the first whole-body single-cell atlas of an adult vertebrate",
-      "url": "https://news.mit.edu/2026/first-whole-body-single-cell-atlas-adult-vertebrate-1119",
-      "date": "2026-11-19"
-    },
-    {
-      "source": "elife",
-      "title": "Decreased astrocytic CCL5 by Mir324 ameliorates ischemic stroke injury via the CCR5/ERK/CREB pathway",
-      "url": "https://elifesciences.org/articles/101719",
-      "date": "2026-11-19"
-    },
-    {
-      "source": "nat-rev-neurosci",
-      "title": "Brain extracellular matrix remodelling in health and neuropsychiatric disorders",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43058254/",
-      "date": "2026-11-19"
-    },
-    {
-      "source": "elife",
-      "title": "Rhodopsin 7 is an ancestral non-canonical photoreceptor that shapes light-responsive behavior",
-      "url": "https://elifesciences.org/articles/109811",
-      "date": "2026-11-18"
-    },
-    {
-      "source": "curr-opin-neurobiol",
-      "title": "Astrocytes regulate synapse development and plasticity across the lifespan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43050792/",
-      "date": "2026-11-18"
-    },
-    {
-      "source": "mit-news",
-      "title": "Putting a spotlight on AI, society, and humanity",
-      "url": "https://news.mit.edu/2026/putting-spotlight-ai-society-humanity-1117",
-      "date": "2026-11-17"
-    },
-    {
-      "source": "trends-neurosci",
-      "title": "Beyond memory strengthening: noradrenergic control of memory specificity",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43045599/",
-      "date": "2026-11-17"
-    },
-    {
-      "source": "nat-rev-neurosci",
-      "title": "Extracellular vesicles and their role in neurodegenerative diseases",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43040089/",
-      "date": "2026-11-16"
-    },
-    {
-      "source": "nat-rev-neurosci",
-      "title": "The neuroscience of delirium: a perfect storm for acute brain dysfunction",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43026343/",
-      "date": "2026-11-13"
-    },
-    {
-      "source": "nat-rev-neurosci",
-      "title": "The many facets of human brain asymmetry",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43026342/",
-      "date": "2026-11-13"
-    },
-    {
-      "source": "curr-opin-neurobiol",
-      "title": "Altered ER-mitochondria contact sites in neurons: Mechanisms and functional implications",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43025014/",
-      "date": "2026-11-13"
     }
   ]
 }
