@@ -1,4 +1,4 @@
-Last run: 2026-12-17
+Last run: 2026-12-18
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (39)
+## New papers to review (40)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -208,4 +208,9 @@ De Las Heras et al., Clinical neurophysiology : official journal of the Internat
 Anttonen et al., eLife, 2026 · group `bird` · https://doi.org/10.7554/elife.108826
 - [ ] Approve <!-- review:43183020:approve -->
 - [ ] Dismiss <!-- review:43183020:dismiss -->
+
+**Reclaiming Plasticity in Alzheimer’s Disease: Temporal Cognitive and Biomarker Effects of Neuroplasticity‐targeted Care.**  
+Ahamed, Alzheimer's & Dementia, 2026 · group `bdnf` · https://doi.org/10.1002/alz71966_011031
+- [ ] Approve <!-- review:43183779:approve -->
+- [ ] Dismiss <!-- review:43183779:dismiss -->
 

@@ -428,6 +428,16 @@
       "year": 2026,
       "queued": "2026-12-15",
       "announced": "2026-12-15"
+    },
+    {
+      "pmid": "43183779",
+      "doi": "10.1002/alz71966_011031",
+      "group": "bdnf",
+      "title": "Reclaiming Plasticity in Alzheimer’s Disease: Temporal Cognitive and Biomarker Effects of Neuroplasticity‐targeted Care.",
+      "authors": "Ahamed",
+      "journal": "Alzheimer's & Dementia",
+      "year": 2026,
+      "queued": "2026-12-18"
     }
   ],
   "seen": [
@@ -485,6 +495,7 @@
     "43162774",
     "43167329",
     "43187350",
-    "43183020"
+    "43183020",
+    "43183779"
   ]
 }
