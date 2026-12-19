@@ -448,7 +448,8 @@
       "authors": "Mosselmans et al.",
       "journal": "The journal of pain",
       "year": 2026,
-      "queued": "2026-12-19"
+      "queued": "2026-12-19",
+      "announced": "2026-12-19"
     },
     {
       "pmid": "43210693",
@@ -458,7 +459,8 @@
       "authors": "Boyd et al.",
       "journal": "Cell reports",
       "year": 2026,
-      "queued": "2026-12-19"
+      "queued": "2026-12-19",
+      "announced": "2026-12-19"
     },
     {
       "pmid": "43212970",
@@ -468,7 +470,8 @@
       "authors": "Koch",
       "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
       "year": 2026,
-      "queued": "2026-12-19"
+      "queued": "2026-12-19",
+      "announced": "2026-12-19"
     }
   ],
   "seen": [
