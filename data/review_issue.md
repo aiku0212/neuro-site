@@ -1,4 +1,4 @@
-Last run: 2026-12-18
+Last run: 2026-12-19
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (40)
+## New papers to review (43)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -213,4 +213,19 @@ Anttonen et al., eLife, 2026 · group `bird` · https://doi.org/10.7554/elife.10
 Ahamed, Alzheimer's & Dementia, 2026 · group `bdnf` · https://doi.org/10.1002/alz71966_011031
 - [ ] Approve <!-- review:43183779:approve -->
 - [ ] Dismiss <!-- review:43183779:dismiss -->
+
+**Blood-Based Biomarkers in Chemotherapy-Induced Peripheral Neuropathy (CIPN): A Systematic Review.**  
+Mosselmans et al., The journal of pain, 2026 · group `bdnf` · https://doi.org/10.1016/j.jpain.2026.107025
+- [ ] Approve <!-- review:43211754:approve -->
+- [ ] Dismiss <!-- review:43211754:dismiss -->
+
+**Down-regulation of PLXNA1 induces formation of cortical projections and vocal behaviors associated with the evolution of vocal learning.**  
+Boyd et al., Cell reports, 2026 · group `bird` · https://doi.org/10.1016/j.celrep.2026.118477
+- [ ] Approve <!-- review:43210693:approve -->
+- [ ] Dismiss <!-- review:43210693:dismiss -->
+
+**Abstract Supplement: Drug Development.**  
+Koch, Alzheimer's & dementia : the journal of the Alzheimer's Association, 2026 · group `gen` · https://doi.org/10.1002/alz71969_006973
+- [ ] Approve <!-- review:43212970:approve -->
+- [ ] Dismiss <!-- review:43212970:dismiss -->
 

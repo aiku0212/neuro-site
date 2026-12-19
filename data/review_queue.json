@@ -439,6 +439,36 @@
       "year": 2026,
       "queued": "2026-12-18",
       "announced": "2026-12-18"
+    },
+    {
+      "pmid": "43211754",
+      "doi": "10.1016/j.jpain.2026.107025",
+      "group": "bdnf",
+      "title": "Blood-Based Biomarkers in Chemotherapy-Induced Peripheral Neuropathy (CIPN): A Systematic Review.",
+      "authors": "Mosselmans et al.",
+      "journal": "The journal of pain",
+      "year": 2026,
+      "queued": "2026-12-19"
+    },
+    {
+      "pmid": "43210693",
+      "doi": "10.1016/j.celrep.2026.118477",
+      "group": "bird",
+      "title": "Down-regulation of PLXNA1 induces formation of cortical projections and vocal behaviors associated with the evolution of vocal learning.",
+      "authors": "Boyd et al.",
+      "journal": "Cell reports",
+      "year": 2026,
+      "queued": "2026-12-19"
+    },
+    {
+      "pmid": "43212970",
+      "doi": "10.1002/alz71969_006973",
+      "group": "gen",
+      "title": "Abstract Supplement: Drug Development.",
+      "authors": "Koch",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "year": 2026,
+      "queued": "2026-12-19"
     }
   ],
   "seen": [
@@ -497,6 +527,9 @@
     "43167329",
     "43187350",
     "43183020",
-    "43183779"
+    "43183779",
+    "43211754",
+    "43210693",
+    "43212970"
   ]
 }
