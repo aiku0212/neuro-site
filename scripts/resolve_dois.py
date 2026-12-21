@@ -37,7 +37,11 @@ def get_json(url, tries=5, timeout=30):
             if err.code == 404:
                 return None
             if err.code in (429, 500, 502, 503, 504) and attempt < tries - 1:
-                time.sleep(2 ** (attempt + 1))
+                # A 429 may say how long to wait; Crossref's are a few seconds. Capped so a
+                # bad header cannot stall the run.
+                retry_after = err.headers.get("Retry-After") if err.headers else None
+                wait = min(float(retry_after), 30) if retry_after and retry_after.isdigit() else 2 ** (attempt + 1)
+                time.sleep(wait)
                 continue
             raise
         except (urllib.error.URLError, TimeoutError):

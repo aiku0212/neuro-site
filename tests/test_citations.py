@@ -5,6 +5,8 @@ import os
 import re
 import subprocess
 import sys
+import threading
+import time
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -35,7 +37,8 @@ class CheckReferences(unittest.TestCase):
     def run_check(self, refs, record=None, notices=(), summaries=None, record_error=None):
         rec = mock.Mock(side_effect=record_error) if record_error else mock.Mock(return_value=record)
         with mock.patch.object(daily_check, "crossref_record", rec), \
-                mock.patch.object(daily_check, "crossref_notices", return_value=list(notices)), \
+                mock.patch.object(daily_check, "notices_for",
+                                  side_effect=lambda dois: ({d.lower(): list(notices) for d in dois if d}, [], set())), \
                 mock.patch.object(daily_check, "pubmed_summaries", return_value=summaries if summaries is not None
                                   else {r["pmid"]: {} for r in refs if r.get("pmid")}), \
                 mock.patch.object(daily_check.time, "sleep"):
@@ -64,7 +67,7 @@ class CheckReferences(unittest.TestCase):
             before = (data / "references.json").read_text()
             with mock.patch.object(daily_check, "DATA_DIR", data), \
                     mock.patch.object(daily_check, "crossref_record", return_value={"is-referenced-by-count": 5}), \
-                    mock.patch.object(daily_check, "crossref_notices", return_value=[]), \
+                    mock.patch.object(daily_check, "notices_for", return_value=({}, [], set())), \
                     mock.patch.object(daily_check, "discover", return_value=([], [])), \
                     mock.patch.object(daily_check.time, "sleep"), \
                     mock.patch("sys.stdout", new_callable=io.StringIO):
@@ -118,7 +121,7 @@ class FailedLookups(unittest.TestCase):
     def test_pubmed_outage_counts_as_failed_for_pmid_references(self):
         refs = [ref(doi="10.1/a", pmid="1"), ref(doi="10.1/b", pmid=None)] + others()
         with mock.patch.object(daily_check, "crossref_record", return_value={"is-referenced-by-count": 5}), \
-                mock.patch.object(daily_check, "crossref_notices", return_value=[]), \
+                mock.patch.object(daily_check, "notices_for", return_value=({}, [], set())), \
                 mock.patch.object(daily_check, "pubmed_summaries", side_effect=OSError("down")), \
                 mock.patch.object(daily_check.time, "sleep"):
             _, errors, failed = daily_check.check_references(refs, TODAY)
@@ -150,7 +153,7 @@ class FailedLookups(unittest.TestCase):
         refs = [ref(doi="10.1/a", pmid="1"), ref(doi="10.1/b", pmid=None)] + others()
         with mock.patch.object(daily_check, "get_json", return_value=None), \
                 mock.patch.object(daily_check, "crossref_record", return_value={"is-referenced-by-count": 5}), \
-                mock.patch.object(daily_check, "crossref_notices", return_value=[]), \
+                mock.patch.object(daily_check, "notices_for", return_value=({}, [], set())), \
                 mock.patch.object(daily_check.time, "sleep"):
             _, errors, failed = daily_check.check_references(refs, TODAY)
         self.assertEqual(failed, {"10.1/a"})
@@ -163,6 +166,190 @@ class FailedLookups(unittest.TestCase):
         self.assertTrue(daily_check.too_many_failures(set(range(6)), 84))
         self.assertTrue(daily_check.too_many_failures({1, 2}, 5))   # 40% of a small set
         self.assertFalse(daily_check.too_many_failures({1}, 5))
+
+    def test_stops_early_once_the_run_has_failed(self):
+        # Six failures trip the limit. The rest are marked unchecked and their lookups are
+        # cancelled rather than run to the end of the list.
+        refs = [ref(doi=f"10.1/{i}", pmid=None) for i in range(40)]
+
+        def record(doi):
+            threading.Event().wait(0.01)  # slow enough that the queue is still full at the stop
+            if int(doi.split("/")[1]) < 6:
+                raise OSError("down")
+            return {"is-referenced-by-count": 5}
+
+        with mock.patch.object(daily_check, "crossref_record", side_effect=record) as rec, \
+                mock.patch.object(daily_check, "notices_for", return_value=({}, [], set())), \
+                mock.patch.object(daily_check.time, "sleep"):
+            _, errors, failed = daily_check.check_references(refs, TODAY, workers=1)
+        self.assertEqual(failed, {r["doi"] for r in refs})
+        self.assertIn("Stopped after 6 failed lookups; 34 references not checked", errors)
+        self.assertLess(rec.call_count, 40)
+
+
+class ConcurrentLookups(unittest.TestCase):
+    """Lookups run in threads; everything written must be the same as a one-at-a-time check."""
+
+    def test_limiter_spreads_a_burst_to_the_set_rate(self):
+        # 13 calls from 4 threads at 50 a second need at least 12 intervals: 0.24 s.
+        limiter = daily_check.RateLimiter(50)
+        stamps = []
+        lock = threading.Lock()
+
+        def hit():
+            limiter.acquire()
+            with lock:
+                stamps.append(time.monotonic())
+
+        threads = [threading.Thread(target=hit) for _ in range(13)]
+        for t in threads:
+            t.start()
+        for t in threads:
+            t.join()
+        stamps.sort()
+        self.assertGreaterEqual(stamps[-1] - stamps[0], 12 * 0.02 * 0.9)
+        gaps = [b - a for a, b in zip(stamps, stamps[1:])]
+        self.assertGreaterEqual(min(gaps), 0.02 * 0.5)  # no two calls share a slot
+
+    def test_every_crossref_request_takes_a_slot_in_its_pool(self):
+        with mock.patch.object(daily_check.record_limiter, "acquire") as records, \
+                mock.patch.object(daily_check.notice_limiter, "acquire") as notices, \
+                mock.patch.object(daily_check, "fetch", return_value={"message": {}}), \
+                mock.patch.object(daily_check, "get_json", return_value={"message": {"items": [], "total-results": 0}}):
+            daily_check.crossref_record("10.1/a")
+            daily_check.crossref_record("10.1/b")
+            daily_check.notice_batch(["10.1/a", "10.1/b"])
+        self.assertEqual((records.call_count, notices.call_count), (2, 1))
+        # Crossref's published limits for anonymous clients, measured 2026-12-20.
+        self.assertLess(daily_check.RECORD_RATE, 5)
+        self.assertLessEqual(daily_check.NOTICE_RATE, 1)
+
+
+class NoticeBatches(unittest.TestCase):
+    """One filter query finds the notices for a whole batch of DOIs."""
+
+    @staticmethod
+    def reply(items, total=None):
+        return {"message": {"items": items, "total-results": len(items) if total is None else total}}
+
+    def test_one_query_per_batch_and_every_doi_present(self):
+        dois = [f"10.1/{i}" for i in range(100)]
+        items = [{"DOI": "10.2/x", "update-to": [{"type": "correction", "DOI": "10.1/7"}]},
+                 {"DOI": "10.2/y", "update-to": [{"type": "retraction", "DOI": "10.1/55"},
+                                                 {"type": "erratum", "DOI": "10.1/999"}]}]  # not asked about
+        with mock.patch.object(daily_check, "get_json", return_value=self.reply(items)) as get, \
+                mock.patch.object(daily_check.notice_limiter, "acquire"):
+            found, errors, failed = daily_check.notices_for(dois)
+        self.assertEqual(get.call_count, 3)  # 40 + 40 + 20
+        self.assertEqual((errors, failed), ([], set()))
+        self.assertEqual(set(found), {d.lower() for d in dois})
+        # The same reply came back for every batch; each notice counts only for the batch that asked.
+        self.assertEqual(found["10.1/7"], [{"type": "correction", "notice_doi": "10.2/x"}])
+        self.assertEqual(found["10.1/55"], [{"type": "retraction", "notice_doi": "10.2/y"}])
+        self.assertEqual(found["10.1/0"], [])
+        url = get.call_args_list[0].args[0]
+        self.assertIn("updates%3A10.1%2F0%2Cupdates%3A10.1%2F1", url)
+        self.assertIn(f"rows={daily_check.NOTICE_ROWS}", url)
+
+    def test_batch_with_a_full_page_is_split(self):
+        dois = [f"10.1/{i}" for i in range(8)]
+        calls = []
+
+        def get_json(url, **kw):
+            calls.append(url.count("updates%3A"))
+            if calls[-1] > 2:  # pretend each page is cut off until the batch is tiny
+                return self.reply([{"DOI": "10.2/n", "update-to": []}], total=2000)
+            return self.reply([{"DOI": "10.2/n", "update-to": [{"type": "erratum", "DOI": "10.1/3"}]}])
+
+        with mock.patch.object(daily_check, "get_json", side_effect=get_json), \
+                mock.patch.object(daily_check.notice_limiter, "acquire"):
+            found, errors, failed = daily_check.notices_for(dois)
+        self.assertEqual(sorted(calls), [2, 2, 2, 2, 4, 4, 8])
+        self.assertEqual((errors, failed), ([], set()))
+        self.assertEqual(found["10.1/3"], [{"type": "erratum", "notice_doi": "10.2/n"}])
+
+    def test_failed_batch_fails_its_dois_and_skips_their_records(self):
+        refs = [ref(doi=f"10.1/{i}", pmid=None) for i in range(45)]  # two batches: 40 and 5
+        replies = iter([OSError("down"), self.reply([])])
+
+        def get_json(url, **kw):
+            r = next(replies)
+            if isinstance(r, Exception):
+                raise r
+            return r
+
+        with mock.patch.object(daily_check, "get_json", side_effect=get_json), \
+                mock.patch.object(daily_check, "crossref_record", return_value={"is-referenced-by-count": 9}) as rec, \
+                mock.patch.object(daily_check.notice_limiter, "acquire"), \
+                mock.patch.object(daily_check.time, "sleep"):
+            _, errors, failed = daily_check.check_references(refs, TODAY)
+        self.assertEqual(failed, {r["doi"] for r in refs})  # 40 failed, so the run stopped
+        self.assertTrue(any(e.startswith("Notice check failed for 40 references (10.1/0 to 10.1/39)") for e in errors))
+        self.assertEqual(rec.call_count, 0)
+        self.assertTrue(all(r["citations"] == 5 for r in refs))  # nothing written
+
+    def test_a_bad_reply_is_an_error_not_no_notices(self):
+        for reply in (None, [], {"message": {}}, {"status": "ok"}):
+            with self.subTest(reply=reply), \
+                    mock.patch.object(daily_check, "get_json", return_value=reply), \
+                    mock.patch.object(daily_check.notice_limiter, "acquire"):
+                found, errors, failed = daily_check.notices_for(["10.1/a"])
+            self.assertEqual((found, failed), ({}, {"10.1/a"}))
+            self.assertEqual(len(errors), 1)
+
+    def test_lookups_overlap(self):
+        refs = [ref(doi=f"10.1/{i}", pmid=None) for i in range(12)]
+        lock, in_flight, peak = threading.Lock(), [0], [0]
+
+        def record(doi):
+            with lock:
+                in_flight[0] += 1
+                peak[0] = max(peak[0], in_flight[0])
+            threading.Event().wait(0.05)
+            with lock:
+                in_flight[0] -= 1
+            return {"is-referenced-by-count": 5}
+
+        with mock.patch.object(daily_check, "crossref_record", side_effect=record), \
+                mock.patch.object(daily_check, "notices_for", return_value=({}, [], set())), \
+                mock.patch.object(daily_check.time, "sleep"):
+            _, errors, failed = daily_check.check_references(refs, TODAY, workers=4)
+        self.assertEqual((errors, failed), ([], set()))
+        self.assertGreater(peak[0], 1)
+        self.assertLessEqual(peak[0], 4)
+
+    def test_results_land_on_the_right_reference_in_order(self):
+        # Early references answer last. Each still gets its own count, and alerts and
+        # errors come out in reference order, as they did one at a time.
+        refs = [ref(doi=f"10.1/{i}", pmid=None, citations=0) for i in range(6)]
+
+        def record(doi):
+            n = int(doi.split("/")[1])
+            threading.Event().wait(0.02 * (6 - n))
+            if n == 2:
+                return None
+            return {"is-referenced-by-count": 100 + n}
+
+        def notices(dois):
+            return {d: [{"type": "correction", "notice_doi": f"10.2/{d.split('/')[1]}"}] for d in dois}, [], set()
+
+        with mock.patch.object(daily_check, "crossref_record", side_effect=record), \
+                mock.patch.object(daily_check, "notices_for", side_effect=notices), \
+                mock.patch.object(daily_check.time, "sleep"):
+            alerts, errors, failed = daily_check.check_references(refs, TODAY, workers=6)
+        self.assertEqual([r["citations"] for r in refs], [100, 101, 0, 103, 104, 105])
+        self.assertEqual([a["doi"] for a in alerts], ["10.1/0", "10.1/1", "10.1/3", "10.1/4", "10.1/5"])
+        self.assertEqual((errors, failed), (["No Crossref record for 10.1/2"], {"10.1/2"}))
+
+    def test_one_worker_is_the_old_sequential_check(self):
+        refs = [ref(doi=f"10.1/{i}", pmid=None) for i in range(3)]
+        order = []
+        with mock.patch.object(daily_check, "crossref_record",
+                               side_effect=lambda d: order.append(d) or {"is-referenced-by-count": 5}), \
+                mock.patch.object(daily_check, "notices_for", return_value=({}, [], set())), \
+                mock.patch.object(daily_check.time, "sleep"):
+            daily_check.check_references(refs, TODAY, workers=1)
+        self.assertEqual(order, ["10.1/0", "10.1/1", "10.1/2"])
 
     def test_status_never_dates_a_failed_lookup_today(self):
         refs = [ref(doi="10.1/a"), ref(doi="10.1/b")]
@@ -212,7 +399,7 @@ class FailedLookups(unittest.TestCase):
                 return_value={"is-referenced-by-count": 5})
             with mock.patch.object(daily_check, "DATA_DIR", data), \
                     mock.patch.object(daily_check, "crossref_record", rec), \
-                    mock.patch.object(daily_check, "crossref_notices", return_value=[]), \
+                    mock.patch.object(daily_check, "notices_for", return_value=({}, [], set())), \
                     mock.patch.object(daily_check, "discover", return_value=([], [])), \
                     mock.patch.object(daily_check.time, "sleep"), \
                     mock.patch("sys.stdout", new_callable=io.StringIO), \
@@ -241,23 +428,34 @@ class FailedLookups(unittest.TestCase):
 
 class Outage(unittest.TestCase):
     """Real get_json against a dead network, on a simulated clock: the run must report the
-    failure itself, well inside the check job's 20-minute timeout."""
+    failure itself, well inside the check job's timeout (45 minutes; held to 20 here).
+
+    Lookups run in threads, so the clock is kept per thread: wall time is the main
+    thread's own waiting plus the longest any one worker thread spent."""
     JOB_TIMEOUT = 20 * 60
 
     def run_outage(self, error):
         import tempfile
         import urllib.error
+        lock = threading.Lock()
+        waited = {}
         clock = {"t": 0.0, "calls": 0}
+        main = threading.get_ident()
+
+        def wait(seconds):
+            with lock:
+                waited[threading.get_ident()] = waited.get(threading.get_ident(), 0.0) + seconds
 
         def urlopen(req, timeout):
-            clock["calls"] += 1
+            with lock:
+                clock["calls"] += 1
             if error == "timeout":
-                clock["t"] += timeout
+                wait(timeout)
                 raise TimeoutError("timed out")
             raise urllib.error.HTTPError(req.full_url, 503, "Service Unavailable", {}, None)
 
         def sleep(seconds):
-            clock["t"] += seconds
+            wait(seconds)
 
         refs = [ref(doi=f"10.1/{i}", pmid=str(i) if i < 29 else None) for i in range(84)]
         with tempfile.TemporaryDirectory() as tmp:
@@ -272,6 +470,8 @@ class Outage(unittest.TestCase):
                     mock.patch("sys.stdout", new_callable=io.StringIO), mock.patch("sys.stderr", stderr):
                 code = daily_check.main([])
             status = json.loads((data / "status.json").read_text())
+        workers = [t for ident, t in waited.items() if ident != main]
+        clock["t"] = waited.get(main, 0.0) + max(workers, default=0.0)
         return code, clock, stderr.getvalue(), status
 
     def test_hanging_connections_fail_fast_with_a_clear_error(self):
@@ -287,17 +487,22 @@ class Outage(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("::error::", stderr)
         self.assertLess(clock["t"], self.JOB_TIMEOUT / 2)
-        # PubMed, at most a limit's worth of Crossref lookups, then the six searches.
+        # PubMed, then the first notice batch (its failure fails 40 references, which stops
+        # the run before any record lookup), then the six searches.
         tries = daily_check.DAILY_TRIES
-        self.assertLessEqual(clock["calls"], tries * (1 + daily_check.MAX_FAILED_LOOKUPS + 1 + 6))
+        self.assertLessEqual(clock["calls"], tries * (1 + 6) + daily_check.NOTICE_TRIES)
 
     def test_breaker_stops_after_the_limit(self):
         refs = [ref(doi=f"10.1/{i}", pmid=None) for i in range(84)]
         rec = mock.Mock(side_effect=OSError("down"))
         with mock.patch.object(daily_check, "crossref_record", rec), \
+                mock.patch.object(daily_check, "notices_for", return_value=({}, [], set())), \
                 mock.patch.object(daily_check.time, "sleep"):
             _, errors, failed = daily_check.check_references(refs, TODAY)
-        self.assertEqual(rec.call_count, daily_check.MAX_FAILED_LOOKUPS + 1)
+        # Six failures stop the run. The threads may have started the lookups queued ahead
+        # of them (at most a window of two per thread), never the rest of the list.
+        self.assertGreaterEqual(rec.call_count, daily_check.MAX_FAILED_LOOKUPS + 1)
+        self.assertLessEqual(rec.call_count, daily_check.MAX_FAILED_LOOKUPS + 1 + 2 * daily_check.WORKERS)
         self.assertEqual(len(failed), 84)
         self.assertIn("78 references not checked", errors[-1])
 
