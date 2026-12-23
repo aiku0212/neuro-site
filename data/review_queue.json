@@ -483,6 +483,26 @@
       "year": 2026,
       "queued": "2026-12-22",
       "announced": "2026-12-22"
+    },
+    {
+      "pmid": "43228813",
+      "doi": "10.1038/s12276-026-01915-9",
+      "group": "psy",
+      "title": "Psychedelics in brain health and disease: molecular mechanisms to clinical promises.",
+      "authors": "Ko et al.",
+      "journal": "Experimental & molecular medicine",
+      "year": 2026,
+      "queued": "2026-12-23"
+    },
+    {
+      "pmid": "43231183",
+      "doi": "10.1093/jeb/voag150",
+      "group": "bird",
+      "title": "Mechanisms of cross-species vocal learning in flycatchers (Ficedula spp).",
+      "authors": "Rajan et al.",
+      "journal": "Journal of evolutionary biology",
+      "year": 2026,
+      "queued": "2026-12-23"
     }
   ],
   "seen": [
@@ -545,6 +565,8 @@
     "43211754",
     "43210693",
     "43212970",
-    "43225161"
+    "43225161",
+    "43228813",
+    "43231183"
   ]
 }

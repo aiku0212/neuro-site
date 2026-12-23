@@ -1,4 +1,4 @@
-Last run: 2026-12-22
+Last run: 2026-12-23
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (44)
+## New papers to review (46)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -233,4 +233,14 @@ Koch, Alzheimer's & dementia : the journal of the Alzheimer's Association, 2026 
 Deschamps et al., Frontiers in neuroscience, 2026 · group `psy` · https://doi.org/10.3389/fnins.2026.1968438
 - [ ] Approve <!-- review:43225161:approve -->
 - [ ] Dismiss <!-- review:43225161:dismiss -->
+
+**Psychedelics in brain health and disease: molecular mechanisms to clinical promises.**  
+Ko et al., Experimental & molecular medicine, 2026 · group `psy` · https://doi.org/10.1038/s12276-026-01915-9
+- [ ] Approve <!-- review:43228813:approve -->
+- [ ] Dismiss <!-- review:43228813:dismiss -->
+
+**Mechanisms of cross-species vocal learning in flycatchers (Ficedula spp).**  
+Rajan et al., Journal of evolutionary biology, 2026 · group `bird` · https://doi.org/10.1093/jeb/voag150
+- [ ] Approve <!-- review:43231183:approve -->
+- [ ] Dismiss <!-- review:43231183:dismiss -->
 
