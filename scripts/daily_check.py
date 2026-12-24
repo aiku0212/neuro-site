@@ -13,12 +13,14 @@ If too many lookups fail, the run exits non-zero so nothing is published, and
 status.json never dates a reference as checked on a day its lookup failed.
 """
 import argparse
+import concurrent.futures
 import datetime
 import hashlib
 import json
 import os
 import re
 import sys
+import threading
 import time
 import urllib.parse
 from pathlib import Path
@@ -31,12 +33,27 @@ DATA_DIR = ROOT / "data"
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 LOOKBACK_DAYS = 7
 MAX_PER_QUERY = 20
-PAUSE = 0.4
+PAUSE = 0.4  # between PubMed requests, which stay on one thread
+# Crossref answers 429 past its rate limits, and it has two for anonymous clients (its
+# x-rate-limit-limit header, measured 2026-12-20): 5 requests a second for a record
+# (/works/DOI) and 1 a second for a filter query (/works?filter=...). Each kind goes through
+# its own limiter, set under the limit so a runner that shares its address has room.
+RECORD_RATE = 3.0  # record lookups a second, all threads together (4 still drew a few 429s)
+NOTICE_RATE = 0.5  # filter queries a second
+# Correction and retraction notices are found with one filter query for a whole batch of
+# DOIs (updates:A,updates:B,... is an OR), so about 300 references need 8 queries, not 300.
+NOTICE_BATCH = 40
+NOTICE_ROWS = 1000  # Crossref's maximum; a batch with more notices than this is split
+NOTICE_TRIES = 4  # a failed batch fails every DOI in it, so each batch gets more tries
+# Record lookups run in this many threads so that slow replies overlap. The limiter, not
+# the thread count, sets the rate: about 300 records take 100 s while Crossref answers
+# within 2 s, and 4 minutes at 5 s a reply.
+WORKERS = 6
 # Fail the run (nothing is published) when more reference lookups fail than either limit.
 MAX_FAILED_LOOKUPS = 5
 MAX_FAILED_FRACTION = 0.20
 # Daily lookups give up quickly, so an outage trips the failure limit, and the run reports
-# it, long before the job's 20-minute timeout (each failing lookup costs at most ~22 s).
+# it, long before the job's timeout (each failing lookup costs at most ~22 s).
 DAILY_TRIES = 2
 DAILY_TIMEOUT = 10
 MAX_ANNOUNCED_TITLES = 5  # titles listed in a notification comment; the rest are counted
@@ -66,20 +83,76 @@ def fetch(url):
     return get_json(url, tries=DAILY_TRIES, timeout=DAILY_TIMEOUT)
 
 
+class RateLimiter:
+    """Lets calls through at most `rate` a second, counted across every thread.
+
+    Each acquire() takes the next free slot and sleeps until it comes, so a burst from
+    several threads is spread out evenly rather than refused."""
+
+    def __init__(self, rate):
+        self.interval = 1.0 / rate
+        self.lock = threading.Lock()
+        self.next_slot = 0.0
+
+    def acquire(self):
+        with self.lock:
+            slot = max(time.monotonic(), self.next_slot)
+            self.next_slot = slot + self.interval
+        wait = slot - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+
+
+record_limiter = RateLimiter(RECORD_RATE)
+notice_limiter = RateLimiter(NOTICE_RATE)
+
+
 def crossref_record(doi):
+    record_limiter.acquire()
     quoted = urllib.parse.quote(doi, safe="")
     return (fetch(f"https://api.crossref.org/works/{quoted}") or {}).get("message")
 
 
-def crossref_notices(doi):
-    q = urllib.parse.urlencode({"filter": f"updates:{doi}", "select": "DOI,update-to", "rows": 20})
-    items = (fetch(f"https://api.crossref.org/works?{q}") or {}).get("message", {}).get("items", [])
-    found = []
-    for item in items:
+def notice_batch(dois):
+    """Notices for one batch of DOIs, as {doi (lower case): [notice, ...]}, every DOI
+    present. Raises when Crossref gives no usable reply. A batch with more notices than
+    one page holds is split in two, so none is ever silently cut off."""
+    notice_limiter.acquire()
+    q = urllib.parse.urlencode({"filter": ",".join(f"updates:{d}" for d in dois),
+                                "select": "DOI,update-to", "rows": NOTICE_ROWS})
+    reply = get_json(f"https://api.crossref.org/works?{q}", tries=NOTICE_TRIES, timeout=3 * DAILY_TIMEOUT)
+    message = reply.get("message") if isinstance(reply, dict) else None
+    if not isinstance(message, dict) or not isinstance(message.get("items"), list):
+        raise RuntimeError(f"Crossref gave no result for a batch of {len(dois)} DOIs")
+    if message.get("total-results", 0) > len(message["items"]):
+        if len(dois) == 1:
+            raise RuntimeError(f"{dois[0]} has more than {NOTICE_ROWS} notices")
+        half = len(dois) // 2
+        return {**notice_batch(dois[:half]), **notice_batch(dois[half:])}
+    found = {d.lower(): [] for d in dois}
+    for item in message["items"]:
         for update in item.get("update-to", []):
-            if (update.get("DOI") or "").lower() == doi.lower():
-                found.append({"type": update.get("type") or "update", "notice_doi": item.get("DOI")})
+            target = (update.get("DOI") or "").lower()
+            if target in found:
+                found[target].append({"type": update.get("type") or "update", "notice_doi": item.get("DOI")})
     return found
+
+
+def notices_for(dois):
+    """Notices for every DOI, a batch at a time. Returns ({doi: [notice, ...]}, errors,
+    failed): a DOI whose batch failed is in `failed` and absent from the dict, so no
+    reference is ever recorded as checked for notices when it was not."""
+    found, errors, failed = {}, [], set()
+    dois = [d for d in dois if d]
+    for start in range(0, len(dois), NOTICE_BATCH):
+        batch = dois[start:start + NOTICE_BATCH]
+        try:
+            found.update(notice_batch(batch))
+        except Exception as err:
+            errors.append(f"Notice check failed for {len(batch)} references "
+                          f"({batch[0]} to {batch[-1]}): {err}")
+            failed.update(batch)
+    return found, errors, failed
 
 
 def pubmed_summaries(pmids):
@@ -97,9 +170,14 @@ def pubmed_summaries(pmids):
             if isinstance(result.get(uid), dict) and "error" not in result[uid]}
 
 
-def check_references(refs, today):
+def check_references(refs, today, workers=None):
     """Update refs in place. Returns (alerts, errors, failed), failed being the DOIs
-    whose check did not complete (Crossref, or PubMed's retraction check)."""
+    whose check did not complete (Crossref, or PubMed's retraction check).
+
+    Three passes: PubMed's retraction flags in one request, Crossref notices in batches,
+    then each reference's Crossref record from `workers` threads (default WORKERS). Record
+    results are applied in reference order on this thread, so alerts, errors and the data
+    written are the same whatever order the replies arrive in."""
     alerts, errors, failed = [], [], set()
     pmids = [r["pmid"] for r in refs if r.get("pmid")]
     try:
@@ -114,6 +192,33 @@ def check_references(refs, today):
             errors.append(f"PubMed gave no record for PMID {ref['pmid']} ({ref.get('doi')}); "
                           "retraction check incomplete")
             failed.add(ref.get("doi"))
+    if too_many_failures(failed, len(refs)):
+        rest = {r.get("doi") for r in refs} - failed
+        failed |= rest
+        errors.append(f"Stopped after {len(failed) - len(rest)} failed lookups; "
+                      f"{len(rest)} references not checked")
+        return alerts, errors, failed
+    notices, notice_errors, notice_failed = notices_for([r.get("doi") for r in refs])
+    errors += notice_errors
+    failed |= notice_failed
+    workers = workers or WORKERS
+    pool = concurrent.futures.ThreadPoolExecutor(max_workers=workers)
+    try:
+        apply_records(refs, pool, 2 * workers, summaries, notices, today, alerts, errors, failed)
+    finally:
+        # After a full pass every future is done. After an early stop, lookups still queued
+        # are dropped and the ones running finish on their own and are ignored.
+        pool.shutdown(wait=False, cancel_futures=True)
+    return alerts, errors, failed
+
+
+def apply_records(refs, pool, window, summaries, notices, today, alerts, errors, failed):
+    """Look every reference's record up and apply each result in reference order.
+
+    Only `window` lookups are queued ahead of the one being applied (two per thread keeps
+    every thread busy), so when the run fails during an outage it wastes at most a window
+    of extra lookups, instead of racing through the whole list."""
+    futures = []
     for i, ref in enumerate(refs):
         if too_many_failures(failed, len(refs)):
             # The run fails anyway; stop now so it says why instead of hitting the job timeout.
@@ -122,19 +227,22 @@ def check_references(refs, today):
             errors.append(f"Stopped after {len(failed) - len(rest)} failed lookups; "
                           f"{len(rest)} references not checked")
             break
+        while len(futures) < len(refs) and len(futures) < i + window:
+            futures.append(pool.submit(crossref_record, refs[len(futures)].get("doi")))
         doi = ref.get("doi")
+        if doi in failed:  # its notice batch failed; the record alone would not be a check
+            continue
         try:
-            record = crossref_record(doi)
+            record = futures[i].result()
             if not record:
                 errors.append(f"No Crossref record for {doi}")
                 failed.add(doi)
                 continue
-            time.sleep(PAUSE)
-            notices = crossref_notices(doi)
         except Exception as err:
             errors.append(f"Lookup failed for {doi}: {err}")
             failed.add(doi)
             continue
+        found = list(notices.get((doi or "").lower(), []))
         count = record.get("is-referenced-by-count")
         # Only real changes are written; the day's check date lives in status.json.
         if isinstance(count, int) and count != ref.get("citations"):
@@ -143,12 +251,12 @@ def check_references(refs, today):
 
         summary = (summaries or {}).get(ref.get("pmid"), {})
         if any("retracted publication" in str(p).lower() for p in summary.get("pubtype", [])):
-            notices.append({"type": "retraction", "pmid": ref["pmid"]})
+            found.append({"type": "retraction", "pmid": ref["pmid"]})
 
         existing = ref.setdefault("updates", [])
         known = {(u.get("type", "").lower(), u.get("notice_doi")) for u in existing}
         retraction_known = any(re.search("retract|withdraw", u.get("type", ""), re.I) for u in existing)
-        for notice in notices:
+        for notice in found:
             is_retraction = bool(re.search("retract|withdraw", notice["type"], re.I))
             if is_retraction and "notice_doi" not in notice and retraction_known:
                 continue
@@ -159,8 +267,6 @@ def check_references(refs, today):
             retraction_known = retraction_known or is_retraction
             alerts.append({"type": notice["type"], "doi": doi, "title": ref["title"],
                            "notice_doi": notice.get("notice_doi"), "pmid": notice.get("pmid")})
-        time.sleep(PAUSE)
-    return alerts, errors, failed
 
 
 def checked_status(refs, failed, previous, today):

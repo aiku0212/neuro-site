@@ -22,8 +22,10 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    # The citation check asks Crossref about every source, one at a time. With about 300 sources and a slow
-    # day at Crossref (5 s per source) it needs about 25 minutes, so 20 was too short.
+    # The citation check fetches notices for 40 sources per Crossref query and each source's
+    # record from six threads, paced under Crossref's rate limits (see the constants at the
+    # top of scripts/daily_check.py). About 300 sources take 2 minutes, or 5 on a slow day at
+    # Crossref (5 s a reply). The limit leaves room for the site to grow many times over.
     timeout-minutes: 45
     permissions:
       contents: write   # commit refreshed data
