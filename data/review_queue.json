@@ -505,6 +505,16 @@
       "year": 2026,
       "queued": "2026-12-23",
       "announced": "2026-12-23"
+    },
+    {
+      "pmid": "43234399",
+      "doi": "10.1538/expanim.26-0134",
+      "group": "bird",
+      "title": "The application and advantages of avian models in the field of neuroscience.",
+      "authors": "Guo et al.",
+      "journal": "Experimental animals",
+      "year": 2026,
+      "queued": "2026-12-24"
     }
   ],
   "seen": [
@@ -569,6 +579,7 @@
     "43212970",
     "43225161",
     "43228813",
-    "43231183"
+    "43231183",
+    "43234399"
   ]
 }
