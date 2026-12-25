@@ -1201,7 +1201,7 @@
     "authors": "Zrenner et al.",
     "year": 2017,
     "journal": "Brain Stimulation",
-    "citations": 529,
+    "citations": 530,
     "tag": "key",
     "meta_analysis": false,
     "verification": {
@@ -1220,7 +1220,7 @@
     "site_title": "Real-time EEG-defined excitability states determine efficacy of TMS-induced plasticity in human motor cortex",
     "site_year": 2017,
     "citations_at_compile": 411,
-    "citations_checked": "2026-12-22",
+    "citations_checked": "2026-12-25",
     "updates": [],
     "crossref_year": 2018
   },
@@ -1271,8 +1271,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 703,
-    "citations_checked": "2026-12-22"
+    "citations": 705,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "found",
@@ -1292,8 +1292,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 18620,
-    "citations_checked": "2026-12-24"
+    "citations": 18623,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "found",
@@ -1926,7 +1926,7 @@
     "authors": "Di Forti et al.",
     "year": 2019,
     "journal": "The Lancet Psychiatry",
-    "citations": 819,
+    "citations": 820,
     "tag": null,
     "meta_analysis": false,
     "note": "Multi-country case-control: daily high-potency cannabis and psychotic disorder (association)",
@@ -1939,7 +1939,7 @@
     "site_year": 2019,
     "citations_at_compile": 798,
     "doi": "10.1016/S2215-0366(19)30048-3",
-    "citations_checked": "2026-12-23",
+    "citations_checked": "2026-12-25",
     "updates": [],
     "crossref_year": 2019
   },
@@ -1995,7 +1995,7 @@
     "authors": "Seppala et al.",
     "year": 2018,
     "journal": "Journal of the American Medical Directors Association",
-    "citations": 391,
+    "citations": 392,
     "tag": null,
     "meta_analysis": true,
     "note": "Meta-analysis: benzodiazepines and falls in older adults",
@@ -2008,7 +2008,7 @@
     "site_year": 2018,
     "citations_at_compile": 381,
     "doi": "10.1016/j.jamda.2017.12.098",
-    "citations_checked": "2026-12-23",
+    "citations_checked": "2026-12-25",
     "updates": [],
     "crossref_year": 2018
   },
@@ -2133,7 +2133,7 @@
     "authors": "Tai & Fantegrossi",
     "year": 2017,
     "journal": "Current Topics in Behavioral Neurosciences",
-    "citations": 107,
+    "citations": 108,
     "tag": null,
     "meta_analysis": false,
     "note": "Review: synthetic cannabinoids are full CB1 agonists, unlike THC (partial)",
@@ -2146,7 +2146,7 @@
     "site_year": 2017,
     "citations_at_compile": 106,
     "doi": "10.1007/7854_2016_60",
-    "citations_checked": "2026-12-10",
+    "citations_checked": "2026-12-25",
     "updates": [],
     "crossref_year": 2016
   },
@@ -2156,7 +2156,7 @@
     "authors": "Azevedo et al.",
     "year": 2009,
     "journal": "Journal of Comparative Neurology",
-    "citations": 2061,
+    "citations": 2060,
     "tag": null,
     "meta_analysis": false,
     "note": "Adult male human brains: about 86 billion neurons, 19% of them in the cerebral cortex",
@@ -2170,7 +2170,7 @@
     "citations_at_compile": 2051,
     "doi": "10.1002/cne.21974",
     "pmid": "19226510",
-    "citations_checked": "2026-12-22",
+    "citations_checked": "2026-12-25",
     "updates": [],
     "crossref_year": 2009
   },
@@ -2358,8 +2358,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 1839,
-    "citations_checked": "2026-12-21"
+    "citations": 1841,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "found",
@@ -2456,8 +2456,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 403,
-    "citations_checked": "2026-12-24"
+    "citations": 404,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "found",
@@ -2610,8 +2610,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 46,
-    "citations_checked": "2026-12-23"
+    "citations": 47,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -2852,8 +2852,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 1589,
-    "citations_checked": "2026-12-24"
+    "citations": 1590,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -2895,8 +2895,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2443,
-    "citations_checked": "2026-12-23"
+    "citations": 2446,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -2916,8 +2916,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2312,
-    "citations_checked": "2026-12-21"
+    "citations": 2313,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -2937,8 +2937,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2140,
-    "citations_checked": "2026-12-16"
+    "citations": 2143,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -2979,8 +2979,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2677,
-    "citations_checked": "2026-12-24"
+    "citations": 2680,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -3000,8 +3000,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 12946,
-    "citations_checked": "2026-12-24"
+    "citations": 12963,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -3021,8 +3021,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 4520,
-    "citations_checked": "2026-12-24"
+    "citations": 4531,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -3063,8 +3063,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 705,
-    "citations_checked": "2026-12-24"
+    "citations": 708,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -3084,8 +3084,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 3257,
-    "citations_checked": "2026-12-22"
+    "citations": 3258,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -3105,8 +3105,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 4424,
-    "citations_checked": "2026-12-24"
+    "citations": 4427,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -3234,8 +3234,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 458,
-    "citations_checked": "2026-12-19"
+    "citations": 460,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -3297,8 +3297,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2953,
-    "citations_checked": "2026-12-23"
+    "citations": 2958,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -3381,8 +3381,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2686,
-    "citations_checked": "2026-12-24"
+    "citations": 2687,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -3407,8 +3407,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 1201,
-    "citations_checked": "2026-12-24"
+    "citations": 1202,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -3596,8 +3596,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 947,
-    "citations_checked": "2026-12-22"
+    "citations": 948,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -3722,8 +3722,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 260,
-    "citations_checked": "2026-12-21"
+    "citations": 261,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -4100,8 +4100,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 1548,
-    "citations_checked": "2026-12-24"
+    "citations": 1552,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -4310,8 +4310,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 1171,
-    "citations_checked": "2026-12-17"
+    "citations": 1172,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -4814,8 +4814,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 719,
-    "citations_checked": "2026-12-23"
+    "citations": 720,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -4919,8 +4919,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 10548,
-    "citations_checked": "2026-12-15"
+    "citations": 10549,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -5192,8 +5192,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 2006,
-    "citations_checked": "2026-12-23"
+    "citations": 2008,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -5276,8 +5276,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 2681,
-    "citations_checked": "2026-12-24"
+    "citations": 2682,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -5360,8 +5360,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 716,
-    "citations_checked": "2026-12-11"
+    "citations": 717,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -5402,8 +5402,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 8568,
-    "citations_checked": "2026-12-23"
+    "citations": 8569,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -5444,8 +5444,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 1959,
-    "citations_checked": "2026-12-22"
+    "citations": 1960,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -5507,8 +5507,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 413,
-    "citations_checked": "2026-12-23"
+    "citations": 414,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "found",
@@ -5591,8 +5591,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 416,
-    "citations_checked": "2026-12-13"
+    "citations": 417,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -5612,8 +5612,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 1722,
-    "citations_checked": "2026-12-22"
+    "citations": 1723,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -5780,8 +5780,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 291,
-    "citations_checked": "2026-12-07"
+    "citations": 292,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -5948,8 +5948,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 653,
-    "citations_checked": "2026-12-24"
+    "citations": 654,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -6221,8 +6221,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 387,
-    "citations_checked": "2026-12-24"
+    "citations": 393,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -6499,8 +6499,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 1071,
-    "citations_checked": "2026-12-24"
+    "citations": 1073,
+    "citations_checked": "2026-12-25"
   },
   {
     "group": "learn",
@@ -6520,7 +6520,7 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 1629,
-    "citations_checked": "2026-12-24"
+    "citations": 1632,
+    "citations_checked": "2026-12-25"
   }
 ]
