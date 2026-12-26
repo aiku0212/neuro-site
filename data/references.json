@@ -5,7 +5,7 @@
     "authors": "Calder et al.",
     "year": 2024,
     "journal": "Molecular Psychiatry",
-    "citations": 19,
+    "citations": 20,
     "tag": "null",
     "meta_analysis": true,
     "note": "29 studies, SMD 0.024, p = 0.64",
@@ -18,7 +18,7 @@
     "site_year": 2024,
     "citations_at_compile": 17,
     "doi": "10.1038/s41380-024-02830-z",
-    "citations_checked": "2026-11-19",
+    "citations_checked": "2026-12-26",
     "updates": [],
     "crossref_year": 2024
   },
@@ -1292,8 +1292,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 18623,
-    "citations_checked": "2026-12-25"
+    "citations": 18624,
+    "citations_checked": "2026-12-26"
   },
   {
     "group": "found",
@@ -1581,7 +1581,7 @@
     "authors": "Homayoun & Moghaddam",
     "year": 2007,
     "journal": "The Journal of Neuroscience",
-    "citations": 1165,
+    "citations": 1166,
     "tag": null,
     "meta_analysis": false,
     "note": "Awake rats: NMDA block lowers putative interneuron firing, then raises pyramidal firing",
@@ -1594,7 +1594,7 @@
     "site_year": 2007,
     "citations_at_compile": 1155,
     "doi": "10.1523/JNEUROSCI.2213-07.2007",
-    "citations_checked": "2026-12-24",
+    "citations_checked": "2026-12-26",
     "updates": [],
     "crossref_year": 2007
   },
@@ -1627,7 +1627,7 @@
     "authors": "Zarate et al.",
     "year": 2006,
     "journal": "Archives of General Psychiatry",
-    "citations": 3209,
+    "citations": 3210,
     "tag": null,
     "meta_analysis": false,
     "note": "18 patients, crossover: improvement within 110 minutes, significant for a week",
@@ -1640,7 +1640,7 @@
     "site_year": 2006,
     "citations_at_compile": 3166,
     "doi": "10.1001/archpsyc.63.8.856",
-    "citations_checked": "2026-12-24",
+    "citations_checked": "2026-12-26",
     "updates": [],
     "crossref_year": 2006
   },
@@ -1673,7 +1673,7 @@
     "authors": "Fujimura et al.",
     "year": 2002,
     "journal": "Thrombosis and Haemostasis",
-    "citations": 675,
+    "citations": 676,
     "tag": null,
     "meta_analysis": false,
     "note": "Platelets store BDNF and release it on activation; plasma levels are low",
@@ -1686,7 +1686,7 @@
     "site_year": 2002,
     "citations_at_compile": 667,
     "doi": "10.1055/s-0037-1613072",
-    "citations_checked": "2026-12-18",
+    "citations_checked": "2026-12-26",
     "updates": [],
     "crossref_year": 2002
   },
@@ -1926,7 +1926,7 @@
     "authors": "Di Forti et al.",
     "year": 2019,
     "journal": "The Lancet Psychiatry",
-    "citations": 820,
+    "citations": 821,
     "tag": null,
     "meta_analysis": false,
     "note": "Multi-country case-control: daily high-potency cannabis and psychotic disorder (association)",
@@ -1939,7 +1939,7 @@
     "site_year": 2019,
     "citations_at_compile": 798,
     "doi": "10.1016/S2215-0366(19)30048-3",
-    "citations_checked": "2026-12-25",
+    "citations_checked": "2026-12-26",
     "updates": [],
     "crossref_year": 2019
   },
@@ -2979,8 +2979,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2680,
-    "citations_checked": "2026-12-25"
+    "citations": 2681,
+    "citations_checked": "2026-12-26"
   },
   {
     "group": "learn",
@@ -3000,8 +3000,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 12963,
-    "citations_checked": "2026-12-25"
+    "citations": 12964,
+    "citations_checked": "2026-12-26"
   },
   {
     "group": "learn",
@@ -3021,8 +3021,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 4531,
-    "citations_checked": "2026-12-25"
+    "citations": 4533,
+    "citations_checked": "2026-12-26"
   },
   {
     "group": "learn",
@@ -3063,8 +3063,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 708,
-    "citations_checked": "2026-12-25"
+    "citations": 710,
+    "citations_checked": "2026-12-26"
   },
   {
     "group": "learn",
@@ -3105,8 +3105,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 4427,
-    "citations_checked": "2026-12-25"
+    "citations": 4430,
+    "citations_checked": "2026-12-26"
   },
   {
     "group": "learn",
@@ -3213,8 +3213,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 376,
-    "citations_checked": "2026-12-22"
+    "citations": 377,
+    "citations_checked": "2026-12-26"
   },
   {
     "group": "learn",
@@ -3234,8 +3234,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 460,
-    "citations_checked": "2026-12-25"
+    "citations": 462,
+    "citations_checked": "2026-12-26"
   },
   {
     "group": "learn",
@@ -3297,8 +3297,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2958,
-    "citations_checked": "2026-12-25"
+    "citations": 2959,
+    "citations_checked": "2026-12-26"
   },
   {
     "group": "learn",
@@ -3596,8 +3596,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 948,
-    "citations_checked": "2026-12-25"
+    "citations": 950,
+    "citations_checked": "2026-12-26"
   },
   {
     "group": "learn",
@@ -5381,8 +5381,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 922,
-    "citations_checked": "2026-12-13"
+    "citations": 923,
+    "citations_checked": "2026-12-26"
   },
   {
     "group": "learn",
@@ -5402,8 +5402,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 8569,
-    "citations_checked": "2026-12-25"
+    "citations": 8570,
+    "citations_checked": "2026-12-26"
   },
   {
     "group": "learn",
@@ -5423,8 +5423,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 4005,
-    "citations_checked": "2026-12-21"
+    "citations": 4006,
+    "citations_checked": "2026-12-26"
   },
   {
     "group": "learn",
@@ -6221,8 +6221,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 393,
-    "citations_checked": "2026-12-25"
+    "citations": 394,
+    "citations_checked": "2026-12-26"
   },
   {
     "group": "learn",
@@ -6520,7 +6520,7 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 1632,
-    "citations_checked": "2026-12-25"
+    "citations": 1633,
+    "citations_checked": "2026-12-26"
   }
 ]
