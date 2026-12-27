@@ -246,7 +246,7 @@
     "authors": "Shao et al.",
     "year": 2025,
     "journal": "Nature",
-    "citations": 140,
+    "citations": 141,
     "meta_analysis": false,
     "verification": {
       "status": "confirmed",
@@ -259,7 +259,7 @@
     "site_title": "Psilocybin's lasting action requires pyramidal cell types and 5-HT2A receptors",
     "site_year": 2025,
     "citations_at_compile": 69,
-    "citations_checked": "2026-12-23",
+    "citations_checked": "2026-12-27",
     "updates": [
       {
         "type": "correction",
@@ -274,7 +274,7 @@
     "authors": "Vargas et al.",
     "year": 2023,
     "journal": "Science",
-    "citations": 549,
+    "citations": 550,
     "tag": "key",
     "meta_analysis": false,
     "verification": {
@@ -292,7 +292,7 @@
     "site_title": "Psychedelics promote neuroplasticity through activation of intracellular 5-HT2A receptors",
     "site_year": 2023,
     "citations_at_compile": 402,
-    "citations_checked": "2026-12-24",
+    "citations_checked": "2026-12-27",
     "updates": [],
     "crossref_year": 2023
   },
@@ -1292,8 +1292,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 18624,
-    "citations_checked": "2026-12-26"
+    "citations": 18625,
+    "citations_checked": "2026-12-27"
   },
   {
     "group": "found",
@@ -2610,8 +2610,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 47,
-    "citations_checked": "2026-12-25"
+    "citations": 48,
+    "citations_checked": "2026-12-27"
   },
   {
     "group": "learn",
@@ -2895,8 +2895,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2446,
-    "citations_checked": "2026-12-25"
+    "citations": 2447,
+    "citations_checked": "2026-12-27"
   },
   {
     "group": "learn",
@@ -3000,8 +3000,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 12964,
-    "citations_checked": "2026-12-26"
+    "citations": 12968,
+    "citations_checked": "2026-12-27"
   },
   {
     "group": "learn",
@@ -3021,8 +3021,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 4533,
-    "citations_checked": "2026-12-26"
+    "citations": 4540,
+    "citations_checked": "2026-12-27"
   },
   {
     "group": "learn",
@@ -3084,8 +3084,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 3258,
-    "citations_checked": "2026-12-25"
+    "citations": 3259,
+    "citations_checked": "2026-12-27"
   },
   {
     "group": "learn",
@@ -3381,8 +3381,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2687,
-    "citations_checked": "2026-12-25"
+    "citations": 2688,
+    "citations_checked": "2026-12-27"
   },
   {
     "group": "learn",
@@ -3449,8 +3449,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 1559,
-    "citations_checked": "2026-12-24"
+    "citations": 1560,
+    "citations_checked": "2026-12-27"
   },
   {
     "group": "learn",
@@ -4121,8 +4121,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 469,
-    "citations_checked": "2026-12-18"
+    "citations": 468,
+    "citations_checked": "2026-12-27"
   },
   {
     "group": "learn",
@@ -5612,8 +5612,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 1723,
-    "citations_checked": "2026-12-25"
+    "citations": 1724,
+    "citations_checked": "2026-12-27"
   },
   {
     "group": "learn",
@@ -5990,8 +5990,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 748,
-    "citations_checked": "2026-12-23"
+    "citations": 749,
+    "citations_checked": "2026-12-27"
   },
   {
     "group": "learn",
@@ -6520,7 +6520,7 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 1633,
-    "citations_checked": "2026-12-26"
+    "citations": 1636,
+    "citations_checked": "2026-12-27"
   }
 ]
