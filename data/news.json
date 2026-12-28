@@ -1,57 +1,99 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "sources": [
     {
       "id": "nat-rev-neurosci",
       "name": "Nature Reviews Neuroscience",
       "kind": "Review article",
-      "last_ok": "2026-12-21",
+      "last_ok": "2026-12-28",
       "status": "ok"
     },
     {
       "id": "annu-rev-neurosci",
       "name": "Annual Review of Neuroscience",
       "kind": "Review article",
-      "last_ok": "2026-12-21",
+      "last_ok": "2026-12-28",
       "status": "ok"
     },
     {
       "id": "trends-neurosci",
       "name": "Trends in Neurosciences",
       "kind": "Review article",
-      "last_ok": "2026-12-21",
+      "last_ok": "2026-12-28",
       "status": "ok"
     },
     {
       "id": "neuron",
       "name": "Neuron",
       "kind": "Review article",
-      "last_ok": "2026-12-21",
+      "last_ok": "2026-12-28",
       "status": "ok"
     },
     {
       "id": "curr-opin-neurobiol",
       "name": "Current Opinion in Neurobiology",
       "kind": "Review article",
-      "last_ok": "2026-12-21",
+      "last_ok": "2026-12-28",
       "status": "ok"
     },
     {
       "id": "elife",
       "name": "eLife",
       "kind": "Research paper (eLife reviewed preprint)",
-      "last_ok": "2026-12-21",
+      "last_ok": "2026-12-28",
       "status": "ok"
     },
     {
       "id": "mit-news",
       "name": "MIT News",
       "kind": "University news office",
-      "last_ok": "2026-12-21",
+      "last_ok": "2026-12-28",
       "status": "ok"
     }
   ],
   "items": [
+    {
+      "source": "mit-news",
+      "title": "Surfacing the hidden architecture of synapses",
+      "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+      "date": "2026-12-24"
+    },
+    {
+      "source": "mit-news",
+      "title": "Study may explain how the adult brain can learn new information quickly",
+      "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "elife",
+      "title": "Probing the role of sequential sampling and integration in decisions about protracted, noiseless stimuli",
+      "url": "https://elifesciences.org/articles/111167",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "elife",
+      "title": "How Occam’s razor guides human decision-making",
+      "url": "https://elifesciences.org/articles/109113",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "elife",
+      "title": "Fast-ripples are emergent properties of neuronal networks",
+      "url": "https://elifesciences.org/articles/110803",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "curr-opin-neurobiol",
+      "title": "A membrane-bound life: Compartment-specific regulation of membrane protein homeostasis in the axon",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233631/",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "elife",
+      "title": "Retraction: Error-driven representation learning in the mesolimbic system",
+      "url": "https://elifesciences.org/articles/114101",
+      "date": "2026-12-22"
+    },
     {
       "source": "mit-news",
       "title": "Study finds the brain knows when its sensory perceptions may be off",
@@ -62,12 +104,6 @@
       "source": "elife",
       "title": "Neural representations supporting reuse of abstract structural knowledge in humans",
       "url": "https://elifesciences.org/articles/107162",
-      "date": "2026-12-21"
-    },
-    {
-      "source": "elife",
-      "title": "Environmental dynamics shape human learning",
-      "url": "https://elifesciences.org/articles/110137",
       "date": "2026-12-21"
     },
     {
@@ -255,42 +291,6 @@
       "title": "Perceptual regulation of food intake and dietary preference formation",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43149384/",
       "date": "2026-12-07"
-    },
-    {
-      "source": "elife",
-      "title": "Neural mechanisms of willed attention control",
-      "url": "https://elifesciences.org/articles/110199",
-      "date": "2026-12-07"
-    },
-    {
-      "source": "curr-opin-neurobiol",
-      "title": "Flattening the somatosensory hierarchy",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148405/",
-      "date": "2026-12-07"
-    },
-    {
-      "source": "elife",
-      "title": "Automated behavioral profiling reveals baseline phenotypes in marmosets",
-      "url": "https://elifesciences.org/articles/103586",
-      "date": "2026-12-07"
-    },
-    {
-      "source": "curr-opin-neurobiol",
-      "title": "Non-sensory coding in somatosensory cortex",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142752/",
-      "date": "2026-12-05"
-    },
-    {
-      "source": "neuron",
-      "title": "Neurobiology of host defense: How the nervous system detects and responds to peripheral infection",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139037/",
-      "date": "2026-12-04"
-    },
-    {
-      "source": "elife",
-      "title": "Multi-nodal regulation of olfactory dishabituation in Drosophila",
-      "url": "https://elifesciences.org/articles/106322",
-      "date": "2026-12-04"
     }
   ]
 }
