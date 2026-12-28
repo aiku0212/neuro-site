@@ -516,6 +516,16 @@
       "year": 2026,
       "queued": "2026-12-24",
       "announced": "2026-12-24"
+    },
+    {
+      "pmid": "43244632",
+      "doi": "10.22365/jpsych.2026.006",
+      "group": "int",
+      "title": "The role of exercise-based interventions in the treatment of postpartum depression - A review of meta-analyses.",
+      "authors": "Kyriakatis et al.",
+      "journal": "Psychiatrike = Psychiatriki",
+      "year": 2026,
+      "queued": "2026-12-28"
     }
   ],
   "seen": [
@@ -581,6 +591,7 @@
     "43225161",
     "43228813",
     "43231183",
-    "43234399"
+    "43234399",
+    "43244632"
   ]
 }

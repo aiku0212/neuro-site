@@ -1,4 +1,4 @@
-Last run: 2026-12-27
+Last run: 2026-12-28
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (47)
+## New papers to review (48)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -248,4 +248,9 @@ Rajan et al., Journal of evolutionary biology, 2026 · group `bird` · https://d
 Guo et al., Experimental animals, 2026 · group `bird` · https://doi.org/10.1538/expanim.26-0134
 - [ ] Approve <!-- review:43234399:approve -->
 - [ ] Dismiss <!-- review:43234399:dismiss -->
+
+**The role of exercise-based interventions in the treatment of postpartum depression - A review of meta-analyses.**  
+Kyriakatis et al., Psychiatrike = Psychiatriki, 2026 · group `int` · https://doi.org/10.22365/jpsych.2026.006
+- [ ] Approve <!-- review:43244632:approve -->
+- [ ] Dismiss <!-- review:43244632:dismiss -->
 
