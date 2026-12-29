@@ -1,4 +1,4 @@
-Last run: 2026-12-28
+Last run: 2026-12-29
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (48)
+## New papers to review (50)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -253,4 +253,14 @@ Guo et al., Experimental animals, 2026 · group `bird` · https://doi.org/10.153
 Kyriakatis et al., Psychiatrike = Psychiatriki, 2026 · group `int` · https://doi.org/10.22365/jpsych.2026.006
 - [ ] Approve <!-- review:43244632:approve -->
 - [ ] Dismiss <!-- review:43244632:dismiss -->
+
+**Multiscale excitation/inhibition dynamics: a dynamical-systems framework for development, aging, and psychiatric transitions across the lifespan.**  
+Nobukawa et al., Frontiers in computational neuroscience, 2026 · group `cp` · https://doi.org/10.3389/fncom.2026.2001099
+- [ ] Approve <!-- review:43247612:approve -->
+- [ ] Dismiss <!-- review:43247612:dismiss -->
+
+**Bird behavior analysis with ZebraFamily: a dataset and baseline for fine-grained visual identification of zebra finch family members.**  
+Wan et al., Frontiers in behavioral neuroscience, 2026 · group `bird` · https://doi.org/10.3389/fnbeh.2026.2057023
+- [ ] Approve <!-- review:43247914:approve -->
+- [ ] Dismiss <!-- review:43247914:dismiss -->
 

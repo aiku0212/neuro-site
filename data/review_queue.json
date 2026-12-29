@@ -527,6 +527,26 @@
       "year": 2026,
       "queued": "2026-12-28",
       "announced": "2026-12-28"
+    },
+    {
+      "pmid": "43247612",
+      "doi": "10.3389/fncom.2026.2001099",
+      "group": "cp",
+      "title": "Multiscale excitation/inhibition dynamics: a dynamical-systems framework for development, aging, and psychiatric transitions across the lifespan.",
+      "authors": "Nobukawa et al.",
+      "journal": "Frontiers in computational neuroscience",
+      "year": 2026,
+      "queued": "2026-12-29"
+    },
+    {
+      "pmid": "43247914",
+      "doi": "10.3389/fnbeh.2026.2057023",
+      "group": "bird",
+      "title": "Bird behavior analysis with ZebraFamily: a dataset and baseline for fine-grained visual identification of zebra finch family members.",
+      "authors": "Wan et al.",
+      "journal": "Frontiers in behavioral neuroscience",
+      "year": 2026,
+      "queued": "2026-12-29"
     }
   ],
   "seen": [
@@ -593,6 +613,8 @@
     "43228813",
     "43231183",
     "43234399",
-    "43244632"
+    "43244632",
+    "43247612",
+    "43247914"
   ]
 }

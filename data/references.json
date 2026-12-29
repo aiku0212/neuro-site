@@ -216,7 +216,7 @@
     "authors": "Shao et al.",
     "year": 2021,
     "journal": "Neuron",
-    "citations": 661,
+    "citations": 662,
     "tag": "key",
     "meta_analysis": false,
     "verification": {
@@ -236,7 +236,7 @@
     "site_year": 2021,
     "citations_at_compile": 458,
     "doi": "10.1016/j.neuron.2021.06.008",
-    "citations_checked": "2026-12-24",
+    "citations_checked": "2026-12-29",
     "updates": [],
     "crossref_year": 2021
   },
@@ -384,7 +384,7 @@
     "authors": "Nardou et al.",
     "year": 2023,
     "journal": "Nature",
-    "citations": 376,
+    "citations": 377,
     "tag": "key",
     "meta_analysis": false,
     "verification": {
@@ -404,7 +404,7 @@
     "site_title": "Psychedelics reopen the social reward learning critical period",
     "site_year": 2023,
     "citations_at_compile": 281,
-    "citations_checked": "2026-12-22",
+    "citations_checked": "2026-12-29",
     "updates": [],
     "crossref_year": 2023
   },
@@ -1292,8 +1292,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 18626,
-    "citations_checked": "2026-12-28"
+    "citations": 18628,
+    "citations_checked": "2026-12-29"
   },
   {
     "group": "found",
@@ -1650,7 +1650,7 @@
     "authors": "Zanos et al.",
     "year": 2016,
     "journal": "Nature",
-    "citations": 1544,
+    "citations": 1545,
     "tag": null,
     "meta_analysis": false,
     "note": "Mice: a ketamine metabolite has antidepressant-like effects without NMDA block; a competing mechanism",
@@ -1663,7 +1663,7 @@
     "site_year": 2016,
     "citations_at_compile": 1523,
     "doi": "10.1038/nature17998",
-    "citations_checked": "2026-12-24",
+    "citations_checked": "2026-12-29",
     "updates": [],
     "crossref_year": 2016
   },
@@ -1696,7 +1696,7 @@
     "authors": "Kang et al.",
     "year": 2012,
     "journal": "Nature Medicine",
-    "citations": 784,
+    "citations": 785,
     "tag": null,
     "meta_analysis": false,
     "note": "Human postmortem dorsolateral prefrontal cortex: fewer synapses in major depression",
@@ -1709,7 +1709,7 @@
     "site_year": 2012,
     "citations_at_compile": 773,
     "doi": "10.1038/nm.2886",
-    "citations_checked": "2026-12-24",
+    "citations_checked": "2026-12-29",
     "updates": [],
     "crossref_year": 2012
   },
@@ -1788,7 +1788,7 @@
     "authors": "Sulzer et al.",
     "year": 2005,
     "journal": "Progress in Neurobiology",
-    "citations": 1047,
+    "citations": 1048,
     "tag": null,
     "meta_analysis": false,
     "note": "Review: amphetamine as transporter substrate, vesicle disruption and reverse transport",
@@ -1801,7 +1801,7 @@
     "site_year": 2005,
     "citations_at_compile": 1042,
     "doi": "10.1016/j.pneurobio.2005.04.003",
-    "citations_checked": "2026-12-16",
+    "citations_checked": "2026-12-29",
     "updates": [],
     "crossref_year": 2005
   },
@@ -1972,7 +1972,7 @@
     "authors": "Liu et al.",
     "year": 2021,
     "journal": "MMWR. Morbidity and Mortality Weekly Report",
-    "citations": 105,
+    "citations": 106,
     "tag": null,
     "meta_analysis": false,
     "note": "Benzodiazepine-involved overdose deaths, 23 states, 2019-2020: 93% also involved opioids",
@@ -1985,7 +1985,7 @@
     "site_year": 2021,
     "citations_at_compile": 105,
     "doi": "10.15585/mmwr.mm7034a2",
-    "citations_checked": "2026-11-19",
+    "citations_checked": "2026-12-29",
     "updates": [],
     "crossref_year": 2021
   },
@@ -2309,8 +2309,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 32,
-    "citations_checked": "2026-12-19"
+    "citations": 34,
+    "citations_checked": "2026-12-29"
   },
   {
     "group": "found",
@@ -2336,8 +2336,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 3436,
-    "citations_checked": "2026-12-24"
+    "citations": 3437,
+    "citations_checked": "2026-12-29"
   },
   {
     "group": "found",
@@ -2720,8 +2720,8 @@
       ],
       "checked": "2026-11-19"
     },
-    "citations": 406,
-    "citations_checked": "2026-12-20"
+    "citations": 407,
+    "citations_checked": "2026-12-29"
   },
   {
     "group": "learn",
@@ -2916,8 +2916,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 2313,
-    "citations_checked": "2026-12-25"
+    "citations": 2312,
+    "citations_checked": "2026-12-29"
   },
   {
     "group": "learn",
@@ -3000,8 +3000,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 12968,
-    "citations_checked": "2026-12-27"
+    "citations": 12970,
+    "citations_checked": "2026-12-29"
   },
   {
     "group": "learn",
@@ -3105,8 +3105,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 4430,
-    "citations_checked": "2026-12-26"
+    "citations": 4431,
+    "citations_checked": "2026-12-29"
   },
   {
     "group": "learn",
@@ -3234,8 +3234,8 @@
       ],
       "checked": "2026-11-20"
     },
-    "citations": 462,
-    "citations_checked": "2026-12-26"
+    "citations": 463,
+    "citations_checked": "2026-12-29"
   },
   {
     "group": "learn",
@@ -4121,8 +4121,8 @@
       ],
       "checked": "2026-11-28"
     },
-    "citations": 468,
-    "citations_checked": "2026-12-27"
+    "citations": 469,
+    "citations_checked": "2026-12-29"
   },
   {
     "group": "learn",
@@ -6011,8 +6011,8 @@
       ],
       "checked": "2026-11-30"
     },
-    "citations": 1229,
-    "citations_checked": "2026-12-17"
+    "citations": 1230,
+    "citations_checked": "2026-12-29"
   },
   {
     "group": "learn",
