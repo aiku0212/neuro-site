@@ -1,4 +1,4 @@
-Last run: 2026-12-29
+Last run: 2026-12-30
 
 ## Lookup problems (1)
 The last good data stayed in place.
@@ -11,7 +11,7 @@ Review any claims that rely on these papers. Each notice stays here until you ti
 found 2026-11-30 · https://doi.org/10.1038/s41586-021-04282-9 · [notice](https://doi.org/10.1038/s41586-022-05179-x)
 - [ ] Dismiss <!-- alert:4b85c1bcc0:dismiss -->
 
-## New papers to review (50)
+## New papers to review (52)
 Tick one box per paper. The next daily run applies it. Approving puts a paper on the reading list and asks for a page check; it does not add it to Sources. Papers not reviewed within 90 days expire.
 
 **Task-evoked flexibility of intrinsic neural timescales is hierarchically organized, behaviorally relevant, and refined across two developmental stages.**  
@@ -263,4 +263,14 @@ Nobukawa et al., Frontiers in computational neuroscience, 2026 · group `cp` · 
 Wan et al., Frontiers in behavioral neuroscience, 2026 · group `bird` · https://doi.org/10.3389/fnbeh.2026.2057023
 - [ ] Approve <!-- review:43247914:approve -->
 - [ ] Dismiss <!-- review:43247914:dismiss -->
+
+**Guipi Decoction for Late-Life Depression: A Randomized Open-Label Trial Evaluating Cortical Plasticity Using Transcranial Magnetic Stimulation.**  
+Zhu et al., Journal of visualized experiments : JoVE, 2026 · group `gen` · https://doi.org/10.3791/71309
+- [ ] Approve <!-- review:43257115:approve -->
+- [ ] Dismiss <!-- review:43257115:dismiss -->
+
+**Neural coupling reorganization after stroke: from multi-scale decoupling to neuromodulator-oscillation constrained recovery.**  
+Cao et al., Reviews in the neurosciences, 2026 · group `gen` · https://doi.org/10.1515/revneuro-2026-0242
+- [ ] Approve <!-- review:43256814:approve -->
+- [ ] Dismiss <!-- review:43256814:dismiss -->
 

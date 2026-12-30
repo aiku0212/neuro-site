@@ -549,6 +549,26 @@
       "year": 2026,
       "queued": "2026-12-29",
       "announced": "2026-12-29"
+    },
+    {
+      "pmid": "43257115",
+      "doi": "10.3791/71309",
+      "group": "gen",
+      "title": "Guipi Decoction for Late-Life Depression: A Randomized Open-Label Trial Evaluating Cortical Plasticity Using Transcranial Magnetic Stimulation.",
+      "authors": "Zhu et al.",
+      "journal": "Journal of visualized experiments : JoVE",
+      "year": 2026,
+      "queued": "2026-12-30"
+    },
+    {
+      "pmid": "43256814",
+      "doi": "10.1515/revneuro-2026-0242",
+      "group": "gen",
+      "title": "Neural coupling reorganization after stroke: from multi-scale decoupling to neuromodulator-oscillation constrained recovery.",
+      "authors": "Cao et al.",
+      "journal": "Reviews in the neurosciences",
+      "year": 2026,
+      "queued": "2026-12-30"
     }
   ],
   "seen": [
@@ -617,6 +637,8 @@
     "43234399",
     "43244632",
     "43247612",
-    "43247914"
+    "43247914",
+    "43257115",
+    "43256814"
   ]
 }
